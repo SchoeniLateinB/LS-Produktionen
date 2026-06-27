@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_potatoProcessingPlant</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/kartoffel/store_factory.png</image>
+        <price>377000</price>
+		<showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1244928</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>358144</indexBufferMemoryUsage>
+        <textureMemoryUsage>3407872</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/kartoffel/potatoProduction.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="inTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>
+        <triggerMarker node="warningStripes02"/>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="true"/>
+        <triggerMarker node="inTriggerMarker" filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true"/>
+        <triggerMarker node="outTriggerMarker" filename="maps/prefabs/marker/out.i3d" adjustToGround="true"/>
+        <triggerMarker node="waterTriggerMarker" filename="maps/prefabs/marker/markerIconWater.i3d" adjustToGround="true"/>
+        <triggerMarker node="dieselTriggerMarker" filename="maps/prefabs/marker/fuel.i3d" adjustToGround="true"/>
+        <triggerMarker node="dieselTriggerMarker1" filename="maps/prefabs/marker/markerIconUnload.i3d" adjustToGround="true"/>
+    </triggerMarkers>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <lights>      
+    </lights>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="potatoChips_sunflowerOil" name="$l10n_fillType_potatoChips" cyclesPerHour="2" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="DIESEL" amount="10" />
+					<input fillType="WATER" amount="150" />
+					<input fillType="EMPTYPALLET" amount="10" />
+					<input fillType="POTATO" amount="1500" />
+                    <input fillType="SUNFLOWER_OIL" amount="450" />
+                </inputs>
+                <outputs>
+                    <output fillType="POTATOCHIPS" amount="500" />
+					<output fillType="PIGFOOD" amount="50" />
+                </outputs>
+            </production>
+            <production id="POTATOWEDGES" name="$l10n_fillType_potatowedges" cyclesPerHour="2" costsPerActiveHour="8">
+                <inputs>
+                    <input fillType="DIESEL" amount="10" />
+					<input fillType="WATER" amount="100" />
+					<input fillType="EMPTYPALLET" amount="4" />
+					<input fillType="POTATO" amount="500" />
+                    <input fillType="CANOLA_OIL" amount="450" />
+                </inputs>
+                <outputs>
+                    <output fillType="POTATOWEDGES" amount="550" />
+					<output fillType="PIGFOOD" amount="50" />
+                </outputs>
+            </production>
+            <production id="DUMPLINGS" name="$l10n_fillType_dumplings" cyclesPerHour="2" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="DIESEL" amount="10" />
+					<input fillType="WATER" amount="140" />
+					<input fillType="EMPTYPALLET" amount="4" />
+					<input fillType="POTATO" amount="1205" />
+                    <input fillType="OLIVE_OIL" amount="450" />
+                </inputs>
+                <outputs>
+                    <output fillType="DUMPLINGS" amount="800" />
+					<output fillType="PIGFOOD" amount="50" />
+                </outputs>
+            </production>
+			<production id="FRIES" name="$l10n_fillType_fries" cyclesPerHour="2" costsPerActiveHour="8">
+                <inputs>
+                    <input fillType="DIESEL" amount="10" />
+					<input fillType="WATER" amount="100" />
+					<input fillType="EMPTYPALLET" amount="4" />
+					<input fillType="POTATO" amount="900" />
+                    <input fillType="CANOLA_OIL" amount="450" />
+                </inputs>
+                <outputs>
+                    <output fillType="FRIES" amount="620" />
+					<output fillType="PIGFOOD" amount="50" />
+                </outputs>
+            </production>
+			
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="DIESEL"      			capacity="10000" />
+            <capacity fillType="WATER"       			capacity="65000" />
+            <capacity fillType="EMPTYPALLET" 			capacity="10000" />
+			<capacity fillType="PIGFOOD" 				capacity="30000" />
+			<capacity fillType="POTATO"       			capacity="650000" />			
+			<capacity fillType="OLIVE_OIL"       		capacity="65000" />
+			<capacity fillType="CANOLA_OIL"       		capacity="65000" />
+			<capacity fillType="SUNFLOWER_OIL"       	capacity="65000" />
+			<capacity fillType="POTATOCHIPS"       		capacity="75000" />
+			<capacity fillType="DUMPLINGS"       		capacity="120000" />
+			<capacity fillType="FRIES"       			capacity="90000" />
+            <capacity fillType="POTATOWEDGES"       	capacity="80000" />
+        </storage>
+
+        <sellingStation node="sellingStation" appearsOnStats="true" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTriggerDiesel"  fillTypes="DIESEL" />
+            <unloadTrigger exactFillRootNode="unloadTriggerWater"  	fillTypes="WATER" />
+			<unloadTrigger exactFillRootNode="unloadTriggerProduktion" aiNode="unloadTriggerAINode" fillTypes="POTATO"/>
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="EMPTYPALLET OLIVE_OIL CANOLA_OIL SUNFLOWER_OIL POTATO" />
+        </sellingStation>
+		
+		<loadingStation>
+			<loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="500" dischargeNode="dischargeNode" fillTypes="PIGFOOD" aiNode="aiLoadingNode">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+			</loadTrigger>
+        </loadingStation>
+		
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="bakeryIdle" linkNode="0>" />
+            <active template="bakeryWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>5|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>5|0|0" />
+        <i3dMapping id="infoTrigger" node="0>7" />		
+		<i3dMapping id="sellingStation" node="0>8" />
+		<i3dMapping id="unloadTriggerDiesel" node="0>8|0" />
+        <i3dMapping id="dieselTriggerMarker" node="0>8|0|0" />
+        <i3dMapping id="dieselTriggerMarker1" node="0>8|3|1" />
+        <i3dMapping id="unloadTriggerWater" node="0>8|1" />
+		<i3dMapping id="waterTriggerMarker" node="0>8|1|0" />
+		<i3dMapping id="unloadTriggerProduktion" node="0>8|2" />
+		<i3dMapping id="unloadTriggerMarker" node="0>8|2|0" />
+        <i3dMapping id="unloadTriggerAINode" node="0>8|2|1" />		
+        <i3dMapping id="unloadTriggerLinkNode" node="0>8|2|2" />
+        <i3dMapping id="unloadTriggerAISpline" node="0>8|2|3" />
+		<i3dMapping id="palletTrigger" node="0>8|3" />
+		<i3dMapping id="inTriggerMarker" node="0>8|3|0" />
+		<i3dMapping id="outTriggerMarker" node="0>8|4" />        
+		<i3dMapping id="loadingTrigger" node="0>8|5|0|0" />
+        <i3dMapping id="dischargeNode" node="0>8|5|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>8|5|0|2" />
+        <i3dMapping id="pipeEffect" node="0>8|5|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>8|5|0|2|1" />
+        <i3dMapping id="aiLoadingNode" node="0>8|5|0|3" />
+		<i3dMapping id="loadTriggerMarker" node="0>8|5|1" />
+		<i3dMapping id="playerTrigger" node="0>9|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>9|1" />
+	    <i3dMapping id="warningStripes01" node="0>10|0" />
+        <i3dMapping id="warningStripes02" node="0>10|1" />		
+		<i3dMapping id="palletSpawner" node="0>11" />
+        <i3dMapping id="palletAreaStart01" node="0>11|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>11|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>11|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>11|1|0" />
+       
+    </i3dMappings>
+</placeable>

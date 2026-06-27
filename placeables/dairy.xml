@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_dairy</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/dairy/store_factory.png</image>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+		<price>310000</price>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1165312</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>321024</indexBufferMemoryUsage>
+        <textureMemoryUsage>2686976</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/dairy/dairy.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="medImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="milkBottled" name="$l10n_fillType_milk_bottled" cyclesPerHour="2" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="MILK" amount="1000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="MILK_BOTTLED" amount="1000" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="goatmilkBottled" name="$l10n_fillType_goatMilk_bottled" cyclesPerHour="2" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="GOATMILK" amount="1000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="GOATMILK_BOTTLED" amount="1000" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="buffalomilkBottled" name="$l10n_fillType_buffaloMilk_bottled" cyclesPerHour="2" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="BUFFALOMILK" amount="1000" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="25" />
+                </inputs>
+                <outputs>
+                    <output fillType="BUFFALOMILK_BOTTLED" amount="1000" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="SHEEPMILKBOTTLED" name="$l10n_fillType_sheepmilk_bottled" cyclesPerHour="2" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="SHEEPMILK" amount="1000" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="SHEEPMILK_BOTTLED" amount="1000" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="SPRAYCREAM" name="$l10n_fillType_spraycream" cyclesPerHour="2" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="MILK" amount="1000" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CANS" amount="250" />
+                    <input fillType="CARTON" amount="25" />
+                    <input fillType="SUGAR" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="SPRAY_CREAM" amount="800" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="joghurt" name="$l10n_fillType_joghurt" cyclesPerHour="2" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="MILK" amount="2000" />
+                    <input fillType="EMPTYPALLET" amount="5" />
+                    <input fillType="JAMJAR" amount="250" />
+                    <input fillType="CARTON" amount="100" />
+                    <input fillType="SUGAR" amount="250" />
+                    <input fillType="APRICOTS" amount="200" />
+                    <input fillType="CHERRY" amount="200" />
+                    <input fillType="PEACH" amount="200" />
+                    <input fillType="APPLE" amount="200" />
+                </inputs>
+                <outputs>
+                    <output fillType="JOGHURT" amount="900" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="MILK"                capacity="580000" />
+            <capacity fillType="BUFFALOMILK"         capacity="150000" />
+            <capacity fillType="SHEEPMILK"           capacity="150000" />
+            <capacity fillType="EMPTYPALLET"         capacity="50000" />
+            <capacity fillType="CARTON"              capacity="50000" />
+            <capacity fillType="GOATMILK"            capacity="150000" />
+            <capacity fillType="CANS"                capacity="50000" />
+            <capacity fillType="SUGAR"               capacity="30000" />
+            <capacity fillType="APRICOTS"            capacity="30000" />
+            <capacity fillType="CHERRY"              capacity="30000" />
+            <capacity fillType="PEACH"               capacity="30000" />
+            <capacity fillType="APPLE"               capacity="30000" />
+            <capacity fillType="JAMJAR"              capacity="30000" />
+			
+			
+            <capacity fillType="MILK_BOTTLED"        capacity="150000" />
+            <capacity fillType="GOATMILK_BOTTLED"    capacity="150000" />
+            <capacity fillType="BUFFALOMILK_BOTTLED" capacity="150000" />
+            <capacity fillType="SHEEPMILK_BOTTLED"   capacity="150000" />
+            <capacity fillType="SPRAY_CREAM"         capacity="130000" />
+            <capacity fillType="JOGHURT"             capacity="130000" />
+            <capacity fillType="GARBAGE"             capacity="60000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="unloadTriggerAINode" fillTypes="MILK GOATMILK BUFFALOMILK SHEEPMILK"/>
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="MILK GOATMILK BUFFALOMILK SHEEPMILK"/>
+            <palletTrigger triggerNode="palletTrigger1" aiNode="unloadTriggerAINode" fillTypes="EMPTYPALLET CARTON CANS SUGAR APRICOTS CHERRY PEACH APPLE JAMJAR"/>
+        </sellingStation>
+
+        <effectNodes>
+            <effectNode effectClass="ParticleEffect" effectNode="smokeEffectShape01" particleType="SMOKE" materialType="smokeParticle" emitCountScale="0.5"/>
+            <effectNode effectClass="ParticleEffect" effectNode="smokeEffectShape02" particleType="SMOKE" materialType="smokeParticle" emitCountScale="0.5"/>
+        </effectNodes>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01" />
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02" />
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+
+        <sounds>
+            <idle   template="dairyIdle" linkNode="0>" />
+            <active template="dairyWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>
+        <triggerMarker node="warningStripes02"/>
+        <triggerMarker node="playerTriggerMarker"  adjustToGround="true" groundOffset="0.4" filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+        <triggerMarker node="unloadTriggerMarker"  adjustToGround="true" filename="maps/prefabs/marker/milk.i3d"/>
+        <triggerMarker node="unloadTriggerMarker1" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+        <triggerMarker node="unloadTriggerMarker2" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="unloadTriggerMarker" />
+    </hotspots>
+
+    <i3dMappings>
+        
+       
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|2" />
+        <i3dMapping id="unloadTriggerMarker1" node="0>4|7" />
+        <i3dMapping id="unloadTriggerMarker2" node="0>4|8" />
+        <i3dMapping id="unloadTrigger" node="0>4|0" />
+        <i3dMapping id="palletTrigger" node="0>4|1" />
+        <i3dMapping id="palletTrigger1" node="0>4|6" />
+        <i3dMapping id="unloadTriggerAINode" node="0>4|3" />
+        <i3dMapping id="warningStripes02" node="0>4|5" />
+        <i3dMapping id="playerTriggerMarker" node="0>7|1" />
+        <i3dMapping id="playerTrigger" node="0>7|0" />
+        <i3dMapping id="smokeEffectShape01" node="0>6|2|0" />
+        <i3dMapping id="smokeEffectShape02" node="0>6|2|1" />
+        <i3dMapping id="palletSpawner" node="0>5" />
+        <i3dMapping id="palletAreaStart01" node="0>5|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>5|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>5|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>5|1|0" />
+        <i3dMapping id="warningStripes" node="0>5|2" />
+        <i3dMapping id="warningStripes01" node="0>5|2|0" />
+        <i3dMapping id="infoTrigger" node="0>3" />
+	    
+    </i3dMappings>
+</placeable>

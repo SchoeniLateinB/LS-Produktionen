@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="simpleHotspot2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_waterTank10</name>
+        <image>$data/placeables/brandless/waterTanks/level02/store_waterTankLevel02.png</image>
+        <functions>
+            <function>$l10n_function_waterTower</function>
+        </functions>
+        <price>3000</price>
+        <dailyUpkeep>5</dailyUpkeep>
+        <canBeSold>false</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>waterTanks</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>containers</tab>
+        </brush>
+        <vertexBufferMemoryUsage>38656</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>12032</indexBufferMemoryUsage>
+        <textureMemoryUsage>327680</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/water/water.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <triggerMarkers>
+        <triggerMarker node="loadingMarker" filename="maps/prefabs/marker/markerIconWater.i3d" />
+    </triggerMarkers>
+
+   <hotspots>
+        <hotspot linkNode="loadingMarker" teleportNode="teleportNode" >
+            <customType name="Wasser" filename="maps/huds/mapHotspots1.dds" imageUVs="20 12 100 100" imageResolution="1024 1024" category="PRODUCTION_POINT"/>
+        </hotspot>
+    </hotspots>
+
+    <buyingStation node="fillTrigger" supportsExtension="false" >
+        <loadTrigger triggerNode="fillTrigger" aiNode="aiNode" fillTypes="WATER" fillLitersPerSecond="250" autoStart="true" />
+        <fillType name="water" priceScale="1" statsName="purchaseWater" />
+    </buyingStation>
+
+    <i3dMappings>
+        <i3dMapping id="fillTrigger" node="0>5|0" />
+        <i3dMapping id="aiNode" node="0>5|1" />
+        <i3dMapping id="loadingMarker" node="0>5|2" />
+        <i3dMapping id="teleportNode" node="0>5|3" />
+    </i3dMappings>
+</placeable>

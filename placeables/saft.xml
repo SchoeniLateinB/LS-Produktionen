@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_saft</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/saft/store_factory.png</image>
+        <price>540000</price>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+		<showInStore>false</showInStore>
+		 <canBeSold>true</canBeSold>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>746496</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>161536</indexBufferMemoryUsage>
+        <textureMemoryUsage>3145728</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/saft/saft.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="largeImp" />
+        </sounds>
+    </placement>
+    <clearAreas>
+    </clearAreas>
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+    <indoorAreas>
+    </indoorAreas>
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="unloadTriggerMarker" />
+    </hotspots>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01" />
+        <triggerMarker node="warningStripes02" />
+        <triggerMarker node="playerTriggerMarker" 	filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="false" />
+        <triggerMarker node="unloadTriggerMarker" 	filename="maps/prefabs/marker/markerIconUnload.i3d" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarker1" 	filename="maps/prefabs/marker/fuel.i3d" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarker2" 	filename="maps/prefabs/marker/out.i3d" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarker3" 	filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarker5" 	filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarker4" 	filename="maps/prefabs/marker/markerIconWater.i3d" adjustToGround="true" />
+		<triggerMarker node="markerLoading4"       	filename="maps/prefabs/marker/markerIconLoad.i3d"     adjustToGround="true"/>
+
+    </triggerMarkers>
+
+    <lights>
+    </lights>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+			<production id="APPLEJUICE" name="$l10n_fillType_applejuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="APPLE"       amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="APPLEJUICE" amount="1300" />
+					<output fillType="COMPOST"    amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="GRAPEJUICE" name="$l10n_fillType_grapeJuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="GRAPE"       amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="GRAPEJUICE" amount="900" />
+					<output fillType="RAISINS"   amount="310" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="STRAWBERRYJUICE" name="$l10n_fillType_strawberryjuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="STRAWBERRY"  amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="STRAWBERRYJUICE" amount="1200" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="CHERRYJUICE" name="$l10n_fillType_cherryjuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="CHERRY"      amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="CHERRYJUICE" amount="1300" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="CARROTJUICE" name="$l10n_fillType_carrotjuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="CARROT"      amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="CARROTJUICE" amount="1100" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="PLUMSJUICE" name="$l10n_fillType_plumsjuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="PLUMS"      amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="PLUMSJUICE" amount="1300" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="PEACHJUICE" name="$l10n_fillType_peachjuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="PEACH"      amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="PEACHJUICE" amount="1300" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="TOMATOJUICE" name="$l10n_fillType_tomatojuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="TOMATO"      amount="1800" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="TOMATOJUICE" amount="1300" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="BEETROOTJUICE" name="$l10n_fillType_beetrootjuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="BEETROOT"      amount="2000" />
+					<input fillType="WATER"       amount="200" />
+					<input fillType="SUGAR"       amount="500" />
+					<input fillType="EMPTYPALLET" amount="20" />
+					<input fillType="CARTON"      amount="20" />
+					<input fillType="BOTTEL"      amount="600" />
+					<input fillType="DIESEL"      amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="BEETROOTJUICE" amount="1100" />
+					<output fillType="COMPOST"   amount="50" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+           <!--INPUT-->		
+            <capacity fillType="WATER"       capacity="130000" />
+			<capacity fillType="SUGAR"       capacity="330000" />
+			<capacity fillType="EMPTYPALLET" capacity="15000" />
+			<capacity fillType="CARTON"      capacity="15000" />
+			<capacity fillType="BOTTEL"      capacity="390000" />
+			<capacity fillType="APPLE"       capacity="150000" />
+			<capacity fillType="DIESEL"      capacity="50000" />
+			<capacity fillType="GRAPE"       capacity="150000" />
+			<capacity fillType="STRAWBERRY"  capacity="150000" />
+			<capacity fillType="CHERRY"      capacity="150000" />
+			<capacity fillType="CARROT"      capacity="150000" />
+			<capacity fillType="PLUMS"       capacity="150000" />
+			<capacity fillType="PEACH"       capacity="150000" />
+			<capacity fillType="TOMATO"      capacity="130000" />
+			<capacity fillType="BEETROOT"    capacity="150000" />
+			<capacity fillType="COMPOST"     capacity="55000" />
+			<!--OUTPUT-->		
+			<capacity fillType="APPLEJUICE"      capacity="95000" />
+			<capacity fillType="GRAPEJUICE"      capacity="95000" />
+			<capacity fillType="STRAWBERRYJUICE" capacity="95000" />
+			<capacity fillType="CHERRYJUICE"     capacity="95000" />
+			<capacity fillType="CARROTJUICE"     capacity="95000" />
+			<capacity fillType="PLUMSJUICE"      capacity="95000" />
+			<capacity fillType="PEACHJUICE"      capacity="95000" />
+			<capacity fillType="TOMATOJUICE"     capacity="95000" />
+			<capacity fillType="BEETROOTJUICE"   capacity="95000" /> 
+			<capacity fillType="GARBAGE"         capacity="60000" /> 
+			<capacity fillType="RAISINS"         capacity="60000" /> 
+		</storage>
+			
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="GRAPE BEETROOT CARROT TOMATO"/>
+            <unloadTrigger exactFillRootNode="exactFillRootNode1"  fillTypes="DIESEL"/>
+            <unloadTrigger exactFillRootNode="exactFillRootNode2"  fillTypes="WATER"/>
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="EMPTYPALLET CARTON SUGAR BOTTEL"/>
+            <palletTrigger triggerNode="palletTrigger1"  fillTypes="GRAPE BEETROOT APPLE STRAWBERRY CHERRY CARROT PLUMS PEACH TOMATO"/>
+        </sellingStation>
+		
+		<loadingStation>
+	     <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="1500" dischargeNode="dischargeNode" fillTypes="COMPOST" aiNode="aiLoadingNode">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+        </loadingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+
+        <sounds>
+            <idle template="cerealFactoryIdle" linkNode="0>" />
+            <active template="cerealFactoryWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0>6" />
+        <i3dMapping id="sellingStation" node="0>9" />
+        <i3dMapping id="exactFillRootNode" node="0>9|0" />
+        <i3dMapping id="unloadTriggerAINode" node="0>9|1" />
+        <i3dMapping id="palletTrigger" node="0>9|2" />
+        <i3dMapping id="palletTrigger1" node="0>9|10" />
+        <i3dMapping id="unloadTriggerMarker" node="0>9|3" />
+        <i3dMapping id="playerTrigger" node="0>10|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>10|0|0" />
+        <i3dMapping id="palletSpawner" node="0>11" />
+        <i3dMapping id="palletAreaStart01" node="0>11|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>11|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>11|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>11|1|0" />
+        <i3dMapping id="warningStripes" node="0>12" />
+        <i3dMapping id="warningStripes01" node="0>12|0" />
+        <i3dMapping id="warningStripes02" node="0>12|1" />
+		
+		<i3dMapping id="exactFillRootNode1" node="0>9|4" />
+		<i3dMapping id="unloadTriggerMarker1" node="0>9|5" />
+		<i3dMapping id="exactFillRootNode2" node="0>9|6" />
+		<i3dMapping id="unloadTriggerMarker4" node="0>9|7" />
+		<i3dMapping id="unloadTriggerMarker2" node="0>9|9" />
+		<i3dMapping id="unloadTriggerMarker3" node="0>9|8" />
+		<i3dMapping id="unloadTriggerMarker5" node="0>9|11" />
+		
+		<i3dMapping id="loadingTrigger" node="0>14|0|0" />
+        <i3dMapping id="dischargeNode" node="0>14|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>14|0|2" />
+        <i3dMapping id="pipeEffect" node="0>14|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>14|0|2|1" />
+        <i3dMapping id="aiLoadingNode" node="0>14|0|3" />
+		<i3dMapping id="markerLoading4" node="14|0|4" />
+    </i3dMappings>
+</placeable>
+
+

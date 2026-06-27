@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="garageSolarPanels" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_bricksShed</name>
+        <functions>
+            <function>$l10n_function_garage</function>
+        </functions>
+        <image>$data/placeables/mapEU/brandless/buildings/farmSheds/store_farmShed02.png</image>
+        <price>27000</price>
+        <dailyUpkeep>25</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>sheds</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>sheds</tab>
+        </brush>
+        <vertexBufferMemoryUsage>781568</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>156928</indexBufferMemoryUsage>
+        <textureMemoryUsage>3211264</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>$data/placeables/mapEU/brandless/buildings/farmSheds/farmShed02.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="medImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01"/>
+        <clearArea startNode="clearAreaStart02" widthNode="clearAreaWidth02" heightNode="clearAreaHeight02"/>
+        <clearArea startNode="clearAreaStart03" widthNode="clearAreaWidth03" heightNode="clearAreaHeight03"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01" groundType="dirt"/>
+            <levelArea startNode="clearAreaStart02" widthNode="clearAreaWidth02" heightNode="clearAreaHeight02" groundType="dirt"/>
+            <levelArea startNode="clearAreaStart03" widthNode="clearAreaWidth03" heightNode="clearAreaHeight03" groundType="dirt"/>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+        <indoorArea startNode="indoorAreaStart02" widthNode="indoorAreaWidth02" heightNode="indoorAreaHeight02" />
+        <indoorArea startNode="indoorAreaStart03" widthNode="indoorAreaWidth03" heightNode="indoorAreaHeight03" />
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart node="0" linkNode="lightSwitch01" filename="$data/shared/assets/lights/rudolfHormann/powerSwitch.i3d" />
+        <dynamicallyLoadedPart node="0" linkNode="lightSwitch02" filename="$data/shared/assets/lights/rudolfHormann/powerSwitch.i3d" />
+        <dynamicallyLoadedPart node="0" linkNode="props"         filename="$data/placeables/mapEU/brandless/buildings/farmSheds/props02.i3d" />
+        <dynamicallyLoadedPart node="0" linkNode="props"         filename="$data/placeables/mapEU/brandless/buildings/farmSheds/farmShed02InteriorProps.i3d" />
+    </dynamicallyLoadedParts>
+
+    <lights>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight02.xml" linkNode="industrialLight02_01" groupIndex="1" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight02.xml" linkNode="industrialLight02_02" groupIndex="1" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight02.xml" linkNode="industrialLight02_03" groupIndex="2" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight02.xml" linkNode="industrialLight02_04" groupIndex="2" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight02.xml" linkNode="industrialLight02_05" groupIndex="2" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight02.xml" linkNode="industrialLight02_06" groupIndex="2" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight04.xml" linkNode="industrialLight04_01" groupIndex="3" />
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialLight04.xml" linkNode="industrialLight04_02" groupIndex="3" />
+
+        <realLights>
+            <low>
+                <light node="realLightsLow01" groupIndex="1"/>
+                <light node="realLightsLow02" groupIndex="2"/>
+                <light node="realLightsLow03" groupIndex="3"/>
+            </low>
+            <high>
+                <light node="realLightsHigh01" groupIndex="1"/>
+                <light node="realLightsHigh02" groupIndex="2"/>
+                <light node="realLightsHigh03" groupIndex="3"/>
+            </high>
+        </realLights>
+
+        <group weatherRequiredFlags="NIGHT"/>
+        <group name="$l10n_action_placeableLightShed" triggerNode="lightTrigger01">
+            <sounds>
+                <toggle template="lizardFloodLight" innerRadius="50" outerRadius="100" volumeScale="0.2"/>
+            </sounds>
+        </group>
+        <group name="$l10n_action_placeableLightShed" triggerNode="lightTrigger02">
+            <sounds>
+                <toggle template="lizardFloodLight" innerRadius="50" outerRadius="100" volumeScale="0.2"/>
+            </sounds>
+        </group>
+    </lights>
+	
+	<animatedObjects>
+        <animatedObject saveId="door01">
+            <animation duration="3">
+                <part node="door01">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 90 0"/>
+                </part>
+                <part node="occluder_door01">
+                    <keyFrame time="0"    visibility="true" />
+                    <keyFrame time="0.01" visibility="false" />
+                </part>
+            </animation>
+            <controls triggerNode="doorTrigger01" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor"/>
+            <sounds>
+                <moving linkNode="door01" template="woodDoorSqueaksSmall" pitchScale="0.8"/>
+                <posEnd linkNode="door01" template="woodDoorOpen" />
+                <negEnd linkNode="door01" template="woodDoorCloseRandom" />
+            </sounds>
+        </animatedObject>
+
+        <animatedObject saveId="barnDoorLeft">
+            <animation duration="3">
+                <part node="barnDoorLeftLeft">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 -120 0"/>
+                </part>
+                <part node="barnDoorLeftRight">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 101 0"/>
+                </part>
+                <part node="occluder_barnDoorLeft">
+                    <keyFrame time="0"    visibility="true" />
+                    <keyFrame time="0.01" visibility="false" />
+                </part>
+            </animation>
+            <controls triggerNode="barnDoorLeftTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor"/>
+            <sounds>
+                <moving linkNode="barnDoorLeftLeft" template="woodDoorSqueaksLarge" />
+                <posEnd linkNode="barnDoorLeftLeft" template="woodDoorOpen" />
+                <negEnd linkNode="barnDoorLeftLeft" template="woodDoorCloseRandom" />
+            </sounds>
+        </animatedObject>
+
+        <animatedObject saveId="barnDoorRight">
+            <animation duration="3">
+                <part node="barnDoorRightLeft">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 -101 0"/>
+                </part>
+                <part node="barnDoorRightRight">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 120 0"/>
+                </part>
+                <part node="occluder_barnDoorRight">
+                    <keyFrame time="0"    visibility="true" />
+                    <keyFrame time="0.01" visibility="false" />
+                </part>
+            </animation>
+            <controls triggerNode="barnDoorRightTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor"/>
+            <sounds>
+                <moving linkNode="barnDoorRightLeft" template="woodDoorSqueaksLarge" />
+                <posEnd linkNode="barnDoorRightLeft" template="woodDoorOpen" />
+                <negEnd linkNode="barnDoorRightLeft" template="woodDoorCloseRandom" />
+            </sounds>
+        </animatedObject>
+    </animatedObjects>
+
+    <solarPanels>
+        <solarPanelsConfigurations>
+            <solarPanelsConfiguration name="$l10n_ui_no" isActive="false">
+                <objectChange node="solarPanel" visibilityActive="false"/>
+            </solarPanelsConfiguration>
+
+            <solarPanelsConfiguration name="$l10n_ui_yes" isActive="false" price="26250" incomePerHour="91" />
+        </solarPanelsConfigurations>
+    </solarPanels>
+
+    <i3dMappings>
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="clearAreaStart02" node="0>0|1" />
+        <i3dMapping id="clearAreaWidth02" node="0>0|1|0" />
+        <i3dMapping id="clearAreaHeight02" node="0>0|1|1" />
+        <i3dMapping id="clearAreaStart03" node="0>0|2" />
+        <i3dMapping id="clearAreaWidth03" node="0>0|2|0" />
+        <i3dMapping id="clearAreaHeight03" node="0>0|2|1" />
+        <i3dMapping id="indoorAreaStart01" node="0>1|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>1|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>1|0|1" />
+        <i3dMapping id="indoorAreaStart02" node="0>1|1" />
+        <i3dMapping id="indoorAreaWidth02" node="0>1|1|0" />
+        <i3dMapping id="indoorAreaHeight02" node="0>1|1|1" />
+        <i3dMapping id="indoorAreaStart03" node="0>1|2" />
+        <i3dMapping id="indoorAreaWidth03" node="0>1|2|0" />
+        <i3dMapping id="indoorAreaHeight03" node="0>1|2|1" />
+        <i3dMapping id="testAreaStart01" node="0>2|0" />
+        <i3dMapping id="testAreaEnd01" node="0>2|0|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>3|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>3|0|0" />
+        <i3dMapping id="infoTrigger" node="0>4" />
+        <i3dMapping id="props" node="0>5|0|0|0|7" />
+        <i3dMapping id="solarPanel" node="0>5|1" />
+        <i3dMapping id="door01" node="0>6|0" />
+        <i3dMapping id="garageDoorLeft" node="0>6|1|0" />
+        <i3dMapping id="garageDoorRight" node="0>6|1|1" />
+        <i3dMapping id="barnDoorLeftLeft" node="0>6|2|0" />
+        <i3dMapping id="barnDoorLeftRight" node="0>6|2|1" />
+        <i3dMapping id="barnDoorRightLeft" node="0>6|3|0" />
+        <i3dMapping id="barnDoorRightRight" node="0>6|3|1" />
+        <i3dMapping id="doorTrigger01" node="0>6|4" />
+        <i3dMapping id="barnDoorLeftTrigger" node="0>6|5" />
+        <i3dMapping id="barnDoorRightTrigger" node="0>6|6" />
+        <i3dMapping id="garageDoorTrigger" node="0>6|7" />
+        <i3dMapping id="realLightsLow01" node="0>7|0|0" />
+        <i3dMapping id="realLightsLow02" node="0>7|0|1" />
+        <i3dMapping id="realLightsLow03" node="0>7|0|2" />
+        <i3dMapping id="realLightsHigh01" node="0>7|0|3" />
+        <i3dMapping id="realLightsHigh02" node="0>7|0|4" />
+        <i3dMapping id="realLightsHigh03" node="0>7|0|5" />
+        <i3dMapping id="industrialLight02_01" node="0>7|1|0" />
+        <i3dMapping id="industrialLight02_02" node="0>7|1|1" />
+        <i3dMapping id="industrialLight02_03" node="0>7|1|2" />
+        <i3dMapping id="industrialLight02_04" node="0>7|1|3" />
+        <i3dMapping id="industrialLight02_05" node="0>7|1|4" />
+        <i3dMapping id="industrialLight02_06" node="0>7|1|5" />
+        <i3dMapping id="industrialLight04_01" node="0>7|1|6" />
+        <i3dMapping id="industrialLight04_02" node="0>7|1|7" />
+        <i3dMapping id="lightSwitch01" node="0>7|2" />
+        <i3dMapping id="lightSwitch02" node="0>7|3" />
+        <i3dMapping id="lightTrigger01" node="0>7|4" />
+        <i3dMapping id="lightTrigger02" node="0>7|5" />
+        <i3dMapping id="occluder_door01" node="2>" />
+        <i3dMapping id="occluder_barnDoorLeft" node="3>" />
+        <i3dMapping id="occluder_barnDoorRight" node="4>" />
+        <i3dMapping id="occluder_garageDoor" node="5>" />
+    </i3dMappings>
+</placeable>

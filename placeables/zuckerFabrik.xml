@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_sugarMill</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/zuckerFabrik/store_factory.png</image>
+        <price>440000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/zuckerFabrik/zuckerFabrik.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <triggerMarkers>
+        <triggerMarker node="inTriggerMarker"      filename="maps/prefabs/marker/markerIconUnload.i3d"   adjustToGround="true"/>
+		<triggerMarker node="inTriggerMarker1"     filename="maps/prefabs/marker/fillin.i3d"                    adjustToGround="true"/>		
+        <triggerMarker node="playerTriggerMarker"  filename="maps/prefabs/marker/markerIconWrench.i3d"   adjustToGround="true"/>
+        <triggerMarker node="outTriggerMarker"     filename="maps/prefabs/marker/out.i3d"                       adjustToGround="true"/>
+        <triggerMarker node="waterTriggerMarker"   filename="maps/prefabs/marker/markerIconWater.i3d"    adjustToGround="true"/>
+		<triggerMarker node="markerLoading4"       filename="maps/prefabs/marker/markerIconLoad.i3d"     adjustToGround="true"/>
+    </triggerMarkers>
+    
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="inTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="sugarbeet_sugar" name="%s %s" params="$l10n_fillType_sugarBeet|$l10n_fillType_sugar" cyclesPerHour="9" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="SUGARBEET" amount="2500" />
+                    <input fillType="WATER" amount="30" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="SCHMIERMITTEL" amount="20" />
+					
+                </inputs>
+                <outputs>
+                    <output fillType="SUGAR" amount="1050" />
+					<output fillType="pigFood" amount="100" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="sugarbeetCut_sugar" name="%s %s" params="$l10n_fillType_sugarBeetCut|$l10n_fillType_sugar" cyclesPerHour="7" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="SUGARBEET_CUT" amount="500" />
+					 <input fillType="WATER" amount="30" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="SCHMIERMITTEL" amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="SUGAR" amount="300" />
+					<output fillType="pigFood" amount="100" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="sugarcane_sugar" name="%s %s" params="$l10n_fillType_sugarCane|$l10n_fillType_sugar" cyclesPerHour="8" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="SUGARCANE" amount="3500" />
+					 <input fillType="WATER" amount="30" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="SCHMIERMITTEL" amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="SUGAR" amount="1000" />
+					<output fillType="pigFood" amount="100" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="EMPTYPALLET"     	capacity="10000" />
+			<capacity fillType="SUGARBEET"     		capacity="1600000" />
+			<fillPlane fillType="sugarbeet" node="planeZucker" minY="0.346" maxY="1.401" />
+            <capacity fillType="SUGARBEET_CUT" 		capacity="290000" />
+            <capacity fillType="SUGARCANE"     		capacity="2100000" />
+            <capacity fillType="WATER"     	    	capacity="55000" />
+			<capacity fillType="pigFood"            capacity="175000" />
+            <capacity fillType="SUGAR"         		capacity="1750000" />
+            <capacity fillType="SCHMIERMITTEL"      capacity="30000" />
+            <capacity fillType="GARBAGE"         	capacity="60000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="unloadTriggerAINode" fillTypes="SUGARBEET SUGARBEET_CUT SUGARCANE"/>
+            <unloadTrigger exactFillRootNode="unloadTrigger1"  fillTypes="WATER"/>
+			<palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="EMPTYPALLET SCHMIERMITTEL"/>
+			<baleTrigger triggerNode="baleTrigger" fillTypes="SUGARBEET_CUT"  deleteLitersPerSecond="6000" />
+        </sellingStation>
+		
+		<loadingStation>
+	     <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="1500" dischargeNode="dischargeNode" fillTypes="pigFood" aiNode="aiLoadingNode">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+        </loadingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01" palletRotationOffset="90"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02" palletRotationOffset="90"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0>3" />
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="unloadTrigger" node="0>4|0" />
+        <i3dMapping id="unloadTrigger1" node="0>4|7" />
+        <i3dMapping id="palletTrigger" node="0>4|1" />
+        <i3dMapping id="inTriggerMarker" node="0>4|2" />
+        <i3dMapping id="inTriggerMarker1" node="0>4|3" />
+        <i3dMapping id="waterTriggerMarker" node="0>4|8" />
+		<i3dMapping id="baleTrigger" node="0>4|9" />
+		<i3dMapping id="unloadTriggerAINode" node="0>4|4" />
+        <i3dMapping id="unloadTriggerLinkNode" node="0>4|5" />
+		<i3dMapping id="outTriggerMarker" node="0>4|6" />
+        <i3dMapping id="playerTrigger" node="0>5|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|1" />
+        <i3dMapping id="warningStripes01" node="0>6|0" />
+        <i3dMapping id="palletSpawner" node="0>7" />
+        <i3dMapping id="palletAreaStart01" node="0>7|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>7|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>7|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>7|1|0" />
+		
+		<i3dMapping id="loadingTrigger" node="0>9|0|0" />
+        <i3dMapping id="dischargeNode" node="0>9|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>9|0|2" />
+        <i3dMapping id="pipeEffect" node="0>9|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>9|0|2|1" />
+        <i3dMapping id="aiLoadingNode" node="0>9|0|3" />
+		<i3dMapping id="markerLoading4" node="9|0|4" />
+		<i3dMapping id="planeZucker" node="11|5" />
+    </i3dMappings>
+</placeable>

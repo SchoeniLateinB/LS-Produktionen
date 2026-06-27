@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_mineralFeed</name>
+        <image>maps/placeables/mineralfutter/store_factory.png</image>
+        <price>388000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/mineralfutter/mineralfutter.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01"/>
+    </indoorAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+        <splines>
+            <spline node="unloadTriggerAISpline"/>
+        </splines>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarkerProduction" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+  
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>
+        <triggerMarker node="unloadTriggerMarkerProduction" adjustToGround="true" filename="maps/prefabs/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="unloadTriggerMarkerWater" adjustToGround="true" filename="maps/prefabs/marker/markerIconWater.i3d"/>
+        <triggerMarker node="palletTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+        <triggerMarker node="palletTriggerout" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+        <triggerMarker node="markerLoading2"           adjustToGround="true" filename="maps/prefabs/marker/markerIconLoad.i3d"/>
+        <triggerMarker node="playerTriggerMarker"                                 filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+    </triggerMarkers>
+
+    <lights>
+        <group weatherRequiredFlags="NIGHT" />
+
+        <lightShape node="interior" groupIndex="1"/>
+
+        <realLights>
+            <low>
+                <light node="realLightsLow" groupIndex="1"/>
+            </low>
+            <high>
+                <light node="realLightsHigh" groupIndex="1"/>
+            </high>
+        </realLights>
+    </lights>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="mineralFeed"  name="$l10n_fillType_mineralFeed" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="WHEAT" amount="600" />
+                    <input fillType="BARLEY" amount="510" />
+                    <input fillType="OAT" amount="450" />
+                    <input fillType="MAIZE" amount="415" />
+                    <input fillType="SOYBEAN" amount="300" />
+                    <input fillType="WATER" amount="100" />
+					<input fillType="CARTON" amount="2" />
+                    <input fillType="EMPTYPALLET" amount="1" />
+                </inputs>
+                <outputs>
+                    <output fillType="MINERAL_FEED" amount="1200" />
+                </outputs>
+            </production>
+			
+			<production id="pigFood"  name="$l10n_fillType_pigFood" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="POTATO" amount="550" />
+                    <input fillType="SUGARBEET" amount="550" />
+                    <input fillType="MAIZE" amount="415" />
+                    <input fillType="SOYBEAN" amount="350" />
+                    <input fillType="WATER" amount="150" />
+					<input fillType="CARTON" amount="2" />
+                    <input fillType="EMPTYPALLET" amount="1" />
+                </inputs>
+                <outputs>
+                    <output fillType="PIGFOOD" amount="1200" />
+                </outputs>
+            </production>               
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="WHEAT"         capacity="90000" />
+            <capacity fillType="BARLEY"        capacity="75000" />
+            <capacity fillType="OAT"           capacity="75000" />
+            <capacity fillType="MAIZE"         capacity="120000" />
+            <capacity fillType="SOYBEAN"       capacity="95000" />
+            <capacity fillType="SUGARBEET"     capacity="80000" />
+            <capacity fillType="POTATO"        capacity="80000" />
+            <capacity fillType="WATER"         capacity="36000" />
+            <capacity fillType="EMPTYPALLET"   capacity="2000" />
+            <capacity fillType="CARTON"        capacity="2000" />
+            <capacity fillType="MINERAL_FEED"  capacity="175000" />
+            <capacity fillType="PIGFOOD"       capacity="175000" />
+        </storage>
+
+        <sellingStation node="sellingStationProduction" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTriggerProduction" aiNode="unloadTriggerAINodeProduction" fillTypes="WHEAT BARLEY MAIZE SUGARBEET POTATO SOYBEAN OAT"/>
+            <unloadTrigger exactFillRootNode="unloadTriggerWater"      aiNode="unloadTriggerAINodeProduction" fillTypes="WATER"/>
+			<palletTrigger triggerNode="palletTrigger"  fillTypes="CARTON EMPTYPALLET POTATO" />
+        </sellingStation>
+		
+		<loadingStation>
+	    <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="500" dischargeNode="dischargeNode" fillTypes="MINERAL_FEED PIGFOOD" >
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+        </loadingStation>
+
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="indoorAreas" node="0>0" />
+        <i3dMapping id="indoorAreaStart01" node="0>0|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>1|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>1|0|0" />
+        <i3dMapping id="lights" node="0>2" />
+        <i3dMapping id="realLightsLow" node="0>2|0|0" />
+        <i3dMapping id="realLightsHigh" node="0>2|0|1" />
+        <i3dMapping id="interior" node="0>8|45|4" />
+        <i3dMapping id="productionPoint" node="0>3" />
+        <i3dMapping id="infoTrigger" node="0>3|0" />
+        <i3dMapping id="sellingStationProduction" node="0>3|1" />
+        <i3dMapping id="unloadTriggerProductionLinkNode" node="0>3|1|0" />
+        <i3dMapping id="unloadTriggerMarkerProduction" node="0>3|1|1" />
+        <i3dMapping id="unloadTriggerMarkerWater" node="0>3|1|6" />
+		<i3dMapping id="palletTrigger" node="0>3|1|7" />
+		<i3dMapping id="palletTriggerMarker" node="0>3|1|8" />
+		<i3dMapping id="palletTriggerout" node="0>3|1|9" />
+        <i3dMapping id="unloadTriggerAINodeProduction" node="0>3|1|2" />
+        <i3dMapping id="unloadTriggerProduction" node="0>3|1|3" />
+        <i3dMapping id="unloadTriggerWater" node="0>3|1|5" />
+        <i3dMapping id="unloadTriggerAISpline" node="0>3|1|4" />
+        <i3dMapping id="palletSpawner" node="0>3|2" />
+        <i3dMapping id="palletAreaStart01" node="0>3|2|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>3|2|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>3|2|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>3|2|1|0" />
+        <i3dMapping id="warningStripes01" node="0>3|3|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>3|4" />
+        <i3dMapping id="playerTrigger" node="0>3|5" />
+        <i3dMapping id="props" node="0>4|0" />
+        <i3dMapping id="visuals" node="0>5" />
+        <i3dMapping id="collisions" node="0>6" />
+		<i3dMapping id="loadingTrigger" node="0>7|0" />
+        <i3dMapping id="dischargeNode" node="0>7|1" />
+        <i3dMapping id="dischargeEffect" node="0>7|2" />
+		<i3dMapping id="pipeEffect" node="0>7|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>7|2|1" />
+        <i3dMapping id="markerLoading2" node="0>7|3" />
+    </i3dMappings>
+</placeable>

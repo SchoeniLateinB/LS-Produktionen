@@ -1,0 +1,8438 @@
+{
+  "SUGARBEET": {
+    "fillType": "SUGARBEET",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 2500
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 550
+      }
+    ]
+  },
+  "WATER": {
+    "fillType": "WATER",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 30
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 30
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 30
+      },
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 10
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 10
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 10
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 10
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 140
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARS",
+        "amount": 200
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 250
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "ORGANICCIGARETTE",
+        "amount": 222
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_wool",
+        "amount": 50
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_cotton",
+        "amount": 50
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds",
+        "amount": 50
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds1",
+        "amount": 50
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds2",
+        "amount": 50
+      },
+      {
+        "production": "seed",
+        "recipe": "herbicide",
+        "amount": 50
+      },
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 50
+      },
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 200
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 200
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 150
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 100
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 140
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 100
+      },
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 150
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 6
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 6
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 6
+      },
+      {
+        "production": "paperMill",
+        "recipe": "cartonRoll",
+        "amount": 50
+      },
+      {
+        "production": "paperMill",
+        "recipe": "paperRoll",
+        "amount": 50
+      },
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 50
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 100
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 150
+      },
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 40
+      },
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 40
+      },
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 40
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 40
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 40
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 40
+      },
+      {
+        "production": "lime",
+        "recipe": "lime",
+        "amount": 20
+      },
+      {
+        "production": "lime",
+        "recipe": "stoneflour",
+        "amount": 50
+      },
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 410
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 150
+      },
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 50
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 25
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 25
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 25
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 25
+      },
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 250
+      },
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 250
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 250
+      },
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 250
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 250
+      },
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 250
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "tomato",
+        "amount": 480
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "lettuce",
+        "amount": 280
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "strawberry",
+        "amount": 1920
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "springOnion",
+        "amount": 250
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "napaCabbage",
+        "amount": 250
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "chilli",
+        "amount": 200
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "garlic",
+        "amount": 220
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "cucumber",
+        "amount": 300
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "pepper",
+        "amount": 290
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "tomato",
+        "amount": 4
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "lettuce",
+        "amount": 8
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "strawberry",
+        "amount": 4
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "springOnion",
+        "amount": 6
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "napaCabbage",
+        "amount": 8
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "chilli",
+        "amount": 12
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "garlic",
+        "amount": 12
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "cucumber",
+        "amount": 12
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "pepper",
+        "amount": 12
+      },
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 15
+      },
+      {
+        "production": "glass",
+        "recipe": "bottel",
+        "amount": 15
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 350
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 450
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 350
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 450
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 400
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 400
+      },
+      {
+        "production": "erde",
+        "recipe": "bergwerck",
+        "amount": 100
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer",
+        "amount": 300
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer1",
+        "amount": 300
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer2",
+        "amount": 1400
+      },
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 380
+      },
+      {
+        "production": "dosen",
+        "recipe": "beerbarrrel",
+        "amount": 380
+      },
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 380
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 25
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 250
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 250
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 250
+      },
+      {
+        "production": "ccm",
+        "recipe": "ccm",
+        "amount": 99
+      },
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 50
+      },
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 50
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 50
+      },
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 50
+      },
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 50
+      },
+      {
+        "production": "bakery",
+        "recipe": "bread",
+        "amount": 25
+      },
+      {
+        "production": "bakery",
+        "recipe": "breadRiceFlour",
+        "amount": 25
+      },
+      {
+        "production": "bakery",
+        "recipe": "FARMERSBREAD",
+        "amount": 25
+      },
+      {
+        "production": "bakery",
+        "recipe": "POPPYBREAD",
+        "amount": 25
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 350
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 350
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 100
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 100
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 100
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds",
+        "amount": 30
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds1",
+        "amount": 30
+      }
+    ]
+  },
+  "EMPTYPALLET": {
+    "fillType": "EMPTYPALLET",
+    "producedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "palletBoards",
+        "amount": 850
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletsPlanks",
+        "amount": 800
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 2
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 2
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 2
+      },
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 5
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 5
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 5
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 5
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 15
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARS",
+        "amount": 15
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 15
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "ORGANICCIGARETTE",
+        "amount": 7
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_wool",
+        "amount": 5
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_cotton",
+        "amount": 5
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds",
+        "amount": 15
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds1",
+        "amount": 15
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds2",
+        "amount": 15
+      },
+      {
+        "production": "seed",
+        "recipe": "herbicide",
+        "amount": 15
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 4
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 4
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 4
+      },
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 20
+      },
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 20
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 10
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 4
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 4
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 4
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn",
+        "amount": 10
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn1",
+        "amount": 10
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn3",
+        "amount": 10
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn4",
+        "amount": 10
+      },
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 4
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 2
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 2
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "sunflower_oil",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "canola_oil",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "olive_oil",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_longGrainRice",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_rice",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "hemp_oil",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "lavender_oil",
+        "amount": 2
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "POPPY_OIL",
+        "amount": 2
+      },
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 1
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 1
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 1
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 5
+      },
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 2
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 5
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 5
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 5
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 5
+      },
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 5
+      },
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 5
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 5
+      },
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 5
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 5
+      },
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 5
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 5
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 5
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 5
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourWheat",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourBarley",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourOat",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourSorghum",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRiceLongGrain",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRice",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRye",
+        "amount": 2
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 2
+      },
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 12
+      },
+      {
+        "production": "glass",
+        "recipe": "bottel",
+        "amount": 12
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 20
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 10
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 10
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer",
+        "amount": 20
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer1",
+        "amount": 20
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer2",
+        "amount": 20
+      },
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 5
+      },
+      {
+        "production": "dosen",
+        "recipe": "beerbarrrel",
+        "amount": 10
+      },
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 10
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 5
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 2
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 5
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 5
+      },
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 5
+      },
+      {
+        "production": "dairy",
+        "recipe": "milkBottled",
+        "amount": 2
+      },
+      {
+        "production": "dairy",
+        "recipe": "goatmilkBottled",
+        "amount": 2
+      },
+      {
+        "production": "dairy",
+        "recipe": "buffalomilkBottled",
+        "amount": 2
+      },
+      {
+        "production": "dairy",
+        "recipe": "SHEEPMILKBOTTLED",
+        "amount": 2
+      },
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 2
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_milk",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_sheepmilk",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_goatMilk",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_buffaloMilk",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese1",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "goatcheese",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "buffalomozzarella",
+        "amount": 5
+      },
+      {
+        "production": "chees",
+        "recipe": "mozzarella",
+        "amount": 5
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 5
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 5
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 5
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 5
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 10
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 10
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 10
+      },
+      {
+        "production": "brickets",
+        "recipe": "brickets",
+        "amount": 10
+      },
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 10
+      },
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 10
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 10
+      },
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 10
+      },
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 10
+      },
+      {
+        "production": "bakery",
+        "recipe": "bread",
+        "amount": 10
+      },
+      {
+        "production": "bakery",
+        "recipe": "breadRiceFlour",
+        "amount": 10
+      },
+      {
+        "production": "bakery",
+        "recipe": "FARMERSBREAD",
+        "amount": 10
+      },
+      {
+        "production": "bakery",
+        "recipe": "POPPYBREAD",
+        "amount": 10
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 2
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 2
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 10
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 10
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 10
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds",
+        "amount": 1
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds1",
+        "amount": 1
+      }
+    ]
+  },
+  "SCHMIERMITTEL": {
+    "fillType": "SCHMIERMITTEL",
+    "producedBy": [
+      {
+        "production": "schmirmittel",
+        "recipe": "schmirmittel",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 20
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 10
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 20
+      },
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 15
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 50
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 50
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 15
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 15
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 15
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 15
+      },
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 15
+      },
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 15
+      },
+      {
+        "production": "sawmill",
+        "recipe": "boards",
+        "amount": 50
+      },
+      {
+        "production": "sawmill",
+        "recipe": "planks",
+        "amount": 20
+      },
+      {
+        "production": "sawmill",
+        "recipe": "woodBeam",
+        "amount": 20
+      },
+      {
+        "production": "sawmill",
+        "recipe": "prefabWall",
+        "amount": 20
+      },
+      {
+        "production": "pellets",
+        "recipe": "STRAW_PELLETS",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "HAYPELLETS",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "PELLETS",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "COMPOST",
+        "amount": 70
+      },
+      {
+        "production": "paperMill",
+        "recipe": "cartonRoll",
+        "amount": 40
+      },
+      {
+        "production": "paperMill",
+        "recipe": "paperRoll",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "sunflower_oil",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "canola_oil",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "olive_oil",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_longGrainRice",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_rice",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "hemp_oil",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "lavender_oil",
+        "amount": 15
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "POPPY_OIL",
+        "amount": 15
+      },
+      {
+        "production": "lime",
+        "recipe": "lime",
+        "amount": 15
+      },
+      {
+        "production": "lime",
+        "recipe": "stoneflour",
+        "amount": 15
+      },
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 15
+      },
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 8
+      },
+      {
+        "production": "glass",
+        "recipe": "bottel",
+        "amount": 8
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelPlanks",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketPlanks",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubPlanks",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelBoards",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketBoards",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubBoards",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletBoards",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletsPlanks",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxBoards",
+        "amount": 15
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxPlanks",
+        "amount": 15
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer",
+        "amount": 100
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer1",
+        "amount": 100
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer2",
+        "amount": 100
+      },
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 15
+      },
+      {
+        "production": "dosen",
+        "recipe": "beerbarrrel",
+        "amount": 15
+      },
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 15
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 15
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 15
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 15
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 15
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 40
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 40
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 40
+      },
+      {
+        "production": "ccm",
+        "recipe": "ccm",
+        "amount": 15
+      },
+      {
+        "production": "brickets",
+        "recipe": "brickets",
+        "amount": 15
+      }
+    ]
+  },
+  "SUGAR": {
+    "fillType": "SUGAR",
+    "producedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 1050
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 300
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 1000
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 1000
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 1000
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 500
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 500
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn1",
+        "amount": 150
+      },
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 180
+      },
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 180
+      },
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 180
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 180
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 180
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 180
+      },
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 60
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 60
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 60
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 60
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 60
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 255
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 45
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 45
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 45
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 45
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 600
+      },
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 100
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 250
+      }
+    ]
+  },
+  "pigFood": {
+    "fillType": "pigFood",
+    "producedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 100
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 100
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 100
+      },
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 300
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 300
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 300
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 300
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Raps",
+        "amount": 250
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Sonnenblumen",
+        "amount": 250
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_SOYBEAN",
+        "amount": 250
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_POPPY",
+        "amount": 250
+      }
+    ],
+    "usedBy": []
+  },
+  "GARBAGE": {
+    "fillType": "GARBAGE",
+    "producedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeet_sugar",
+        "amount": 80
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 80
+      },
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 80
+      },
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 80
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 80
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 80
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 80
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 80
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 80
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 80
+      },
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 80
+      },
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 80
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 80
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn",
+        "amount": 120
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn1",
+        "amount": 120
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn3",
+        "amount": 120
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn4",
+        "amount": 120
+      },
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 120
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 80
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 80
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 80
+      },
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 80
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 80
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 80
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 80
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 80
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 140
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 105
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 105
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 105
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 105
+      },
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 200
+      },
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 200
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 200
+      },
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 200
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 200
+      },
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 200
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 120
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 120
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 120
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 120
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourWheat",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourBarley",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourOat",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourSorghum",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRiceLongGrain",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRice",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRye",
+        "amount": 80
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 80
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 80
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 80
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 80
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 80
+      },
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 80
+      },
+      {
+        "production": "dairy",
+        "recipe": "milkBottled",
+        "amount": 80
+      },
+      {
+        "production": "dairy",
+        "recipe": "goatmilkBottled",
+        "amount": 80
+      },
+      {
+        "production": "dairy",
+        "recipe": "buffalomilkBottled",
+        "amount": 80
+      },
+      {
+        "production": "dairy",
+        "recipe": "SHEEPMILKBOTTLED",
+        "amount": 80
+      },
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 80
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_sheepmilk",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_goatMilk",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_buffaloMilk",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese1",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "goatcheese",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "buffalomozzarella",
+        "amount": 80
+      },
+      {
+        "production": "chees",
+        "recipe": "mozzarella",
+        "amount": 80
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 150
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 150
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 150
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 150
+      },
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 150
+      },
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 150
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 150
+      },
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 150
+      },
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 150
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 150
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 150
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 150
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 150
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 150
+      }
+    ],
+    "usedBy": []
+  },
+  "SUGARBEET_CUT": {
+    "fillType": "SUGARBEET_CUT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarbeetCut_sugar",
+        "amount": 500
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasSugarbeetCut",
+        "amount": 1010
+      }
+    ]
+  },
+  "SUGARCANE": {
+    "fillType": "SUGARCANE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "zuckerFabrik",
+        "recipe": "sugarcane_sugar",
+        "amount": 3500
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 2500
+      }
+    ]
+  },
+  "GRAPE": {
+    "fillType": "GRAPE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 2000
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 1000
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 2000
+      }
+    ]
+  },
+  "CARTON": {
+    "fillType": "CARTON",
+    "producedBy": [
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 1101
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 10
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 10
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 10
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 10
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 50
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARS",
+        "amount": 250
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 250
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "ORGANICCIGARETTE",
+        "amount": 140
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 4
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 4
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 4
+      },
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 12
+      },
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 12
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 20
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn",
+        "amount": 40
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn1",
+        "amount": 40
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn3",
+        "amount": 40
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn4",
+        "amount": 40
+      },
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 5
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 3
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 3
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 3
+      },
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 15
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 2
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 2
+      },
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 10
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 10
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 10
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 10
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 10
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 45
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 35
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 35
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 35
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 35
+      },
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 20
+      },
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 20
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 20
+      },
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 20
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 20
+      },
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 20
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 20
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 20
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 20
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 20
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "tomato",
+        "amount": 240
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "lettuce",
+        "amount": 40
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "strawberry",
+        "amount": 240
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "chilli",
+        "amount": 40
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourWheat",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourBarley",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourOat",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourSorghum",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRiceLongGrain",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRice",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRye",
+        "amount": 5
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 80
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 80
+      },
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 20
+      },
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 20
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 10
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 10
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 10
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 10
+      },
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 10
+      },
+      {
+        "production": "dairy",
+        "recipe": "milkBottled",
+        "amount": 20
+      },
+      {
+        "production": "dairy",
+        "recipe": "goatmilkBottled",
+        "amount": 20
+      },
+      {
+        "production": "dairy",
+        "recipe": "buffalomilkBottled",
+        "amount": 25
+      },
+      {
+        "production": "dairy",
+        "recipe": "SHEEPMILKBOTTLED",
+        "amount": 20
+      },
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 25
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 100
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_milk",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_sheepmilk",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_goatMilk",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_buffaloMilk",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese1",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "goatcheese",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "buffalomozzarella",
+        "amount": 20
+      },
+      {
+        "production": "chees",
+        "recipe": "mozzarella",
+        "amount": 20
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 30
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 30
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 30
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 30
+      },
+      {
+        "production": "brickets",
+        "recipe": "brickets",
+        "amount": 150
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 5
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 5
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 10
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 10
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 10
+      }
+    ]
+  },
+  "DIESEL": {
+    "fillType": "DIESEL",
+    "producedBy": [
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Raps",
+        "amount": 1900
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Sonnenblumen",
+        "amount": 1800
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_SOYBEAN",
+        "amount": 1800
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_POPPY",
+        "amount": 2300
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 5
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 5
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 5
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 5
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 80
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARS",
+        "amount": 80
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 80
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "ORGANICCIGARETTE",
+        "amount": 80
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_wool",
+        "amount": 35
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_cotton",
+        "amount": 35
+      },
+      {
+        "production": "sawmill",
+        "recipe": "boards",
+        "amount": 100
+      },
+      {
+        "production": "sawmill",
+        "recipe": "planks",
+        "amount": 20
+      },
+      {
+        "production": "sawmill",
+        "recipe": "woodBeam",
+        "amount": 20
+      },
+      {
+        "production": "sawmill",
+        "recipe": "prefabWall",
+        "amount": 20
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 10
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 10
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 10
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 10
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 10
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 10
+      },
+      {
+        "production": "pellets",
+        "recipe": "STRAW_PELLETS",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "HAYPELLETS",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "PELLETS",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "COMPOST",
+        "amount": 540
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 4
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 4
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 4
+      },
+      {
+        "production": "paperMill",
+        "recipe": "cartonRoll",
+        "amount": 80
+      },
+      {
+        "production": "paperMill",
+        "recipe": "paperRoll",
+        "amount": 80
+      },
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 15
+      },
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 15
+      },
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 15
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 15
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 15
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 15
+      },
+      {
+        "production": "lime",
+        "recipe": "lime",
+        "amount": 10
+      },
+      {
+        "production": "lime",
+        "recipe": "stoneflour",
+        "amount": 10
+      },
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 100
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 10
+      },
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 3
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 23
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 23
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 23
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 23
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 15
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 15
+      },
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 8
+      },
+      {
+        "production": "glass",
+        "recipe": "bottel",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 5
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 5
+      },
+      {
+        "production": "fish",
+        "recipe": "fish",
+        "amount": 100
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelPlanks",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketPlanks",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubPlanks",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelBoards",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketBoards",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubBoards",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletBoards",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletsPlanks",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxBoards",
+        "amount": 20
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxPlanks",
+        "amount": 20
+      },
+      {
+        "production": "erde",
+        "recipe": "bergwerck",
+        "amount": 900
+      },
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 80
+      },
+      {
+        "production": "dosen",
+        "recipe": "beerbarrrel",
+        "amount": 80
+      },
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 80
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 2
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 25
+      },
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 25
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 100
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 100
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 100
+      },
+      {
+        "production": "ccm",
+        "recipe": "ccm",
+        "amount": 233
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 100
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 100
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 100
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 100
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 100
+      }
+    ]
+  },
+  "BOTTEL": {
+    "fillType": "BOTTEL",
+    "producedBy": [
+      {
+        "production": "glass",
+        "recipe": "bottel",
+        "amount": 1560
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 150
+      },
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 150
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 150
+      },
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 150
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 600
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 600
+      },
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 100
+      },
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 80
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 100
+      },
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 100
+      }
+    ]
+  },
+  "WINE": {
+    "fillType": "WINE",
+    "producedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "WINE",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "APPLE": {
+    "fillType": "APPLE",
+    "producedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 1060
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 2000
+      },
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 500
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 1500
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 200
+      }
+    ]
+  },
+  "APPLEWINE": {
+    "fillType": "APPLEWINE",
+    "producedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "APPLEWINE",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PEARS": {
+    "fillType": "PEARS",
+    "producedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 1150
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 2000
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 3000
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 2000
+      }
+    ]
+  },
+  "PEAREWINE": {
+    "fillType": "PEAREWINE",
+    "producedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "PEAREWINE",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PEACH": {
+    "fillType": "PEACH",
+    "producedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 1005
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 2000
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 3000
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 200
+      }
+    ]
+  },
+  "PEACHEWINE": {
+    "fillType": "PEACHEWINE",
+    "producedBy": [
+      {
+        "production": "winzerei",
+        "recipe": "PEACHEWINE",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "TOBACCO": {
+    "fillType": "TOBACCO",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 2500
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARS",
+        "amount": 2500
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 1500
+      }
+    ]
+  },
+  "PAPERROLL": {
+    "fillType": "PAPERROLL",
+    "producedBy": [
+      {
+        "production": "paperMill",
+        "recipe": "paperRoll",
+        "amount": 342
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 250
+      },
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 200
+      }
+    ]
+  },
+  "CIGARETTE": {
+    "fillType": "CIGARETTE",
+    "producedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARETTE",
+        "amount": 1650
+      }
+    ],
+    "usedBy": []
+  },
+  "CIGARS": {
+    "fillType": "CIGARS",
+    "producedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "CIGARS",
+        "amount": 2200
+      }
+    ],
+    "usedBy": []
+  },
+  "HEMP": {
+    "fillType": "HEMP",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 1500
+      },
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "ORGANICCIGARETTE",
+        "amount": 1500
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "hemp_oil",
+        "amount": 2000
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 350
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 450
+      }
+    ]
+  },
+  "TOBACCOPIPE": {
+    "fillType": "TOBACCOPIPE",
+    "producedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "TOBACCOPIPE",
+        "amount": 2100
+      }
+    ],
+    "usedBy": []
+  },
+  "ORGANICCIGARETTE": {
+    "fillType": "ORGANICCIGARETTE",
+    "producedBy": [
+      {
+        "production": "thueringerRauchzeichenGmbH",
+        "recipe": "ORGANICCIGARETTE",
+        "amount": 620
+      }
+    ],
+    "usedBy": []
+  },
+  "WOOL": {
+    "fillType": "WOOL",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "spinnery",
+        "recipe": "fabric_wool",
+        "amount": 2000
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 400
+      }
+    ]
+  },
+  "FABRIC": {
+    "fillType": "FABRIC",
+    "producedBy": [
+      {
+        "production": "spinnery",
+        "recipe": "fabric_wool",
+        "amount": 1200
+      },
+      {
+        "production": "spinnery",
+        "recipe": "fabric_cotton",
+        "amount": 1200
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 1500
+      }
+    ]
+  },
+  "COTTON": {
+    "fillType": "COTTON",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "spinnery",
+        "recipe": "fabric_cotton",
+        "amount": 2000
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 500
+      },
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 500
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 450
+      },
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 700
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 350
+      }
+    ]
+  },
+  "FERTILIZER": {
+    "fillType": "FERTILIZER",
+    "producedBy": [
+      {
+        "production": "duenger",
+        "recipe": "fertilizer",
+        "amount": 2100
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer1",
+        "amount": 2100
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "seed",
+        "recipe": "seeds",
+        "amount": 300
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds1",
+        "amount": 200
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds2",
+        "amount": 200
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "tomato",
+        "amount": 1100
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "lettuce",
+        "amount": 100
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "strawberry",
+        "amount": 1300
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "springOnion",
+        "amount": 50
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "napaCabbage",
+        "amount": 60
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "chilli",
+        "amount": 60
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "garlic",
+        "amount": 50
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "cucumber",
+        "amount": 60
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "pepper",
+        "amount": 60
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "tomato",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "lettuce",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "strawberry",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "springOnion",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "napaCabbage",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "chilli",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "garlic",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "cucumber",
+        "amount": 2
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "pepper",
+        "amount": 2
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds",
+        "amount": 15
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds1",
+        "amount": 15
+      }
+    ]
+  },
+  "WHEAT": {
+    "fillType": "WHEAT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "seed",
+        "recipe": "seeds",
+        "amount": 1000
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 600
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourWheat",
+        "amount": 1250
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 400
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 800
+      },
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 1000
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds",
+        "amount": 30
+      }
+    ]
+  },
+  "SEEDS": {
+    "fillType": "SEEDS",
+    "producedBy": [
+      {
+        "production": "seed",
+        "recipe": "seeds",
+        "amount": 1300
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds1",
+        "amount": 1300
+      },
+      {
+        "production": "seed",
+        "recipe": "seeds2",
+        "amount": 1300
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds",
+        "amount": 18
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds1",
+        "amount": 18
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "tomato",
+        "amount": 1300
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "lettuce",
+        "amount": 120
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "strawberry",
+        "amount": 1400
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "springOnion",
+        "amount": 120
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "napaCabbage",
+        "amount": 50
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "chilli",
+        "amount": 80
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "garlic",
+        "amount": 100
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "cucumber",
+        "amount": 100
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "pepper",
+        "amount": 90
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "tomato",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "lettuce",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "strawberry",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "springOnion",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "napaCabbage",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "chilli",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "garlic",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "cucumber",
+        "amount": 1
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "pepper",
+        "amount": 1
+      }
+    ]
+  },
+  "BARLEY": {
+    "fillType": "BARLEY",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "seed",
+        "recipe": "seeds1",
+        "amount": 1000
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 510
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourBarley",
+        "amount": 1300
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 400
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 1000
+      },
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 1400
+      },
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 1500
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 200
+      },
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 1000
+      },
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 1000
+      },
+      {
+        "production": "alpro",
+        "recipe": "seeds1",
+        "amount": 30
+      }
+    ]
+  },
+  "RYE": {
+    "fillType": "RYE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "seed",
+        "recipe": "seeds2",
+        "amount": 1000
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRye",
+        "amount": 1300
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 400
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 1000
+      }
+    ]
+  },
+  "LIQUIDFERTILIZER": {
+    "fillType": "LIQUIDFERTILIZER",
+    "producedBy": [
+      {
+        "production": "duenger",
+        "recipe": "fertilizer2",
+        "amount": 2000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "seed",
+        "recipe": "herbicide",
+        "amount": 800
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 12
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 12
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 12
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 12
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 12
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 12
+      }
+    ]
+  },
+  "SILAGE_ADDITIVE": {
+    "fillType": "SILAGE_ADDITIVE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "seed",
+        "recipe": "herbicide",
+        "amount": 350
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer2",
+        "amount": 500
+      }
+    ]
+  },
+  "HERBICIDE": {
+    "fillType": "HERBICIDE",
+    "producedBy": [
+      {
+        "production": "seed",
+        "recipe": "herbicide",
+        "amount": 1650
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 70
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 70
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 75
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 75
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 70
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 70
+      }
+    ]
+  },
+  "MILK": {
+    "fillType": "MILK",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 2000
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 2000
+      },
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 2000
+      },
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 700
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 700
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 700
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 700
+      },
+      {
+        "production": "dairy",
+        "recipe": "milkBottled",
+        "amount": 1000
+      },
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 1000
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 2000
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_milk",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese",
+        "amount": 2000
+      },
+      {
+        "production": "chees",
+        "recipe": "mozzarella",
+        "amount": 1000
+      }
+    ]
+  },
+  "CHOCOLATE": {
+    "fillType": "CHOCOLATE",
+    "producedBy": [
+      {
+        "production": "schokolade",
+        "recipe": "schokolade",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn3",
+        "amount": 150
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 250
+      },
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 500
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 300
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 250
+      }
+    ]
+  },
+  "CHOCOLATEGRAPE": {
+    "fillType": "CHOCOLATEGRAPE",
+    "producedBy": [
+      {
+        "production": "schokolade",
+        "recipe": "schokolade1",
+        "amount": 700
+      }
+    ],
+    "usedBy": []
+  },
+  "STRAWBERRY": {
+    "fillType": "STRAWBERRY",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "strawberry",
+        "amount": 9301
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "strawberry",
+        "amount": 8
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 1000
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 3000
+      },
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 500
+      },
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 1500
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 300
+      }
+    ]
+  },
+  "CHOCOLATEGRAPESTRAWBERRY": {
+    "fillType": "CHOCOLATEGRAPESTRAWBERRY",
+    "producedBy": [
+      {
+        "production": "schokolade",
+        "recipe": "schokolade2",
+        "amount": 700
+      }
+    ],
+    "usedBy": []
+  },
+  "CLOTHES": {
+    "fillType": "CLOTHES",
+    "producedBy": [
+      {
+        "production": "schneider",
+        "recipe": "clothes",
+        "amount": 1000
+      },
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 620
+      }
+    ],
+    "usedBy": []
+  },
+  "LEATHER": {
+    "fillType": "LEATHER",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "schneider",
+        "recipe": "LEATHER",
+        "amount": 1100
+      }
+    ]
+  },
+  "DIESEL1": {
+    "fillType": "DIESEL1",
+    "producedBy": [
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Raps",
+        "amount": 1200
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Sonnenblumen",
+        "amount": 1200
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_SOYBEAN",
+        "amount": 1200
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_POPPY",
+        "amount": 1200
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "schmirmittel",
+        "recipe": "schmirmittel",
+        "amount": 1200
+      }
+    ]
+  },
+  "WOOD": {
+    "fillType": "WOOD",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "sawmill",
+        "recipe": "boards",
+        "amount": 1000
+      },
+      {
+        "production": "sawmill",
+        "recipe": "planks",
+        "amount": 856
+      },
+      {
+        "production": "sawmill",
+        "recipe": "woodBeam",
+        "amount": 750
+      },
+      {
+        "production": "sawmill",
+        "recipe": "prefabWall",
+        "amount": 412
+      }
+    ]
+  },
+  "BOARDS": {
+    "fillType": "BOARDS",
+    "producedBy": [
+      {
+        "production": "sawmill",
+        "recipe": "boards",
+        "amount": 990
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "barrelBoards",
+        "amount": 250
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketBoards",
+        "amount": 100
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubBoards",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxBoards",
+        "amount": 170
+      }
+    ]
+  },
+  "WOODCHIPS": {
+    "fillType": "WOODCHIPS",
+    "producedBy": [
+      {
+        "production": "sawmill",
+        "recipe": "boards",
+        "amount": 50
+      },
+      {
+        "production": "sawmill",
+        "recipe": "planks",
+        "amount": 50
+      },
+      {
+        "production": "sawmill",
+        "recipe": "woodBeam",
+        "amount": 450
+      },
+      {
+        "production": "sawmill",
+        "recipe": "prefabWall",
+        "amount": 450
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelPlanks",
+        "amount": 90
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketPlanks",
+        "amount": 90
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubPlanks",
+        "amount": 90
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelBoards",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketBoards",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubBoards",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletBoards",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletsPlanks",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxBoards",
+        "amount": 60
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxPlanks",
+        "amount": 60
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "pellets",
+        "recipe": "PELLETS",
+        "amount": 2000
+      },
+      {
+        "production": "paperMill",
+        "recipe": "cartonRoll",
+        "amount": 1400
+      },
+      {
+        "production": "paperMill",
+        "recipe": "paperRoll",
+        "amount": 650
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 1000
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 1000
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 1000
+      },
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 500
+      },
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 300
+      },
+      {
+        "production": "brickets",
+        "recipe": "brickets",
+        "amount": 2000
+      }
+    ]
+  },
+  "PLANKS": {
+    "fillType": "PLANKS",
+    "producedBy": [
+      {
+        "production": "sawmill",
+        "recipe": "planks",
+        "amount": 560
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "barrelPlanks",
+        "amount": 170
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketPlanks",
+        "amount": 50
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubPlanks",
+        "amount": 75
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletsPlanks",
+        "amount": 150
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxPlanks",
+        "amount": 250
+      }
+    ]
+  },
+  "WOODBEAM": {
+    "fillType": "WOODBEAM",
+    "producedBy": [
+      {
+        "production": "sawmill",
+        "recipe": "woodBeam",
+        "amount": 600
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "palletBoards",
+        "amount": 600
+      }
+    ]
+  },
+  "PREFABWALL": {
+    "fillType": "PREFABWALL",
+    "producedBy": [
+      {
+        "production": "sawmill",
+        "recipe": "prefabWall",
+        "amount": 100
+      }
+    ],
+    "usedBy": []
+  },
+  "APPLEJUICE": {
+    "fillType": "APPLEJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 1300
+      }
+    ],
+    "usedBy": []
+  },
+  "COMPOST": {
+    "fillType": "COMPOST",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "APPLEJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 50
+      },
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 50
+      },
+      {
+        "production": "pellets",
+        "recipe": "COMPOST",
+        "amount": 4500
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 104
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 104
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 104
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 104
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 104
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 104
+      }
+    ]
+  },
+  "GRAPEJUICE": {
+    "fillType": "GRAPEJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 900
+      }
+    ],
+    "usedBy": []
+  },
+  "RAISINS": {
+    "fillType": "RAISINS",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "GRAPEJUICE",
+        "amount": 310
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 250
+      }
+    ]
+  },
+  "STRAWBERRYJUICE": {
+    "fillType": "STRAWBERRYJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "STRAWBERRYJUICE",
+        "amount": 1200
+      }
+    ],
+    "usedBy": []
+  },
+  "CHERRY": {
+    "fillType": "CHERRY",
+    "producedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 3000
+      },
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 1500
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 200
+      }
+    ]
+  },
+  "CHERRYJUICE": {
+    "fillType": "CHERRYJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "CHERRYJUICE",
+        "amount": 1300
+      }
+    ],
+    "usedBy": []
+  },
+  "CARROT": {
+    "fillType": "CARROT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 2000
+      }
+    ]
+  },
+  "CARROTJUICE": {
+    "fillType": "CARROTJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "CARROTJUICE",
+        "amount": 1100
+      }
+    ],
+    "usedBy": []
+  },
+  "PLUMS": {
+    "fillType": "PLUMS",
+    "producedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 1005
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 3000
+      }
+    ]
+  },
+  "PLUMSJUICE": {
+    "fillType": "PLUMSJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "PLUMSJUICE",
+        "amount": 1300
+      }
+    ],
+    "usedBy": []
+  },
+  "PEACHJUICE": {
+    "fillType": "PEACHJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "PEACHJUICE",
+        "amount": 1300
+      }
+    ],
+    "usedBy": []
+  },
+  "TOMATO": {
+    "fillType": "TOMATO",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "tomato",
+        "amount": 7801
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "tomato",
+        "amount": 4
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 1800
+      },
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 500
+      },
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 500
+      },
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 2000
+      }
+    ]
+  },
+  "TOMATOJUICE": {
+    "fillType": "TOMATOJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "TOMATOJUICE",
+        "amount": 1300
+      }
+    ],
+    "usedBy": []
+  },
+  "BEETROOT": {
+    "fillType": "BEETROOT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 2000
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 2000
+      }
+    ]
+  },
+  "BEETROOTJUICE": {
+    "fillType": "BEETROOTJUICE",
+    "producedBy": [
+      {
+        "production": "saft",
+        "recipe": "BEETROOTJUICE",
+        "amount": 1100
+      }
+    ],
+    "usedBy": []
+  },
+  "POTATO": {
+    "fillType": "POTATO",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 1500
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 500
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 1205
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 900
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 550
+      },
+      {
+        "production": "kartoffelschetzel",
+        "recipe": "kartoffelschetzel",
+        "amount": 1000
+      }
+    ]
+  },
+  "SUNFLOWER_OIL": {
+    "fillType": "SUNFLOWER_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "sunflower_oil",
+        "amount": 1050
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 450
+      }
+    ]
+  },
+  "POTATOCHIPS": {
+    "fillType": "POTATOCHIPS",
+    "producedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 500
+      }
+    ],
+    "usedBy": []
+  },
+  "PIGFOOD": {
+    "fillType": "PIGFOOD",
+    "producedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "potatoChips_sunflowerOil",
+        "amount": 50
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 50
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 50
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 50
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "sunflower_oil",
+        "amount": 10
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "canola_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "olive_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_longGrainRice",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_rice",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "hemp_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "lavender_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "POPPY_OIL",
+        "amount": 12
+      },
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 45
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 1200
+      }
+    ],
+    "usedBy": []
+  },
+  "CANOLA_OIL": {
+    "fillType": "CANOLA_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "canola_oil",
+        "amount": 1801
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 450
+      },
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 450
+      }
+    ]
+  },
+  "POTATOWEDGES": {
+    "fillType": "POTATOWEDGES",
+    "producedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "POTATOWEDGES",
+        "amount": 550
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 450
+      }
+    ]
+  },
+  "OLIVE_OIL": {
+    "fillType": "OLIVE_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "olive_oil",
+        "amount": 1050
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 450
+      }
+    ]
+  },
+  "DUMPLINGS": {
+    "fillType": "DUMPLINGS",
+    "producedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "DUMPLINGS",
+        "amount": 800
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 400
+      }
+    ]
+  },
+  "FRIES": {
+    "fillType": "FRIES",
+    "producedBy": [
+      {
+        "production": "potatoProduction",
+        "recipe": "FRIES",
+        "amount": 620
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 250
+      }
+    ]
+  },
+  "MAIZE": {
+    "fillType": "MAIZE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn",
+        "amount": 2000
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn1",
+        "amount": 1900
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn3",
+        "amount": 1700
+      },
+      {
+        "production": "popcorn",
+        "recipe": "popcorn4",
+        "amount": 1800
+      },
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 500
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 415
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 415
+      },
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 1000
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 1000
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 1000
+      },
+      {
+        "production": "ccm",
+        "recipe": "ccm",
+        "amount": 2000
+      }
+    ]
+  },
+  "POPCORN": {
+    "fillType": "POPCORN",
+    "producedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "SUGARPOPCORN": {
+    "fillType": "SUGARPOPCORN",
+    "producedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn1",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "CHOCOLATEPOPCORN": {
+    "fillType": "CHOCOLATEPOPCORN",
+    "producedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn3",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "CHEESE": {
+    "fillType": "CHEESE",
+    "producedBy": [
+      {
+        "production": "chees",
+        "recipe": "cheese",
+        "amount": 890
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn4",
+        "amount": 150
+      },
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 30
+      },
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 400
+      }
+    ]
+  },
+  "CHEESEPOPCORN": {
+    "fillType": "CHEESEPOPCORN",
+    "producedBy": [
+      {
+        "production": "popcorn",
+        "recipe": "popcorn4",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "EGG": {
+    "fillType": "EGG",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 50
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 500
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 500
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 500
+      },
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 70
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 70
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 70
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 70
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 70
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 500
+      }
+    ]
+  },
+  "FLOUR": {
+    "fillType": "FLOUR",
+    "producedBy": [
+      {
+        "production": "grainMill",
+        "recipe": "flourWheat",
+        "amount": 750
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourBarley",
+        "amount": 800
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourOat",
+        "amount": 850
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourSorghum",
+        "amount": 1350
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRye",
+        "amount": 900
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 600
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 1000
+      },
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 500
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 500
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 500
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 400
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 500
+      },
+      {
+        "production": "bakery",
+        "recipe": "bread",
+        "amount": 2000
+      }
+    ]
+  },
+  "PIZZA": {
+    "fillType": "PIZZA",
+    "producedBy": [
+      {
+        "production": "pizza",
+        "recipe": "PIZZA",
+        "amount": 1350
+      }
+    ],
+    "usedBy": []
+  },
+  "STRAW": {
+    "fillType": "STRAW",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "pellets",
+        "recipe": "STRAW_PELLETS",
+        "amount": 2000
+      },
+      {
+        "production": "pellets",
+        "recipe": "COMPOST",
+        "amount": 15000
+      }
+    ]
+  },
+  "STRAW_PELLETS": {
+    "fillType": "STRAW_PELLETS",
+    "producedBy": [
+      {
+        "production": "pellets",
+        "recipe": "STRAW_PELLETS",
+        "amount": 4200
+      }
+    ],
+    "usedBy": []
+  },
+  "DRYGRASS_WINDROW": {
+    "fillType": "DRYGRASS_WINDROW",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "pellets",
+        "recipe": "HAYPELLETS",
+        "amount": 2000
+      }
+    ]
+  },
+  "HAY_PELLETS": {
+    "fillType": "HAY_PELLETS",
+    "producedBy": [
+      {
+        "production": "pellets",
+        "recipe": "HAYPELLETS",
+        "amount": 4200
+      }
+    ],
+    "usedBy": []
+  },
+  "PELLETS": {
+    "fillType": "PELLETS",
+    "producedBy": [
+      {
+        "production": "pellets",
+        "recipe": "PELLETS",
+        "amount": 4200
+      }
+    ],
+    "usedBy": []
+  },
+  "MANURE": {
+    "fillType": "MANURE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "pellets",
+        "recipe": "COMPOST",
+        "amount": 1500
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer",
+        "amount": 5000
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasManure",
+        "amount": 2020
+      }
+    ]
+  },
+  "LIQUIDMANURE": {
+    "fillType": "LIQUIDMANURE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "pellets",
+        "recipe": "COMPOST",
+        "amount": 1500
+      },
+      {
+        "production": "duenger",
+        "recipe": "fertilizer2",
+        "amount": 9000
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasLiquidManure",
+        "amount": 2020
+      }
+    ]
+  },
+  "PASTA": {
+    "fillType": "PASTA",
+    "producedBy": [
+      {
+        "production": "pasta",
+        "recipe": "NUDELN",
+        "amount": 1000
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 900
+      },
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 950
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 500
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 1000
+      }
+    ]
+  },
+  "WHOLEWHEATFLOUR": {
+    "fillType": "WHOLEWHEATFLOUR",
+    "producedBy": [
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 1246
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "pasta",
+        "recipe": "NUDELN1",
+        "amount": 1000
+      },
+      {
+        "production": "bakery",
+        "recipe": "FARMERSBREAD",
+        "amount": 2000
+      },
+      {
+        "production": "bakery",
+        "recipe": "POPPYBREAD",
+        "amount": 1900
+      }
+    ]
+  },
+  "RICEFLOUR": {
+    "fillType": "RICEFLOUR",
+    "producedBy": [
+      {
+        "production": "grainMill",
+        "recipe": "flourRiceLongGrain",
+        "amount": 1246
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRice",
+        "amount": 1500
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "pasta",
+        "recipe": "NUDELN2",
+        "amount": 900
+      },
+      {
+        "production": "bakery",
+        "recipe": "breadRiceFlour",
+        "amount": 1735
+      }
+    ]
+  },
+  "CARTONROLL": {
+    "fillType": "CARTONROLL",
+    "producedBy": [
+      {
+        "production": "paperMill",
+        "recipe": "cartonRoll",
+        "amount": 500
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "karton",
+        "recipe": "karton",
+        "amount": 400
+      }
+    ]
+  },
+  "SUNFLOWER": {
+    "fillType": "SUNFLOWER",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "sunflower_oil",
+        "amount": 3000
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Sonnenblumen",
+        "amount": 2000
+      }
+    ]
+  },
+  "woodenBox": {
+    "fillType": "woodenBox",
+    "producedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxBoards",
+        "amount": 350
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxPlanks",
+        "amount": 350
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "sunflower_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "canola_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "olive_oil",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_longGrainRice",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_rice",
+        "amount": 12
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "hemp_oil",
+        "amount": 30
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "lavender_oil",
+        "amount": 30
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "POPPY_OIL",
+        "amount": 30
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "springOnion",
+        "amount": 40
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "napaCabbage",
+        "amount": 40
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "garlic",
+        "amount": 40
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "cucumber",
+        "amount": 40
+      },
+      {
+        "production": "greenhouseLarge",
+        "recipe": "pepper",
+        "amount": 40
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APPLE",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PLUMS",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEARS",
+        "amount": 30
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "PEACH",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 20
+      },
+      {
+        "production": "fruchtLand",
+        "recipe": "CHERRY",
+        "amount": 20
+      }
+    ]
+  },
+  "CANOLA": {
+    "fillType": "CANOLA",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "canola_oil",
+        "amount": 5200
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_Raps",
+        "amount": 2000
+      }
+    ]
+  },
+  "OLIVE": {
+    "fillType": "OLIVE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "olive_oil",
+        "amount": 3000
+      }
+    ]
+  },
+  "RICELONGGRAIN": {
+    "fillType": "RICELONGGRAIN",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_longGrainRice",
+        "amount": 4000
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRiceLongGrain",
+        "amount": 1300
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 2000
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 1000
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 1700
+      }
+    ]
+  },
+  "RICE_OIL": {
+    "fillType": "RICE_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_longGrainRice",
+        "amount": 930
+      },
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_rice",
+        "amount": 1350
+      }
+    ],
+    "usedBy": []
+  },
+  "RICE": {
+    "fillType": "RICE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "rice_oil_rice",
+        "amount": 3000
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourRice",
+        "amount": 1100
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 1000
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 1000
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 1500
+      }
+    ]
+  },
+  "HEMP_OIL": {
+    "fillType": "HEMP_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "hemp_oil",
+        "amount": 1050
+      }
+    ],
+    "usedBy": []
+  },
+  "LAVENDER": {
+    "fillType": "LAVENDER",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "lavender_oil",
+        "amount": 2000
+      },
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 350
+      },
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 600
+      },
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 200
+      }
+    ]
+  },
+  "LAVENDER_OIL": {
+    "fillType": "LAVENDER_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "lavender_oil",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "POPPY": {
+    "fillType": "POPPY",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "POPPY_OIL",
+        "amount": 2000
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 250
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_POPPY",
+        "amount": 2200
+      },
+      {
+        "production": "bakery",
+        "recipe": "POPPYBREAD",
+        "amount": 200
+      }
+    ]
+  },
+  "POPPY_OIL": {
+    "fillType": "POPPY_OIL",
+    "producedBy": [
+      {
+        "production": "oilPlant",
+        "recipe": "POPPY_OIL",
+        "amount": 1050
+      }
+    ],
+    "usedBy": []
+  },
+  "LETTUCE": {
+    "fillType": "LETTUCE",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "lettuce",
+        "amount": 1001
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "lettuce",
+        "amount": 4
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 500
+      }
+    ]
+  },
+  "PEPPER": {
+    "fillType": "PEPPER",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "pepper",
+        "amount": 1301
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "pepper",
+        "amount": 15
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 500
+      },
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 300
+      }
+    ]
+  },
+  "CUCUMBER": {
+    "fillType": "CUCUMBER",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "cucumber",
+        "amount": 1001
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "cucumber",
+        "amount": 6
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 500
+      }
+    ]
+  },
+  "MISCHSALAT": {
+    "fillType": "MISCHSALAT",
+    "producedBy": [
+      {
+        "production": "mischsalat",
+        "recipe": "MISCHSALAT",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 400
+      }
+    ]
+  },
+  "OAT": {
+    "fillType": "OAT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 450
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 3000
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 3000
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 3000
+      },
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 3000
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 1000
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 1000
+      }
+    ]
+  },
+  "SOYBEAN": {
+    "fillType": "SOYBEAN",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 300
+      },
+      {
+        "production": "mineralfutter",
+        "recipe": "pigFood",
+        "amount": 350
+      },
+      {
+        "production": "diesel",
+        "recipe": "Diesel_SOYBEAN",
+        "amount": 2000
+      }
+    ]
+  },
+  "MINERAL_FEED": {
+    "fillType": "MINERAL_FEED",
+    "producedBy": [
+      {
+        "production": "mineralfutter",
+        "recipe": "mineralFeed",
+        "amount": 1200
+      }
+    ],
+    "usedBy": []
+  },
+  "JAMJAR": {
+    "fillType": "JAMJAR",
+    "producedBy": [
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 1100
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 100
+      },
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 100
+      },
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 100
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 100
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 100
+      },
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 100
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 250
+      }
+    ]
+  },
+  "STRAWBERRY_JAM": {
+    "fillType": "STRAWBERRY_JAM",
+    "producedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "JAMSTRAWBERRY",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 250
+      }
+    ]
+  },
+  "CHERRY_JAM": {
+    "fillType": "CHERRY_JAM",
+    "producedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "CHERRYJAM",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "GRAPE_JAM": {
+    "fillType": "GRAPE_JAM",
+    "producedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "GRAPEJAM",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PEACH_JAM": {
+    "fillType": "PEACH_JAM",
+    "producedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "PEACHJAM",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PEAR_JAM": {
+    "fillType": "PEAR_JAM",
+    "producedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "PEARJAM",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PLUMS_JAM": {
+    "fillType": "PLUMS_JAM",
+    "producedBy": [
+      {
+        "production": "marmelade",
+        "recipe": "PLUMSJAM",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "STONE": {
+    "fillType": "STONE",
+    "producedBy": [
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 900
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "lime",
+        "recipe": "lime",
+        "amount": 1000
+      },
+      {
+        "production": "lime",
+        "recipe": "stoneflour",
+        "amount": 2000
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 250
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 250
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 250
+      }
+    ]
+  },
+  "LIME": {
+    "fillType": "LIME",
+    "producedBy": [
+      {
+        "production": "lime",
+        "recipe": "lime",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "STONEFLOUR": {
+    "fillType": "STONEFLOUR",
+    "producedBy": [
+      {
+        "production": "lime",
+        "recipe": "stoneflour",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "MILK_BOTTLED": {
+    "fillType": "MILK_BOTTLED",
+    "producedBy": [
+      {
+        "production": "dairy",
+        "recipe": "milkBottled",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 250
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 250
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 250
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 250
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 250
+      }
+    ]
+  },
+  "BUTTER": {
+    "fillType": "BUTTER",
+    "producedBy": [
+      {
+        "production": "chees",
+        "recipe": "butter_milk",
+        "amount": 470
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_sheepmilk",
+        "amount": 625
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_goatMilk",
+        "amount": 625
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_buffaloMilk",
+        "amount": 750
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 45
+      },
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 45
+      },
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 45
+      },
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 45
+      },
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 45
+      }
+    ]
+  },
+  "STRAWBERRYCAKE": {
+    "fillType": "STRAWBERRYCAKE",
+    "producedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "cake",
+        "amount": 700
+      }
+    ],
+    "usedBy": []
+  },
+  "CHOCOLATECAKE": {
+    "fillType": "CHOCOLATECAKE",
+    "producedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "chocolatecake",
+        "amount": 650
+      }
+    ],
+    "usedBy": []
+  },
+  "APPLEPIE": {
+    "fillType": "APPLEPIE",
+    "producedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "applepie",
+        "amount": 700
+      }
+    ],
+    "usedBy": []
+  },
+  "BERLINER": {
+    "fillType": "BERLINER",
+    "producedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "BERLINER",
+        "amount": 820
+      }
+    ],
+    "usedBy": []
+  },
+  "POPPYBUNS": {
+    "fillType": "POPPYBUNS",
+    "producedBy": [
+      {
+        "production": "konditorei",
+        "recipe": "POPPYBUNS",
+        "amount": 650
+      }
+    ],
+    "usedBy": []
+  },
+  "DIRT": {
+    "fillType": "DIRT",
+    "producedBy": [
+      {
+        "production": "erde",
+        "recipe": "bergwerck",
+        "amount": 4001
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 6000
+      }
+    ]
+  },
+  "IRONORE": {
+    "fillType": "IRONORE",
+    "producedBy": [
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 1980
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 700
+      },
+      {
+        "production": "dosen",
+        "recipe": "beerbarrrel",
+        "amount": 700
+      },
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 300
+      }
+    ]
+  },
+  "SAND": {
+    "fillType": "SAND",
+    "producedBy": [
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 1201
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 400
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 400
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 400
+      }
+    ]
+  },
+  "GRAVEL": {
+    "fillType": "GRAVEL",
+    "producedBy": [
+      {
+        "production": "kieswerck",
+        "recipe": "mineralFeed",
+        "amount": 1201
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 400
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 400
+      },
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 400
+      }
+    ]
+  },
+  "KETSCHUP": {
+    "fillType": "KETSCHUP",
+    "producedBy": [
+      {
+        "production": "ketschup",
+        "recipe": "KETSCHUP",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 250
+      }
+    ]
+  },
+  "POTATO_CUT": {
+    "fillType": "POTATO_CUT",
+    "producedBy": [
+      {
+        "production": "kartoffelschetzel",
+        "recipe": "kartoffelschetzel",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "bga",
+        "recipe": "biogasPotatoCut",
+        "amount": 1010
+      }
+    ]
+  },
+  "APPLEICECREAM": {
+    "fillType": "APPLEICECREAM",
+    "producedBy": [
+      {
+        "production": "icecream",
+        "recipe": "appleice",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "STRAWBERRYICECREAM": {
+    "fillType": "STRAWBERRYICECREAM",
+    "producedBy": [
+      {
+        "production": "icecream",
+        "recipe": "strawberryice",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "CHOCOLATEICECREAM": {
+    "fillType": "CHOCOLATEICECREAM",
+    "producedBy": [
+      {
+        "production": "icecream",
+        "recipe": "chocoice",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "CHERRYICE": {
+    "fillType": "CHERRYICE",
+    "producedBy": [
+      {
+        "production": "icecream",
+        "recipe": "cherry",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "GOASMEAT": {
+    "fillType": "GOASMEAT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 500
+      }
+    ]
+  },
+  "CHILLI": {
+    "fillType": "CHILLI",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "chilli",
+        "amount": 1201
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "chilli",
+        "amount": 8
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 200
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 1000
+      }
+    ]
+  },
+  "SPRING_ONION": {
+    "fillType": "SPRING_ONION",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "springOnion",
+        "amount": 1751
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "springOnion",
+        "amount": 12
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 300
+      },
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 200
+      },
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 250
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 1000
+      }
+    ]
+  },
+  "GOASPOTATOWEDGES": {
+    "fillType": "GOASPOTATOWEDGES",
+    "producedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "GOASPOTATOWEDGES",
+        "amount": 750
+      }
+    ],
+    "usedBy": []
+  },
+  "STEAK": {
+    "fillType": "STEAK",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 250
+      }
+    ]
+  },
+  "GARLIC": {
+    "fillType": "GARLIC",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "garlic",
+        "amount": 1201
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "garlic",
+        "amount": 6
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 200
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 1000
+      }
+    ]
+  },
+  "REDCABBAGE": {
+    "fillType": "REDCABBAGE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 300
+      }
+    ]
+  },
+  "COWDUMPLINGS": {
+    "fillType": "COWDUMPLINGS",
+    "producedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "COWDUMPLINGS",
+        "amount": 800
+      }
+    ],
+    "usedBy": []
+  },
+  "HAM": {
+    "fillType": "HAM",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 400
+      }
+    ]
+  },
+  "CURRYWURST": {
+    "fillType": "CURRYWURST",
+    "producedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CURRYWURST",
+        "amount": 600
+      }
+    ],
+    "usedBy": []
+  },
+  "MUTTON": {
+    "fillType": "MUTTON",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 400
+      }
+    ]
+  },
+  "RICE_BOXES": {
+    "fillType": "RICE_BOXES",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 720
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 500
+      }
+    ]
+  },
+  "PRESERVEDCARROTS": {
+    "fillType": "PRESERVEDCARROTS",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 250
+      }
+    ]
+  },
+  "MUTTONRICE_BOXES": {
+    "fillType": "MUTTONRICE_BOXES",
+    "producedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "MUTTONRICE_BOXES",
+        "amount": 750
+      }
+    ],
+    "usedBy": []
+  },
+  "CHICKENFILLET": {
+    "fillType": "CHICKENFILLET",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 400
+      }
+    ]
+  },
+  "CHICKENSALAD": {
+    "fillType": "CHICKENSALAD",
+    "producedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "CHICKENSALAD",
+        "amount": 800
+      }
+    ],
+    "usedBy": []
+  },
+  "RABBITMEAT": {
+    "fillType": "RABBITMEAT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 400
+      }
+    ]
+  },
+  "CANNED_PEAS": {
+    "fillType": "CANNED_PEAS",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 2520
+      }
+    ]
+  },
+  "RABBITPASTA": {
+    "fillType": "RABBITPASTA",
+    "producedBy": [
+      {
+        "production": "happahappa",
+        "recipe": "RABBITPASTA",
+        "amount": 780
+      }
+    ],
+    "usedBy": []
+  },
+  "OATMEAL": {
+    "fillType": "OATMEAL",
+    "producedBy": [
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "OATMEALSTRAWBERRY": {
+    "fillType": "OATMEALSTRAWBERRY",
+    "producedBy": [
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken1",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "OATMEALCHOCOLATE": {
+    "fillType": "OATMEALCHOCOLATE",
+    "producedBy": [
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken3",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "HONEY": {
+    "fillType": "HONEY",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 300
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 100
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 100
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 120
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 120
+      }
+    ]
+  },
+  "OATMEALHONEY": {
+    "fillType": "OATMEALHONEY",
+    "producedBy": [
+      {
+        "production": "haferflocken",
+        "recipe": "haferflocken4",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "NAPACABBAGE": {
+    "fillType": "NAPACABBAGE",
+    "producedBy": [
+      {
+        "production": "greenhouseLarge",
+        "recipe": "napaCabbage",
+        "amount": 1001
+      },
+      {
+        "production": "greenHouseGlassLarge",
+        "recipe": "napaCabbage",
+        "amount": 6
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 1000
+      }
+    ]
+  },
+  "SPELT": {
+    "fillType": "SPELT",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "grainMill",
+        "recipe": "flourOat",
+        "amount": 1300
+      }
+    ]
+  },
+  "SORGHUM": {
+    "fillType": "SORGHUM",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "grainMill",
+        "recipe": "flourSorghum",
+        "amount": 1100
+      },
+      {
+        "production": "grainMill",
+        "recipe": "flourVollkorn",
+        "amount": 400
+      }
+    ]
+  },
+  "OLDGLASS": {
+    "fillType": "OLDGLASS",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 1000
+      },
+      {
+        "production": "glass",
+        "recipe": "bottel",
+        "amount": 2500
+      }
+    ]
+  },
+  "WOODENBOX": {
+    "fillType": "WOODENBOX",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "glass",
+        "recipe": "marmeladenglass",
+        "amount": 15
+      }
+    ]
+  },
+  "APRICOTS": {
+    "fillType": "APRICOTS",
+    "producedBy": [
+      {
+        "production": "fruchtLand",
+        "recipe": "APRICOTS",
+        "amount": 1105
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 2000
+      },
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 200
+      }
+    ]
+  },
+  "CANS": {
+    "fillType": "CANS",
+    "producedBy": [
+      {
+        "production": "dosen",
+        "recipe": "dosen",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCarrots",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBoxes",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 150
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 150
+      },
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 250
+      }
+    ]
+  },
+  "PARSNIP": {
+    "fillType": "PARSNIP",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 2000
+      }
+    ]
+  },
+  "PRESERVEDPARSNIP": {
+    "fillType": "PRESERVEDPARSNIP",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodParsnip",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PRESERVEDBEETROOT": {
+    "fillType": "PRESERVEDBEETROOT",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodBeetRoot",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "PEA": {
+    "fillType": "PEA",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodCannedPea",
+        "amount": 2000
+      }
+    ]
+  },
+  "SPINACH": {
+    "fillType": "SPINACH",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 1000
+      }
+    ]
+  },
+  "SPINACH_BAGS": {
+    "fillType": "SPINACH_BAGS",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodSpinachBags",
+        "amount": 1600
+      }
+    ],
+    "usedBy": []
+  },
+  "RICE_BAGS": {
+    "fillType": "RICE_BAGS",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodRiceBags",
+        "amount": 1450
+      }
+    ],
+    "usedBy": []
+  },
+  "GREENBEAN": {
+    "fillType": "GREENBEAN",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 2000
+      }
+    ]
+  },
+  "JARRED_GREENBEAN": {
+    "fillType": "JARRED_GREENBEAN",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodjarredGreenbean",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "FERMENTEDNAPACABBAGE": {
+    "fillType": "FERMENTEDNAPACABBAGE",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "preservedFoodFermentedNapaCabbage",
+        "amount": 1150
+      }
+    ],
+    "usedBy": []
+  },
+  "NOODLESOUP": {
+    "fillType": "NOODLESOUP",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "noodleSoupRiceFlour",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "RICEROLLS": {
+    "fillType": "RICEROLLS",
+    "producedBy": [
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRiceLongGrain",
+        "amount": 1000
+      },
+      {
+        "production": "foodFactory",
+        "recipe": "riceRollsRice",
+        "amount": 1350
+      }
+    ],
+    "usedBy": []
+  },
+  "CCM": {
+    "fillType": "CCM",
+    "producedBy": [
+      {
+        "production": "ccm",
+        "recipe": "ccm",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "fish",
+        "recipe": "fish",
+        "amount": 1000
+      }
+    ]
+  },
+  "FISH": {
+    "fillType": "FISH",
+    "producedBy": [
+      {
+        "production": "fish",
+        "recipe": "fish",
+        "amount": 1300
+      }
+    ],
+    "usedBy": []
+  },
+  "NAIL": {
+    "fillType": "NAIL",
+    "producedBy": [
+      {
+        "production": "dosen",
+        "recipe": "nail",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "barrelPlanks",
+        "amount": 150
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketPlanks",
+        "amount": 150
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubPlanks",
+        "amount": 150
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelBoards",
+        "amount": 150
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketBoards",
+        "amount": 150
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubBoards",
+        "amount": 50
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletBoards",
+        "amount": 50
+      },
+      {
+        "production": "europaletten",
+        "recipe": "palletsPlanks",
+        "amount": 50
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxBoards",
+        "amount": 50
+      },
+      {
+        "production": "europaletten",
+        "recipe": "woodenBoxPlanks",
+        "amount": 50
+      }
+    ]
+  },
+  "BARREL": {
+    "fillType": "BARREL",
+    "producedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "barrelPlanks",
+        "amount": 500
+      },
+      {
+        "production": "europaletten",
+        "recipe": "barrelBoards",
+        "amount": 450
+      }
+    ],
+    "usedBy": []
+  },
+  "BUCKET": {
+    "fillType": "BUCKET",
+    "producedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "bucketPlanks",
+        "amount": 450
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bucketBoards",
+        "amount": 450
+      }
+    ],
+    "usedBy": []
+  },
+  "BATHTUB": {
+    "fillType": "BATHTUB",
+    "producedBy": [
+      {
+        "production": "europaletten",
+        "recipe": "bathtubPlanks",
+        "amount": 470
+      },
+      {
+        "production": "europaletten",
+        "recipe": "bathtubBoards",
+        "amount": 250
+      }
+    ],
+    "usedBy": []
+  },
+  "DIGESTATE": {
+    "fillType": "DIGESTATE",
+    "producedBy": [
+      {
+        "production": "bga",
+        "recipe": "biogas",
+        "amount": 7635
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasLiquidManure",
+        "amount": 1818
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasManure",
+        "amount": 1818
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasSugarbeetCut",
+        "amount": 909
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasPotatoCut",
+        "amount": 909
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "duenger",
+        "recipe": "fertilizer1",
+        "amount": 5000
+      }
+    ]
+  },
+  "BEERBARRREL": {
+    "fillType": "BEERBARRREL",
+    "producedBy": [
+      {
+        "production": "dosen",
+        "recipe": "beerbarrrel",
+        "amount": 1000
+      }
+    ],
+    "usedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 1000
+      }
+    ]
+  },
+  "WHISKEY": {
+    "fillType": "WHISKEY",
+    "producedBy": [
+      {
+        "production": "destillerie",
+        "recipe": "Whiskey",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "VODKA": {
+    "fillType": "VODKA",
+    "producedBy": [
+      {
+        "production": "destillerie",
+        "recipe": "Wodka",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "RUM": {
+    "fillType": "RUM",
+    "producedBy": [
+      {
+        "production": "destillerie",
+        "recipe": "Rum",
+        "amount": 750
+      }
+    ],
+    "usedBy": []
+  },
+  "WILLIAMS": {
+    "fillType": "WILLIAMS",
+    "producedBy": [
+      {
+        "production": "destillerie",
+        "recipe": "WILLIAMS",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "MIRABELLELIQUOR": {
+    "fillType": "MIRABELLELIQUOR",
+    "producedBy": [
+      {
+        "production": "destillerie",
+        "recipe": "MIRABELLELIQUOR",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "GOATMILK": {
+    "fillType": "GOATMILK",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "dairy",
+        "recipe": "goatmilkBottled",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_goatMilk",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "goatcheese",
+        "amount": 1000
+      }
+    ]
+  },
+  "GOATMILK_BOTTLED": {
+    "fillType": "GOATMILK_BOTTLED",
+    "producedBy": [
+      {
+        "production": "dairy",
+        "recipe": "goatmilkBottled",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "BUFFALOMILK": {
+    "fillType": "BUFFALOMILK",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "dairy",
+        "recipe": "buffalomilkBottled",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_buffaloMilk",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "buffalomozzarella",
+        "amount": 3000
+      }
+    ]
+  },
+  "BUFFALOMILK_BOTTLED": {
+    "fillType": "BUFFALOMILK_BOTTLED",
+    "producedBy": [
+      {
+        "production": "dairy",
+        "recipe": "buffalomilkBottled",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "SHEEPMILK": {
+    "fillType": "SHEEPMILK",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "dairy",
+        "recipe": "SHEEPMILKBOTTLED",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "butter_sheepmilk",
+        "amount": 1000
+      },
+      {
+        "production": "chees",
+        "recipe": "cheese1",
+        "amount": 2000
+      }
+    ]
+  },
+  "SHEEPMILK_BOTTLED": {
+    "fillType": "SHEEPMILK_BOTTLED",
+    "producedBy": [
+      {
+        "production": "dairy",
+        "recipe": "SHEEPMILKBOTTLED",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "SPRAY_CREAM": {
+    "fillType": "SPRAY_CREAM",
+    "producedBy": [
+      {
+        "production": "dairy",
+        "recipe": "SPRAYCREAM",
+        "amount": 800
+      }
+    ],
+    "usedBy": []
+  },
+  "JOGHURT": {
+    "fillType": "JOGHURT",
+    "producedBy": [
+      {
+        "production": "dairy",
+        "recipe": "joghurt",
+        "amount": 900
+      }
+    ],
+    "usedBy": []
+  },
+  "SHEEPCHEESE": {
+    "fillType": "SHEEPCHEESE",
+    "producedBy": [
+      {
+        "production": "chees",
+        "recipe": "cheese1",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "GOATCHEESE": {
+    "fillType": "GOATCHEESE",
+    "producedBy": [
+      {
+        "production": "chees",
+        "recipe": "goatcheese",
+        "amount": 480
+      }
+    ],
+    "usedBy": []
+  },
+  "BUFFALOMOZZARELLA": {
+    "fillType": "BUFFALOMOZZARELLA",
+    "producedBy": [
+      {
+        "production": "chees",
+        "recipe": "buffalomozzarella",
+        "amount": 350
+      }
+    ],
+    "usedBy": []
+  },
+  "MOZZARELLA": {
+    "fillType": "MOZZARELLA",
+    "producedBy": [
+      {
+        "production": "chees",
+        "recipe": "mozzarella",
+        "amount": 850
+      }
+    ],
+    "usedBy": []
+  },
+  "CEREAL": {
+    "fillType": "CEREAL",
+    "producedBy": [
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_raisins",
+        "amount": 700
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_chocolate",
+        "amount": 750
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_riceLongGrain",
+        "amount": 650
+      },
+      {
+        "production": "cerealFactory",
+        "recipe": "cereal_rice",
+        "amount": 900
+      }
+    ],
+    "usedBy": []
+  },
+  "CEMENT": {
+    "fillType": "CEMENT",
+    "producedBy": [
+      {
+        "production": "cementFactory",
+        "recipe": "cementBags",
+        "amount": 1400
+      }
+    ],
+    "usedBy": []
+  },
+  "ROOFPLATES": {
+    "fillType": "ROOFPLATES",
+    "producedBy": [
+      {
+        "production": "cementFactory",
+        "recipe": "roofPlate",
+        "amount": 900
+      }
+    ],
+    "usedBy": []
+  },
+  "CEMENTBRICKS": {
+    "fillType": "CEMENTBRICKS",
+    "producedBy": [
+      {
+        "production": "cementFactory",
+        "recipe": "cementBrick",
+        "amount": 900
+      }
+    ],
+    "usedBy": []
+  },
+  "BRICKETS": {
+    "fillType": "BRICKETS",
+    "producedBy": [
+      {
+        "production": "brickets",
+        "recipe": "brickets",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "HOPS": {
+    "fillType": "HOPS",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 800
+      },
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 500
+      },
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 1000
+      },
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 1000
+      },
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 1000
+      }
+    ]
+  },
+  "PILSNERBIER": {
+    "fillType": "PILSNERBIER",
+    "producedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "pilsbier",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "LIGHTBEER": {
+    "fillType": "LIGHTBEER",
+    "producedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "hellesbier",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "WHEATBEER": {
+    "fillType": "WHEATBEER",
+    "producedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "weisbier",
+        "amount": 850
+      }
+    ],
+    "usedBy": []
+  },
+  "DARKBEER": {
+    "fillType": "DARKBEER",
+    "producedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "dunkelbier",
+        "amount": 1000
+      }
+    ],
+    "usedBy": []
+  },
+  "DRAFTBEER": {
+    "fillType": "DRAFTBEER",
+    "producedBy": [
+      {
+        "production": "brauerei",
+        "recipe": "fassbier",
+        "amount": 880
+      }
+    ],
+    "usedBy": []
+  },
+  "SILAGE": {
+    "fillType": "SILAGE",
+    "producedBy": [],
+    "usedBy": [
+      {
+        "production": "bga",
+        "recipe": "biogas",
+        "amount": 8484
+      }
+    ]
+  },
+  "ELECTRICCHARGE": {
+    "fillType": "ELECTRICCHARGE",
+    "producedBy": [
+      {
+        "production": "bga",
+        "recipe": "biogas",
+        "amount": 85
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasLiquidManure",
+        "amount": 20
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasManure",
+        "amount": 20
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasSugarbeetCut",
+        "amount": 10
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasPotatoCut",
+        "amount": 10
+      }
+    ],
+    "usedBy": []
+  },
+  "METHANE": {
+    "fillType": "METHANE",
+    "producedBy": [
+      {
+        "production": "bga",
+        "recipe": "biogas",
+        "amount": 5090
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasLiquidManure",
+        "amount": 1212
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasManure",
+        "amount": 1212
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasSugarbeetCut",
+        "amount": 606
+      },
+      {
+        "production": "bga",
+        "recipe": "biogasPotatoCut",
+        "amount": 606
+      }
+    ],
+    "usedBy": []
+  },
+  "BREAD": {
+    "fillType": "BREAD",
+    "producedBy": [
+      {
+        "production": "bakery",
+        "recipe": "bread",
+        "amount": 1200
+      },
+      {
+        "production": "bakery",
+        "recipe": "breadRiceFlour",
+        "amount": 1200
+      }
+    ],
+    "usedBy": []
+  },
+  "FARMERSBREAD": {
+    "fillType": "FARMERSBREAD",
+    "producedBy": [
+      {
+        "production": "bakery",
+        "recipe": "FARMERSBREAD",
+        "amount": 1100
+      }
+    ],
+    "usedBy": []
+  },
+  "POPPYBREAD": {
+    "fillType": "POPPYBREAD",
+    "producedBy": [
+      {
+        "production": "bakery",
+        "recipe": "POPPYBREAD",
+        "amount": 1150
+      }
+    ],
+    "usedBy": []
+  },
+  "TOILETPAPER": {
+    "fillType": "TOILETPAPER",
+    "producedBy": [
+      {
+        "production": "always",
+        "recipe": "TOILETPAPER",
+        "amount": 950
+      }
+    ],
+    "usedBy": []
+  },
+  "BIND": {
+    "fillType": "BIND",
+    "producedBy": [
+      {
+        "production": "always",
+        "recipe": "BIND",
+        "amount": 800
+      }
+    ],
+    "usedBy": []
+  },
+  "SOAP": {
+    "fillType": "SOAP",
+    "producedBy": [
+      {
+        "production": "always",
+        "recipe": "SOAP",
+        "amount": 1100
+      }
+    ],
+    "usedBy": []
+  },
+  "TOWELS": {
+    "fillType": "TOWELS",
+    "producedBy": [
+      {
+        "production": "always",
+        "recipe": "TOWELS",
+        "amount": 800
+      }
+    ],
+    "usedBy": []
+  },
+  "BANDAGEPLASTER": {
+    "fillType": "BANDAGEPLASTER",
+    "producedBy": [
+      {
+        "production": "always",
+        "recipe": "BANDAGEPLASTER",
+        "amount": 1200
+      }
+    ],
+    "usedBy": []
+  }
+}

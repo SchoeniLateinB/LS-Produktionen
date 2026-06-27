@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="heapSpawnerBuyingStation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_oldglass</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>$data/store/store_empty.png</image>
+        <price>250000</price>
+		<showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <dailyUpkeep>150</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1637376</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>331520</indexBufferMemoryUsage>
+        <textureMemoryUsage>8126464</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/oldGlass/oldGlass.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" placementPositionSnapSize="0.5" placementRotationSnapAngle="90" >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="largeImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <!-- <dynamicallyLoadedParts> -->
+        <!-- <dynamicallyLoadedPart filename="placeables/brandless/productionPointsGeneric/miningShaftTower/props.i3d" node="0" linkNode="propsLinkNode" /> -->
+    <!-- </dynamicallyLoadedParts> -->
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="hotspot" teleportNode="hotspot" />
+    </hotspots>
+
+    <heapSpawner>
+        <spawnArea fillType="OLDGLASS" litersPerHour="15000" >
+            <area startNode="spawnAreaStart01" widthNode="spawnAreaWidth01" heightNode="spawnAreaHeight01" />
+            <effectNodes>
+                <!-- <effectNode effectNode="effectSmoke"    materialType="unloadingSmoke" fadeTime="0.5" useFruitColor="true"/> -->
+                <!-- <effectNode effectNode="effectParticle" effectClass="ParticleEffect"  particleType="UNLOADING" emitCountScale="0.1" speed="0.1" fadeScale="0.1" materialType="unloadingParticle" defaultFillType="OLDGLASS"/> -->
+            </effectNodes>
+
+            <!-- <sounds> -->
+                <!-- <work file="placeables/brandless/productionPointsGeneric/miningShaftTower/sounds/miningShaftTowerWork.wav" linkNode="tower" loops="0" innerRadius="7" outerRadius="40" supportsReverb="false"> -->
+                    <!-- <volume indoor="0.4" outdoor="2.5"/> -->
+                <!-- </work> -->
+                <!-- <work2 file="placeables/brandless/productionPointsGeneric/miningShaftTower/sounds/machineRoom.wav" linkNode="machineRoom" loops="0" innerRadius="2" outerRadius="20" supportsReverb="false"> -->
+                    <!-- <volume indoor="0.4" outdoor="2"/> -->
+                <!-- </work2> -->
+                <!-- <dropping file="placeables/brandless/productionPointsGeneric/miningShaftTower/sounds/RocksDischarge.wav" linkNode="dropping" loops="0" innerRadius="2" outerRadius="30" supportsReverb="false" pitchScale="1.0"> -->
+                    <!-- <volume indoor="0.4" outdoor="4.0"/> -->
+                <!-- </dropping> -->
+            <!-- </sounds> -->
+            <!-- <animationNodes> -->
+                <!-- <animationNode class="ScrollingAnimation" node="belt" rotSpeed="-20" rotAxis="1" shaderComponentScale="-1 0 0 0" scrollSpeed="0.5" shaderParameterName="offsetUV"/> -->
+            <!-- </animationNodes> -->
+        </spawnArea>
+    </heapSpawner>
+	
+	<buyingStation node="spawnArea" supportsExtension="false">
+        <loadTrigger triggerNode="loadingTrigger" fillTypes="OLDGLASS" fillLitersPerSecond="1000" infiniteCapacity="true" autoStart="true"/>
+        <fillType name="OLDGLASS" priceScale="0.25"/>
+    </buyingStation>
+
+    <i3dMappings>
+        <!-- <i3dMapping id="clearAreaStart01" node="0>0|0" /> -->
+        <!-- <i3dMapping id="clearAreaWidth01" node="0>0|0|0" /> -->
+        <!-- <i3dMapping id="clearAreaHeight01" node="0>0|0|1" /> -->
+        <!-- <i3dMapping id="clearAreaStart02" node="0>0|1" /> -->
+        <!-- <i3dMapping id="clearAreaWidth02" node="0>0|1|0" /> -->
+        <!-- <i3dMapping id="clearAreaHeight02" node="0>0|1|1" /> -->
+        <!-- <i3dMapping id="clearAreaStart03" node="0>0|2" /> -->
+        <!-- <i3dMapping id="clearAreaWidth03" node="0>0|2|0" /> -->
+        <!-- <i3dMapping id="clearAreaHeight03" node="0>0|2|1" /> -->
+        <!-- <i3dMapping id="indoorAreaStart01" node="0>1|0" /> -->
+        <!-- <i3dMapping id="indoorAreaWidth01" node="0>1|0|0" /> -->
+        <!-- <i3dMapping id="indoorAreaHeight01" node="0>1|0|1" /> -->
+        <!-- <i3dMapping id="indoorAreaStart02" node="0>1|1" /> -->
+        <!-- <i3dMapping id="indoorAreaWidth02" node="0>1|1|0" /> -->
+        <!-- <i3dMapping id="indoorAreaHeight02" node="0>1|1|1" /> -->
+        <!-- <i3dMapping id="testAreaStart01" node="0>2|0" /> -->
+        <!-- <i3dMapping id="testAreaEnd01" node="0>2|0|0" /> -->
+        <!-- <i3dMapping id="testAreaStart02" node="0>2|1" /> -->
+        <!-- <i3dMapping id="testAreaEnd02" node="0>2|1|0" /> -->
+        <!-- <i3dMapping id="testAreaStart03" node="0>2|2" /> -->
+        <!-- <i3dMapping id="testAreaEnd03" node="0>2|2|0" /> -->
+        <!-- <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>3|0" /> -->
+        <!-- <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>3|0|0" /> -->
+        <!-- <i3dMapping id="effectSmoke" node="0>4|0|0" /> -->
+        <!-- <i3dMapping id="effectParticle" node="0>4|0|1" /> -->
+        <i3dMapping id="spawnArea" node="0>4|1" />
+        <i3dMapping id="spawnAreaStart01" node="0>4|1|0" />
+        <i3dMapping id="spawnAreaWidth01" node="0>4|1|1" />
+        <i3dMapping id="spawnAreaHeight01" node="0>4|1|2" />
+        <i3dMapping id="loadingTrigger" node="0>4|2" />
+        <i3dMapping id="hotspot" node="0>5" />
+        <!-- <i3dMapping id="machineRoom" node="0>6|0" /> -->
+        <!-- <i3dMapping id="tower" node="0>6|1" /> -->
+        <!-- <i3dMapping id="dropping" node="0>6|2" /> -->
+        <!-- <i3dMapping id="belt" node="0>7|0|0|0|7" /> -->
+        <!-- <i3dMapping id="propsLinkNode" node="0>7|0|0|2" /> -->
+    </i3dMappings>
+</placeable>

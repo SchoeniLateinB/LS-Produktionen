@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_fish</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/fish/store_factory.png</image>
+        <price>325000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/fish/fish.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement/>
+
+    <clearAreas/>
+
+    <leveling/>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+   
+
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="fish" name="$l10n_fillType_fish" cyclesPerHour="1" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="CCM" amount="1000" />
+                    <input fillType="DIESEL" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="FISH" amount="1300" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="CCM"              capacity="75000" />
+            <capacity fillType="DIESEL"           capacity="10000" />
+            <capacity fillType="FISH"             capacity="95000" />
+           
+        </storage>
+
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="CCM" />
+            <unloadTrigger exactFillRootNode="exactFillRootNode1" aiNode="unloadTriggerAINode" fillTypes="DIESEL" />
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger"/>
+        
+    </productionPoint>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"      adjustToGround="true"/>
+        <triggerMarker node="warningStripes02"      adjustToGround="true"/>
+        <triggerMarker node="unloadTriggerMarker"   adjustToGround="true" filename="maps/prefabs/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="woodSellTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/fuel.i3d"/>
+        <triggerMarker node="triggerMarkerOut"      adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+        <triggerMarker node="playerTriggerMarker"   adjustToGround="true" filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="exactFillRootNode" teleportNode="exactFillRootNode" />
+    </hotspots>
+
+   
+
+    <i3dMappings>
+        <i3dMapping id="paperMill" node="0>" />
+        <i3dMapping id="infoTrigger" node="0>3" />
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="exactFillRootNode" node="0>4|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|1" />
+        <i3dMapping id="unloadTriggerAINode" node="0>4|2" />
+        <i3dMapping id="warningStripes01" node="0>4|3" />
+        <i3dMapping id="woodSellTriggerMarker" node="0>4|4|0" />
+        <i3dMapping id="triggerMarkerOut" node="0>4|4|1" />
+        <i3dMapping id="playerTrigger" node="0>5|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|1" />
+        <i3dMapping id="palletSpawner" node="0>6" />
+        <i3dMapping id="palletAreaStart01" node="0>6|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>6|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>6|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>6|1|0" />
+        <i3dMapping id="warningStripes02" node="0>6|2" />
+		<i3dMapping id="exactFillRootNode1" node="0>4|4" />
+    </i3dMappings>
+</placeable>

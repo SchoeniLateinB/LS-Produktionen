@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_icecream</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/icecream/store_factory.png</image>
+        <price>344444</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/icecream/icecream.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarker"  adjustToGround="true" filename="maps/prefabs/marker/milk.i3d" />
+        <triggerMarker node="playerTriggerMarker"  adjustToGround="true" filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+		<triggerMarker node="unloadTriggerMarker2" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+		<triggerMarker node="unloadTriggerMarker3" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+		<triggerMarker node="unloadTriggerMarker6" adjustToGround="true" filename="maps/prefabs/marker/fuel.i3d"/>
+		<triggerMarker node="unloadTriggerMarker7" adjustToGround="true" filename="maps/prefabs/marker/markerIconWater.i3d"/>
+    </triggerMarkers>
+
+   
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+        <production id="appleice" name="$l10n_fillType_appleicecream" cyclesPerHour="1" costsPerActiveHour="3">
+          <inputs>
+          <input fillType="MILK"        amount="700" />
+          <input fillType="APPLE"       amount="1500" />
+          <input fillType="SUGAR"       amount="45" />
+          <input fillType="DIESEL"      amount="23" />
+		  <input fillType="EMPTYPALLET" amount="5" />
+		  <input fillType="CARTON"      amount="35" />
+		  <input fillType="WATER"       amount="25" />
+        </inputs>
+        <outputs>
+          <output fillType="APPLEICECREAM" amount="1000" />
+		  <output fillType="GARBAGE" amount="105" />
+        </outputs>
+      </production>
+	   <production id="strawberryice" name="$l10n_fillType_strawberryicecream" cyclesPerHour="1" costsPerActiveHour="3">
+        <inputs>
+          <input fillType="MILK"         amount="700" />
+          <input fillType="STRAWBERRY"   amount="1500" />
+          <input fillType="SUGAR"        amount="45" />
+		  <input fillType="DIESEL"       amount="23" />
+		  <input fillType="EMPTYPALLET"  amount="5" />
+		  <input fillType="CARTON"       amount="35" />
+		  <input fillType="WATER"       amount="25" />
+        </inputs>
+        <outputs>
+          <output fillType="STRAWBERRYICECREAM" amount="1000" />
+		  <output fillType="GARBAGE" amount="105" />
+        </outputs>
+      </production>
+	  <production id="chocoice" name="$l10n_fillType_chocolateicecream" cyclesPerHour="1" costsPerActiveHour="3">
+        <inputs>
+          <input fillType="MILK"        amount="700" />
+          <input fillType="CHOCOLATE"   amount="500" />
+          <input fillType="SUGAR"       amount="45" />
+		  <input fillType="DIESEL"      amount="23" />
+		  <input fillType="EMPTYPALLET" amount="5" />
+		  <input fillType="CARTON"      amount="35" />
+		  <input fillType="WATER"       amount="25" />
+        </inputs>
+        <outputs>
+          <output fillType="CHOCOLATEICECREAM" amount="1000" />
+		  <output fillType="GARBAGE" amount="105" />
+        </outputs>
+      </production>
+	  <production id="cherry" name="$l10n_fillType_cherryicecream" cyclesPerHour="1" costsPerActiveHour="3">
+        <inputs>
+          <input fillType="MILK"        amount="700" />
+          <input fillType="CHERRY"      amount="1500" />
+          <input fillType="SUGAR"       amount="45" />
+		  <input fillType="DIESEL"      amount="23" />
+		  <input fillType="EMPTYPALLET" amount="5" />
+		  <input fillType="CARTON"      amount="35" />
+		  <input fillType="WATER"       amount="25" />
+        </inputs>
+        <outputs>
+          <output fillType="CHERRYICE" amount="1000" />
+		  <output fillType="GARBAGE" amount="105" />
+        </outputs>
+      </production>
+			
+           
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="MILK"         capacity="205000" />
+            <capacity fillType="APPLE"        capacity="110000" />
+            <capacity fillType="CHERRY"       capacity="110000" />
+            <capacity fillType="SUGAR"        capacity="15000" />
+            <capacity fillType="DIESEL"       capacity="10000" />
+            <capacity fillType="STRAWBERRY"   capacity="110000" />
+            <capacity fillType="CHOCOLATE"    capacity="40000" />
+            <capacity fillType="EMPTYPALLET"  capacity="10000" />
+            <capacity fillType="CARTON"       capacity="15000" />
+            <capacity fillType="WATER"        capacity="20000" />
+					
+            <capacity fillType="APPLEICECREAM"       capacity="75000" />
+            <capacity fillType="STRAWBERRYICECREAM"  capacity="75000" />
+            <capacity fillType="CHOCOLATEICECREAM"   capacity="75000" />
+            <capacity fillType="CHERRYICE"           capacity="75000" />
+            <capacity fillType="GARBAGE"             capacity="20000" />            
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="unloadTriggerAINode" fillTypes="MILK"/>
+            <unloadTrigger exactFillRootNode="unloadTrigger6"  fillTypes="DIESEL"/>
+            <unloadTrigger exactFillRootNode="unloadTrigger7"  fillTypes="WATER"/>
+			<palletTrigger triggerNode="palletTrigger" fillTypes="APPLE CHERRY SUGAR STRAWBERRY CHOCOLATE EMPTYPALLET CARTON MILK"/>
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01" palletRotationOffset="90"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0>3" />
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="unloadTrigger" node="0>4|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|1" /> 
+		<i3dMapping id="unloadTrigger6" node="0>4|5" />
+        <i3dMapping id="unloadTriggerMarker6" node="0>4|6" />
+		<i3dMapping id="unloadTrigger7" node="0>4|7" />
+        <i3dMapping id="unloadTriggerMarker7" node="0>4|8" />
+        <i3dMapping id="unloadTriggerAINode" node="0>4|2" />
+        <i3dMapping id="unloadTriggerLinkNode" node="0>4|3" />
+        <i3dMapping id="playerTrigger" node="0>5|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|1" />
+        <i3dMapping id="palletSpawner" node="0>6" />
+        <i3dMapping id="palletAreaStart01" node="0>6|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>6|0|0" />
+		<i3dMapping id="unloadTriggerMarker2" node="0>4|4|0" />
+		<i3dMapping id="unloadTriggerMarker3" node="0>4|4|1" />
+        <i3dMapping id="palletTrigger" node="0>4|4" />
+    </i3dMappings>
+</placeable>

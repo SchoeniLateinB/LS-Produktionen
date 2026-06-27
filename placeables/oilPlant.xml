@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_oilMill</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/oilPlant/store_factory.png</image>
+        <price>420500</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/oilPlant/oilPlant.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01"/>
+        <indoorArea startNode="indoorAreaStart02" widthNode="indoorAreaWidth02" heightNode="indoorAreaHeight02"/>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+            <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+        <splines>
+            <spline node="unloadTriggerAISpline"/>
+        </splines>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="palletTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+        <triggerMarker node="palletTriggerMarker1" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+        <triggerMarker node="pigfoodTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/markerIconLoad.i3d"/>
+        <triggerMarker node="playerTriggerMarker"                       filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+    </triggerMarkers>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <lights>
+        <group weatherRequiredFlags="NIGHT" />
+
+        <lightShape node="interior"               groupIndex="1"/>
+        <lightShape node="interior_smallBuilding" groupIndex="1"/>
+
+        <realLights>
+            <low>
+                <light node="realLightsLow" groupIndex="1"/>
+            </low>
+            <high>
+                <light node="realLightsHigh" groupIndex="1"/>
+            </high>
+        </realLights>
+    </lights>
+
+    <productionPoint>
+        <productions  sharedThroughputCapacity="false">
+            <production id="sunflower_oil" name="$l10n_fillType_sunflowerOil" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="SUNFLOWER" amount="3000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="12" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="SUNFLOWER_OIL" amount="1050" />
+					<output fillType="PIGFOOD" amount="10" />
+                </outputs>
+            </production>
+            <production id="canola_oil" name="$l10n_fillType_canolaOil" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="CANOLA" amount="5200" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="12" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="CANOLA_OIL" amount="1801" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production>
+            <production id="olive_oil" name="$l10n_fillType_oliveOil" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="OLIVE" amount="3000" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="12" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="OLIVE_OIL" amount="1050" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production>
+            <production id="rice_oil_longGrainRice" name="%s (%s)" params="$l10n_fillType_riceOil|$l10n_fillType_riceLongGrain" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="RICELONGGRAIN" amount="4000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="12" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="RICE_OIL" amount="930" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production>
+            <production id="rice_oil_rice" name="%s (%s)" params="$l10n_fillType_riceOil|$l10n_fillType_rice" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="RICE" amount="3000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="12" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="RICE_OIL" amount="1350" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production> 
+			<production id="hemp_oil" name="$l10n_fillType_hempoil"  cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="HEMP" amount="2000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="30" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="HEMP_OIL" amount="1050" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production>
+			<production id="lavender_oil" name="$l10n_fillType_lavenderoil"  cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="LAVENDER" amount="2000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="30" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="LAVENDER_OIL" amount="1000" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production>
+			<production id="POPPY_OIL" name="$l10n_fillType_poppyoil"  cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="POPPY" amount="2000" />
+					<input fillType="EMPTYPALLET" amount="2" />
+					<input fillType="woodenBox" amount="30" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="POPPY_OIL" amount="1050" />
+					<output fillType="PIGFOOD" amount="12" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="SUNFLOWER"     capacity="220000" />
+            <capacity fillType="CANOLA"        capacity="380000" />
+            <capacity fillType="OLIVE"         capacity="220000" />
+            <capacity fillType="RICELONGGRAIN" capacity="290000" />
+            <capacity fillType="RICE"          capacity="220000" />
+            <capacity fillType="HEMP"          capacity="150000" />
+            <capacity fillType="POPPY"         capacity="150000" />
+            <capacity fillType="LAVENDER"      capacity="150000" />
+            <capacity fillType="PIGFOOD"       capacity="15000" />
+            <capacity fillType="EMPTYPALLET"   capacity="10000" />
+            <capacity fillType="woodenBox"     capacity="50000" />
+            <capacity fillType="SUNFLOWER_OIL" capacity="80000" />
+            <capacity fillType="CANOLA_OIL"    capacity="80000" />
+            <capacity fillType="OLIVE_OIL"     capacity="80000" />
+            <capacity fillType="RICE_OIL"      capacity="130000" />
+            <capacity fillType="HEMP_OIL"      capacity="80000" />
+            <capacity fillType="LAVENDER_OIL"  capacity="80000" />
+            <capacity fillType="POPPY_OIL"     capacity="80000" />
+            <capacity fillType="SCHMIERMITTEL" capacity="15000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="unloadTriggerAINode" fillTypes="SUNFLOWER LAVENDER HEMP CANOLA OLIVE RICELONGGRAIN RICE POPPY"/>
+            <palletTrigger triggerNode="unloadTrigger1"  fillTypes="EMPTYPALLET woodenBox SCHMIERMITTEL"/>
+			<baleTrigger fillTypes="HEMP LAVENDER" triggerNode="baleTrigger1" deleteLitersPerSecond="6000" />
+        </sellingStation>
+		
+		 <loadingStation>
+	    <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="500" dischargeNode="dischargeNode" fillTypes="PIGFOOD" aiNode="aiLoadingNode">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+        </loadingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="indoorAreaStart01" node="0>0|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="indoorAreaStart02" node="0>0|1" />
+        <i3dMapping id="indoorAreaWidth02" node="0>0|1|0" />
+        <i3dMapping id="indoorAreaHeight02" node="0>0|1|1" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>1|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>1|0|0" />
+        <i3dMapping id="realLightsLow" node="0>2|0|0" />
+        <i3dMapping id="realLightsHigh" node="0>2|0|1" />
+        <i3dMapping id="interior" node="0>2|1|0" />
+        <i3dMapping id="interior_smallBuilding" node="0>2|1|1" />
+        <i3dMapping id="infoTrigger" node="0>3" />
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="unloadTrigger" node="0>4|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|1" />
+        <i3dMapping id="unloadTriggerAINode" node="0>4|2" />
+        <i3dMapping id="unloadTriggerLinkNode" node="0>4|3" />
+        <i3dMapping id="unloadTriggerAISpline" node="0>4|4" />
+        <i3dMapping id="playerTrigger" node="0>5|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|1" />
+        <i3dMapping id="warningStripes01" node="0>6|0" />
+        <i3dMapping id="palletSpawner" node="0>7" />
+        <i3dMapping id="palletAreaStart01" node="0>7|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>7|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>7|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>7|1|0" />
+		
+		<i3dMapping id="loadingTrigger" node="0>4|9|0|0" />
+        <i3dMapping id="dischargeNode" node="0>4|9|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>4|9|0|2" />
+        <i3dMapping id="pipeEffect" node="0>4|9|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>4|9|0|2|1" />
+        <i3dMapping id="aiLoadingNode" node="0>4|9|0|3" />
+		
+		<i3dMapping id="unloadTrigger1" node="0>4|5" />
+		<i3dMapping id="baleTrigger1" node="0>4|10" />
+        <i3dMapping id="palletTriggerMarker" node="0>4|6" />
+        <i3dMapping id="palletTriggerMarker1" node="0>4|7" />
+        <i3dMapping id="pigfoodTriggerMarker" node="0>4|8" />  
+		</i3dMappings>
+</placeable>

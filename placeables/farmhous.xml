@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="farmhouse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_object_farmhouse</name>
+        <functions>
+            <function>$l10n_function_farmHouse</function>
+            <function>$l10n_function_wardrobe</function>
+        </functions>
+        <image>$data/placeables/brandless/constructibles/farmBuildingsConstructable01/store_farmBuildingsConstructable01.png</image>
+        <canBeSold>false</canBeSold>
+        <showInStore>false</showInStore>
+        <price>350000</price>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>OLLI</brand>
+        <species>placeable</species>
+        <category>farmhouses</category>
+		<brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>farmhouses</tab>
+        </brush>
+        <vertexBufferMemoryUsage>2227200</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>285440</indexBufferMemoryUsage>
+        <textureMemoryUsage>8716288</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/hofBasti/farmhous/farmhous.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>true</boughtWithFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+        </testAreas>
+    </placement>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling>
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <farmhouse spawnNode="spawnPoint">
+        <sleeping triggerNode="sleepTrigger" cameraNode="sleepCameraNode"/>
+    </farmhouse>
+
+    <wardrobe triggerNode="wardrobeTrigger"/>
+
+
+    <triggerMarkers>
+        <triggerMarker node="sleepTriggerMarker"    filename="maps/prefabs/marker/markerIconSleep.i3d"/>
+        <triggerMarker node="wardrobeTriggerMarker" filename="maps/prefabs/marker/markerIconWardrobe.i3d"/>
+    </triggerMarkers>
+
+    <lights>
+        <group weatherRequiredFlags="NIGHT" />
+        <group name="$l10n_action_placeableLightShed" triggerNode="lightTrigger">
+            <sounds>
+                <toggle template="lizardFloodLight" innerRadius="50" outerRadius="100" volumeScale="0.2"/>
+            </sounds>
+        </group>
+		
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp1" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp2" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp3" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp4" groupIndex="2"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp5" groupIndex="2"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp6" groupIndex="2"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/garageCeilingLamp.xml" linkNode="garageCeilingLamp7" groupIndex="1"/>		
+
+        <realLights>
+            <low>
+                <light node="realLightsLow" groupIndex="1"/>
+                <light node="realLightsLow2" groupIndex="2"/>				
+            </low>
+            <high>
+                <light node="realLightsHigh" groupIndex="1"/>
+                <light node="realLightsHigh2" groupIndex="2"/>				
+            </high>
+        </realLights>
+    </lights>
+
+    
+	
+    <hotspots>
+        <hotspot type="FARM" teleportNode="spawnPoint" />
+    </hotspots>
+
+    <dynamicallyLoadedParts>
+        <!-- <dynamicallyLoadedPart filename="maps/placeables/farmBuildings/farmExteriorProps.i3d" node="0" linkNode="props"/> -->
+    </dynamicallyLoadedParts>
+
+    <i3dMappings>
+        <i3dMapping id="realLightsLow" node="0>1|0|0" />
+        <i3dMapping id="realLightsHigh" node="0>1|0|1" />
+        <i3dMapping id="realLightsLow2" node="0>1|0|2" />
+        <i3dMapping id="realLightsHigh2" node="0>1|0|3" />		
+        <i3dMapping id="garageCeilingLamp1" node="0>1|1|0" />
+        <i3dMapping id="garageCeilingLamp2" node="0>1|1|1" />
+        <i3dMapping id="garageCeilingLamp3" node="0>1|1|2" />
+        <i3dMapping id="garageCeilingLamp4" node="0>1|1|3" />
+        <i3dMapping id="garageCeilingLamp5" node="0>1|1|4" />
+        <i3dMapping id="garageCeilingLamp6" node="0>1|1|5" />
+        <i3dMapping id="garageCeilingLamp7" node="0>1|1|6" />		
+        <i3dMapping id="lightTrigger" node="0>1|2|0" />
+        <i3dMapping id="sleepTrigger" node="0>2|0|0" />
+        <i3dMapping id="sleepTriggerMarker" node="0>2|0|1" />
+        <i3dMapping id="sleepCameraNode" node="0>2|0|2" />
+        <i3dMapping id="spawnPoint" node="0>2|0|3" />
+        <i3dMapping id="wardrobeTrigger" node="0>2|1|0" />
+        <i3dMapping id="wardrobeTriggerMarker" node="0>2|1|1" />
+    </i3dMappings>
+</placeable>

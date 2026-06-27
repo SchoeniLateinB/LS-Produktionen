@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="pigHusbandry1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_animalBarnPigSmall</name>
+        <image>$data/placeables/brandless/animalHusbandries/pigBarnSmall/store_pigBarnSmall.png</image>
+        <price>20000</price>
+        <functions>
+            <function>$l10n_function_animalPenPig</function>
+            <function>$l10n_function_adjustableMeadow</function>
+        </functions>
+        <lifetime>1000</lifetime>
+		<showInStore>false</showInStore>
+        <canBeSold>false</canBeSold>
+        <dailyUpkeep>25</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>animalpens</category>
+        <brush>
+            <type>husbandry</type>
+            <category>animals</category>
+            <tab>pigs</tab>
+        </brush>
+        <vertexBufferMemoryUsage>16640</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>5376</indexBufferMemoryUsage>
+        <textureMemoryUsage>262144</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+
+        <storeIconRendering>
+            <settings cameraXRot="-20" cameraYRot="50" advancedBoundingBox="true"/>
+        </storeIconRendering>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/berghof/pigBarnSmall/pigBarnSmall.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="smallImp" />
+            <placeLayered template="pigLayer" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <triggerMarkers>
+        <triggerMarker node="markerFood"    filename="maps/prefabs/marker/markerIconFood.i3d" adjustToGround="true" />
+        <triggerMarker node="markerstraw"    filename="maps/prefabs/marker/srtaw.i3d" adjustToGround="true"/>
+        <triggerMarker node="markerAnimals" filename="maps/prefabs/marker/markerIconAnimals.i3d" adjustToGround="true"/>
+		<triggerMarker node="markerLiquidManure" filename="maps/prefabs/marker/markerIconSlurry.i3d" adjustToGround="true"/>
+    </triggerMarkers>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="PIG" teleportNode="teleportNode" />
+    </hotspots>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <husbandry saveId="Animals_PIG" hasStatistics="false">
+        <storage node="storage" fillTypes="LIQUIDMANURE STRAW MANURE" isExtension="false">
+            <capacity fillType="LIQUIDMANURE" capacity="128250" />
+            <capacity fillType="STRAW"        capacity="65000" />
+            <capacity fillType="MANURE"       capacity="0" />
+        </storage>
+
+        <animals type="PIG" baseMaxNumAnimals="500" maxNumAnimals="515">
+            <navigation rootNode="navigationRootNode" filename="maps/placeables/berghof/pigBarnSmall/navMesh.i3d" />
+            <loadingTrigger node="loadingTrigger" />
+        </animals>
+		
+		<loadingStation supportsExtension="true" storageRadius="50" fillTypes="STRAW">
+            <loadTrigger triggerNode="liquidManureTrigger" fillTypes="LIQUIDMANURE" fillLitersPerSecond="2000" aiNode="aiLoadingNodeLiquidManure"/>
+        </loadingStation>
+		
+		<unloadingStation supportsExtension="true" storageRadius="15" hideFromPricesMenu="true">
+            <unloadTrigger exactFillRootNode="exactFillRootNodeStraw" fillTypes="STRAW" />
+            <baleTrigger triggerNode="baleTrigger1" fillTypes="STRAW"/>
+            <unloadTrigger fillTypes="MANURE LIQUIDMANURE" />
+        </unloadingStation>
+
+        <food capacity="110000" >
+            <foodPlaces>
+                <foodPlace node="foodPlace1" />
+                <foodPlace node="foodPlace2" />
+            </foodPlaces>
+            <foodPlane node="foodPlane" minY="0.03" maxY="0.187" changeVisibility="true" defaultFillType="WHEAT"/>
+            <unloadTrigger exactFillRootNode="exactFillRootNodeFood" aiNode="foodAINode"/>
+            <baleTrigger triggerNode="baleTrigger"/>
+            <palletTrigger triggerNode="palletTrigger"/>
+        </food>
+
+        <water automaticWaterSupply="true" >
+        </water>
+
+         <straw>
+            <manure factor="1.5" />
+            <strawPlane node="strawPlane" minY="-0.182" maxY="-0.143" changeVisibility="true" />
+        </straw>
+       
+    </husbandry>
+	
+	<manureHeap node="manureHeap" capacity="180000" isExtension="true" >
+        <area startNode="tipAreaStart" widthNode="tipAreaWidth" heightNode="tipAreaHeight" activationTriggerNode="activationTrigger" />
+		<clearArea startNode="clearAreaStart" widthNode="clearAreaWidth" heightNode="clearAreaHeight" />
+        
+        <loadingStation storageRadius="15" supportsExtension="false">
+            <loadTrigger triggerNode="manureLoadingTrigger" fillTypes="MANURE" fillLitersPerSecond="100" />
+        </loadingStation>
+    </manureHeap>
+
+    <i3dMappings>
+        <i3dMapping id="navigationRootNode" node="0>5" />
+        <i3dMapping id="foodPlane" node="0>6|0" />
+        <i3dMapping id="exactFillRootNodeFood" node="0>6|1" />
+        <i3dMapping id="foodAINode" node="0>6|2" />
+        <i3dMapping id="baleTrigger" node="0>6|3" />
+        <i3dMapping id="foodPlace1" node="0>6|4|0" />
+        <i3dMapping id="foodPlace2" node="0>6|4|1" />
+        <i3dMapping id="palletTrigger" node="0>6|6" />
+        <i3dMapping id="teleportNode" node="0>9" />
+        <i3dMapping id="infoTrigger" node="0>10" />
+        <i3dMapping id="loadingTrigger" node="0>11" />
+        <i3dMapping id="markerFood" node="0>13" />
+        <i3dMapping id="markerAnimals" node="0>12" />
+		
+		<i3dMapping id="strawPlane" node="0>14|0" />
+		<i3dMapping id="baleTrigger1" node="0>14|1" />
+		<i3dMapping id="exactFillRootNodeStraw" node="0>14|2" />
+		<i3dMapping id="storage" node="0>17" />
+		<i3dMapping id="manureHeap" node="0>15|0" />
+		<i3dMapping id="manureLoadingTrigger" node="0>15|0|0" />
+        <i3dMapping id="tipAreaStart" node="0>15|0|1|0" />
+        <i3dMapping id="tipAreaWidth" node="0>15|0|1|0|0" />
+        <i3dMapping id="tipAreaHeight" node="0>15|0|1|0|1" />
+		<i3dMapping id="clearAreaStart" node="0>15|0|3" />
+        <i3dMapping id="clearAreaWidth" node="0>15|0|3|0" />
+        <i3dMapping id="clearAreaHeight" node="0>15|0|3|1" />
+        <i3dMapping id="activationTrigger" node="0>15|0|2" />
+		<i3dMapping id="liquidManureTrigger" node="0>16|0" />
+        <i3dMapping id="aiLoadingNodeLiquidManure" node="0>16|1" />
+		<i3dMapping id="markerLiquidManure" node="0>16|2" />
+		<i3dMapping id="markerstraw" node="0>18" />
+    </i3dMappings>
+</placeable>

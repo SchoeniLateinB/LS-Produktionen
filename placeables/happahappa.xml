@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_happafactory</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/happahappa/store_factory.png</image>
+        <price>377000</price>
+		<showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1244928</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>358144</indexBufferMemoryUsage>
+        <textureMemoryUsage>3407872</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/happahappa/happahappa.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="inTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="true"/>
+        <triggerMarker node="inTriggerMarker" filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true"/>
+        <triggerMarker node="outTriggerMarker" filename="maps/prefabs/marker/out.i3d" adjustToGround="true"/>
+        <triggerMarker node="waterTriggerMarker" filename="maps/prefabs/marker/markerIconWater.i3d" adjustToGround="true"/>
+        <triggerMarker node="inTriggerMarker1" filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true"/>
+    </triggerMarkers>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <lights>
+       
+    </lights>
+
+    <productionPoint>
+	<productions sharedThroughputCapacity="false">
+            <production id="GOASPOTATOWEDGES" name="$l10n_fillType_goas_potatowedges"  cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="GOASMEAT"       amount="500" />       
+                    <input fillType="WATER"        amount="250" />  
+                    <input fillType="CARTON"    amount="20" />      
+                    <input fillType="EMPTYPALLET"   amount="5" /> 
+                    <input fillType="POTATOWEDGES"  amount="450" />
+					<input fillType="PEPPER"  amount="300" />
+					<input fillType="CHILLI"  amount="200" />
+					<input fillType="SPRING_ONION"  amount="300" />     
+                </inputs>
+                <outputs>
+                    <output fillType="GOASPOTATOWEDGES" amount="750" />
+					<output fillType="GARBAGE" amount="200" />
+                </outputs>
+            </production>
+			
+			 <production id="COWDUMPLINGS" name="$l10n_fillType_cow_dumplings"  cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="STEAK"       	amount="250" />       
+                    <input fillType="WATER"        	amount="250" />  
+                    <input fillType="CARTON"    	amount="20" />      
+                    <input fillType="EMPTYPALLET"   amount="5" /> 
+                    <input fillType="DUMPLINGS"  	amount="400" />
+					<input fillType="SPRING_ONION"  amount="200" />
+					<input fillType="GARLIC"  		amount="200" />
+					<input fillType="REDCABBAGE"  	amount="300" />
+                </inputs>
+                <outputs>
+                    <output fillType="COWDUMPLINGS" amount="800" />
+					<output fillType="GARBAGE" amount="200" />
+                </outputs>
+            </production>
+			
+			 <production id="CURRYWURST" name="$l10n_fillType_currywurst"  cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="HAM"       amount="400" />       
+                    <input fillType="WATER"        amount="250" />  
+                    <input fillType="CARTON"    amount="20" />      
+                    <input fillType="EMPTYPALLET"   amount="5" /> 
+                    <input fillType="FRIES"  amount="250" />
+					<input fillType="KETSCHUP"  amount="250" />
+                </inputs>
+                <outputs>
+                    <output fillType="CURRYWURST" amount="600" />
+					<output fillType="GARBAGE" amount="200" />
+                </outputs>
+            </production>
+			
+			 <production id="MUTTONRICE_BOXES" name="$l10n_fillType_mutton_rice_boxes"  cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="MUTTON"       amount="400" />       
+                    <input fillType="WATER"        amount="250" />  
+                    <input fillType="CARTON"    amount="20" />      
+                    <input fillType="EMPTYPALLET"   amount="5" /> 
+                    <input fillType="RICE_BOXES"  amount="500" />
+					<input fillType="PRESERVEDCARROTS"  amount="250" />
+					
+                </inputs>
+                <outputs>
+                    <output fillType="MUTTONRICE_BOXES" amount="750" />
+					<output fillType="GARBAGE" amount="200" />
+                </outputs>
+            </production>
+			
+			 <production id="CHICKENSALAD" name="$l10n_fillType_chicken_salad"  cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="CHICKENFILLET"      	amount="400" />       
+                    <input fillType="WATER"        			amount="250" />  
+                    <input fillType="CARTON"    			amount="20" />      
+                    <input fillType="EMPTYPALLET"   		amount="5" /> 
+                    <input fillType="MISCHSALAT"  			amount="400" />
+					<input fillType="CHEESE"   				amount="400" />					
+                </inputs>
+                <outputs>
+                    <output fillType="CHICKENSALAD" amount="800" />
+					<output fillType="GARBAGE" amount="200" />
+                </outputs>
+            </production>
+			
+			 <production id="RABBITPASTA" name="$l10n_fillType_rabbitpasta"  cyclesPerHour="1" costsPerActiveHour="4.5">
+                <inputs>
+                    <input fillType="RABBITMEAT"       amount="400" />       
+                    <input fillType="WATER"        amount="250" />  
+                    <input fillType="CARTON"    amount="20" />      
+                    <input fillType="EMPTYPALLET"   amount="5" /> 
+                    <input fillType="PASTA"  amount="500" />
+					<input fillType="SPRING_ONION"  amount="250" />
+					<input fillType="CANNED_PEAS"  amount="2520" />
+					
+                </inputs>
+                <outputs>
+                    <output fillType="RABBITPASTA" amount="780" />
+					<output fillType="GARBAGE" amount="200" />
+                </outputs>
+            </production>
+       </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="EMPTYPALLET" 				capacity="10000" />
+            <capacity fillType="CARTON"      				capacity="10000" />			
+			<capacity fillType="WATER"       				capacity="110000" />
+			<capacity fillType="KETSCHUP"       			capacity="18000" />            
+			<capacity fillType="HAM"       					capacity="30000" />
+			<capacity fillType="STEAK"       				capacity="30000" />
+			<capacity fillType="MUTTON"       				capacity="30000" />
+			<capacity fillType="CHICKENFILLET"       		capacity="30000" />
+			<capacity fillType="RABBITMEAT"       			capacity="30000" />
+			<capacity fillType="GOASMEAT"       			capacity="30000" />
+			<capacity fillType="DUMPLINGS"       			capacity="30000" />
+			<capacity fillType="FRIES"       				capacity="30000" />
+			<capacity fillType="POTATOWEDGES"       		capacity="30000" />
+			<capacity fillType="RICE_BOXES"       			capacity="30000" />
+			<capacity fillType="KETSCHUP"       			capacity="20000" />	
+			<capacity fillType="PEPPER"       				capacity="20000" />
+			<capacity fillType="REDCABBAGE"       			capacity="30000" />
+			<capacity fillType="CHILLI"       				capacity="30000" />
+			<capacity fillType="PRESERVEDCARROTS"       	capacity="18000" />
+			<capacity fillType="MISCHSALAT"       			capacity="30000" />
+			<capacity fillType="CHEESE"       				capacity="30000" />
+			<capacity fillType="PASTA"       				capacity="40000" />
+			<capacity fillType="SPRING_ONION"       		capacity="60000" />
+			<capacity fillType="CANNED_PEAS"       			capacity="30000" />
+			<capacity fillType="GARLIC"       		    	capacity="30000" />
+			
+			<capacity fillType="CHICKENSALAD"       	    capacity="60000" />
+			<capacity fillType="MUTTONRICE_BOXES"           capacity="60000" />
+			<capacity fillType="GOASPOTATOWEDGES"       	capacity="60000" />
+			<capacity fillType="CURRYWURST"       			capacity="75000" />
+			<capacity fillType="COWDUMPLINGS"       		capacity="60000" />
+			<capacity fillType="RABBITPASTA"       	    	capacity="60000" />
+			<capacity fillType="GARBAGE"       	    	    capacity="90000" />
+        </storage>
+
+        <sellingStation node="sellingStation" appearsOnStats="true" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode"  fillTypes="WATER" />
+            <unloadTrigger exactFillRootNode="exactFillRootNode1"  fillTypes="REDCABBAGE" />
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="CARTON EMPTYPALLET" />
+			<palletTrigger triggerNode="palletTrigger1" aiNode="unloadTriggerAINode" fillTypes="CANNED_PEAS SPRING_ONION PASTA CHEESE MISCHSALAT PRESERVEDCARROTS CHILLI PEPPER KETSCHUP HAM STEAK MUTTON CHICKENFILLET RABBITMEAT GOASMEAT DUMPLINGS FRIES POTATOWEDGES RICE_BAGS RICE_BOXES GARLIC" />
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="bakeryIdle" linkNode="0>" />
+            <active template="bakeryWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        
+        <i3dMapping id="infoTrigger" node="0>7" />
+        <i3dMapping id="sellingStation" node="0>8" />
+        <i3dMapping id="exactFillRootNode" node="0>8|0" />
+        <i3dMapping id="exactFillRootNode1" node="0>8|6" />
+        <i3dMapping id="palletTrigger" node="0>8|1" />
+        <i3dMapping id="inTriggerMarker" node="0>8|2" />
+		<i3dMapping id="outTriggerMarker" node="0>8|4" />
+		<i3dMapping id="waterTriggerMarker" node="0>8|5" />
+        <i3dMapping id="unloadTriggerAINode" node="0>8|3" />
+		<i3dMapping id="palletTrigger1" node="0>8|7" />
+		<i3dMapping id="inTriggerMarker1" node="0>8|8" />
+        <i3dMapping id="playerTrigger" node="0>9|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>9|1" />
+        <i3dMapping id="palletSpawner" node="0>10" />
+        <i3dMapping id="palletAreaStart01" node="0>10|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>10|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>10|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>10|1|0" />
+       
+    </i3dMappings>
+</placeable>

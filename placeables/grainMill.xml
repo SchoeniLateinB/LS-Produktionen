@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_station_us_grainMill</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/grainMill/store_factory.png</image>
+        <price>425000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/grainMill/grainMill.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement/>
+
+    <clearAreas/>
+
+    <leveling/>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+        <indoorArea startNode="indoorAreaStart02" widthNode="indoorAreaWidth02" heightNode="indoorAreaHeight02" />
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="1" linkNode="smokeSmall01" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="1" linkNode="smokeSmall02" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="1" linkNode="smokeSmall03" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+    </dynamicallyLoadedParts>
+
+    <lights>
+        <group weatherRequiredFlags="NIGHT" />
+
+        <lightShape node="interior" groupIndex="1"/>
+
+        <realLights>
+            <low>
+                <light node="realLights" groupIndex="1"/>
+            </low>
+            <high>
+                <light node="realLights" groupIndex="1"/>
+            </high>
+        </realLights>
+    </lights>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="flourWheat" name="%s %s" params="$l10n_fillType_wheat|$l10n_fillType_flour" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="WHEAT" amount="1250" />
+                    <input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="FLOUR" amount="750" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="flourBarley" name="%s %s" params="$l10n_fillType_barley|$l10n_fillType_flour" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="BARLEY" amount="1300" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="FLOUR" amount="800" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="flourOat" name="%s %s"  params="$l10n_fillType_spelt|$l10n_fillType_flour" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="SPELT" amount="1300" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="FLOUR" amount="850" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="flourSorghum" name="%s %s"  params="$l10n_fillType_sorghum|$l10n_fillType_flour" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="SORGHUM" amount="1100" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="FLOUR" amount="1350" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="flourRiceLongGrain" name="%s (%s)"  params="$l10n_fillType_riceFlour|$l10n_fillType_riceLongGrain" cyclesPerHour="2" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="RICELONGGRAIN" amount="1300" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="RICEFLOUR" amount="1246" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+            <production id="flourRice" name="%s (%s)"  params="$l10n_fillType_riceFlour|$l10n_fillType_rice" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="RICE" amount="1100" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="RICEFLOUR" amount="1500" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="flourRye" name="%s (%s)"  params="$l10n_fillType_flour|$l10n_fillType_rye" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="RYE" amount="1300" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="FLOUR" amount="900" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="flourVollkorn" name="$l10n_fillType_wheatflour"   cyclesPerHour="8" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="RYE" amount="400" />
+                    <input fillType="WHEAT" amount="400" />
+                    <input fillType="BARLEY" amount="400" />
+                    <input fillType="SORGHUM" amount="400" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="WHOLEWHEATFLOUR" amount="1246" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="RYE"              capacity="420000" />
+            <capacity fillType="WHEAT"            capacity="420000" />
+            <capacity fillType="BARLEY"           capacity="420000" />
+            <capacity fillType="SPELT"            capacity="190000" />
+            <capacity fillType="SORGHUM"          capacity="400000" />
+            <capacity fillType="RICELONGGRAIN"    capacity="190000" />
+            <capacity fillType="RICE"             capacity="160000" />
+            <capacity fillType="EMPTYPALLET"      capacity="10000" />
+            <capacity fillType="CARTON"           capacity="10000" />
+            <capacity fillType="FLOUR"            capacity="670000" />
+            <capacity fillType="RICEFLOUR"        capacity="400000" />
+            <capacity fillType="WHOLEWHEATFLOUR"  capacity="720000" />
+            <capacity fillType="GARBAGE"          capacity="60000" />
+        </storage>
+
+        <effectNodes>
+            <effectNode effectClass="ParticleEffect" effectNode="smokeBig01" particleType="SMOKE_CHIMNEY" emitCountScale="0.5"/>
+            <effectNode effectClass="ParticleEffect" effectNode="smokeBig02" particleType="SMOKE_CHIMNEY" emitCountScale="0.5"/>
+            <effectNode effectClass="ParticleEffect" effectNode="smokeBig03" particleType="SMOKE_CHIMNEY" emitCountScale="0.5"/>
+        </effectNodes>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="RYE WHEAT BARLEY SPELT SORGHUM RICELONGGRAIN RICE" />
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="EMPTYPALLET CARTON"/>
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger"/>
+
+        <animationNodes>
+            <animationNode node="waterWheel" rotSpeed="50" rotAxis="1" />
+        </animationNodes>
+    </productionPoint>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"      adjustToGround="true"/>
+        <triggerMarker node="warningStripes02"      adjustToGround="true"/>
+        <triggerMarker node="unloadTriggerMarker"   adjustToGround="true" filename="maps/prefabs/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="woodSellTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+        <triggerMarker node="triggerMarkerOut" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+        <triggerMarker node="playerTriggerMarker"                         filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="woodSellTriggerMarker" />
+    </hotspots>
+
+    <animatedObjects>
+        <animatedObject saveId="rotateGate01" >
+            <animation duration="3.5">
+                <part node="gateLargeLeft01">
+                    <keyFrame time="0.25" rotation="0 0 0"/>
+                    <keyFrame time="1.25" rotation="0 135 0"/>
+                </part>
+                <part node="gateLargeRight01">
+                    <keyFrame time="0.50" rotation="0 0 0"/>
+                    <keyFrame time="1.50" rotation="0 -135 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate01" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate02" >
+            <animation duration="3.5">
+                <part node="gateLargeLeft02">
+                    <keyFrame time="0.25" rotation="0 0 0"/>
+                    <keyFrame time="1.25" rotation="0 -135 0"/>
+                </part>
+                <part node="gateLargeRight02">
+                    <keyFrame time="0.50" rotation="0 0 0"/>
+                    <keyFrame time="1.50" rotation="0 135 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate02" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate03" >
+            <animation duration="3.5">
+                <part node="gateLargeLeft03">
+                    <keyFrame time="0.25" rotation="0 0 0"/>
+                    <keyFrame time="1.25" rotation="0 90 0"/>
+                </part>
+                <part node="gateLargeRight03">
+                    <keyFrame time="0.50" rotation="0 0 0"/>
+                    <keyFrame time="1.50" rotation="0 -90 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate03" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate04" >
+            <animation duration="2.5">
+                <part node="doorSmall01">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 135 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate04" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate05" >
+            <animation duration="2.5">
+                <part node="doorSmall02">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 135 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate05" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate06" >
+            <animation duration="2.5">
+                <part node="doorSmall03">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 150 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate06" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate07" >
+            <animation duration="2.5">
+                <part node="doorSmall04">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 -150 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate07" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate08" >
+            <animation duration="2.5">
+                <part node="doorSmall05">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 90 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate08" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate09" >
+            <animation duration="2.5">
+                <part node="doorSmall06">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 -165 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate09" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate10" >
+            <animation duration="2.5">
+                <part node="doorSmall07">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 165 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate10" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate11" >
+            <animation duration="2.5">
+                <part node="doorSmall08">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 90 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate11" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate12" >
+            <animation duration="2.5">
+                <part node="doorSmall09">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 90 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate12" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate13" >
+            <animation duration="2.5">
+                <part node="doorSmall10">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 120 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate13" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+
+        <animatedObject saveId="rotateGate14" >
+            <animation duration="2.5">
+                <part node="doorSmall11">
+                    <keyFrame time="0.15" rotation="0 0 0"/>
+                    <keyFrame time="0.65" rotation="0 120 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="triggerRotateGate14" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+        </animatedObject>
+    </animatedObjects>
+
+    <i3dMappings>
+        <i3dMapping id="paperMill" node="0>" />
+        <i3dMapping id="indoorAreaStart01" node="0>0|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="indoorAreaStart02" node="0>0|1" />
+        <i3dMapping id="indoorAreaWidth02" node="0>0|1|0" />
+        <i3dMapping id="indoorAreaHeight02" node="0>0|1|1" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>1|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>1|0|0" />
+        <i3dMapping id="interior" node="0>2|0" />
+        <i3dMapping id="realLights" node="0>2|1" />
+        <i3dMapping id="infoTrigger" node="0>3" />
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="exactFillRootNode" node="0>4|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|1" />
+        <i3dMapping id="unloadTriggerAINode" node="0>4|2" />
+        <i3dMapping id="warningStripes01" node="0>4|3" />
+        <i3dMapping id="woodSellTrigger" node="0>4|4" />
+        <i3dMapping id="woodSellTriggerMarker" node="0>4|4|0" />
+        <i3dMapping id="triggerMarkerOut" node="0>4|4|1" />
+        <i3dMapping id="playerTrigger" node="0>5|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|1" />
+        <i3dMapping id="palletSpawner" node="0>6" />
+        <i3dMapping id="palletAreaStart01" node="0>6|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>6|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>6|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>6|1|0" />
+        <i3dMapping id="warningStripes02" node="0>6|2" />
+        <i3dMapping id="gateLargeLeft01" node="0>7|0|0" />
+        <i3dMapping id="gateLargeRight01" node="0>7|0|1" />
+        <i3dMapping id="triggerRotateGate01" node="0>7|0|2" />
+        <i3dMapping id="gateLargeRight02" node="0>7|1|0" />
+        <i3dMapping id="gateLargeLeft02" node="0>7|1|1" />
+        <i3dMapping id="triggerRotateGate02" node="0>7|1|2" />
+        <i3dMapping id="gateLargeLeft03" node="0>7|2|0" />
+        <i3dMapping id="gateLargeRight03" node="0>7|2|1" />
+        <i3dMapping id="triggerRotateGate03" node="0>7|2|2" />
+        <i3dMapping id="doorSmall01" node="0>7|3|0" />
+        <i3dMapping id="triggerRotateGate04" node="0>7|3|1" />
+        <i3dMapping id="doorSmall02" node="0>7|4|0" />
+        <i3dMapping id="triggerRotateGate05" node="0>7|4|1" />
+        <i3dMapping id="doorSmall03" node="0>7|5|0" />
+        <i3dMapping id="triggerRotateGate06" node="0>7|5|1" />
+        <i3dMapping id="doorSmall04" node="0>7|6|0" />
+        <i3dMapping id="triggerRotateGate07" node="0>7|6|1" />
+        <i3dMapping id="doorSmall05" node="0>7|7|0" />
+        <i3dMapping id="triggerRotateGate08" node="0>7|7|1" />
+        <i3dMapping id="doorSmall06" node="0>7|8|0" />
+        <i3dMapping id="triggerRotateGate09" node="0>7|8|1" />
+        <i3dMapping id="doorSmall07" node="0>7|9|0" />
+        <i3dMapping id="triggerRotateGate10" node="0>7|9|1" />
+        <i3dMapping id="doorSmall08" node="0>7|10|0" />
+        <i3dMapping id="triggerRotateGate11" node="0>7|10|1" />
+        <i3dMapping id="doorSmall09" node="0>7|11|0" />
+        <i3dMapping id="triggerRotateGate12" node="0>7|11|1" />
+        <i3dMapping id="doorSmall10" node="0>7|12|0" />
+        <i3dMapping id="triggerRotateGate13" node="0>7|12|1" />
+        <i3dMapping id="doorSmall11" node="0>7|13|0" />
+        <i3dMapping id="triggerRotateGate14" node="0>7|13|1" />
+        <i3dMapping id="waterWheel" node="0>8|0|0|5" />
+        <i3dMapping id="smokeBig01" node="0>8|3|0" />
+        <i3dMapping id="smokeBig02" node="0>8|3|1" />
+        <i3dMapping id="smokeBig03" node="0>8|3|2" />
+        <i3dMapping id="smokeSmall01" node="0>8|3|3" />
+        <i3dMapping id="smokeSmall02" node="0>8|3|4" />
+        <i3dMapping id="smokeSmall03" node="0>8|3|5" />
+		<i3dMapping id="palletTrigger" node="0>4|4" />
+    </i3dMappings>
+</placeable>

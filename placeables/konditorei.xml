@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_konditorei</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/konditorei/store_factory.png</image>
+        <price>344000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/konditorei/konditorei.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="smallImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+   
+
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="false"/>
+        <triggerMarker node="unloadTriggerMarker" filename="maps/prefabs/marker/fillin.i3d" adjustToGround="false"/>
+        <triggerMarker node="unloadTriggerMarker1" filename="maps/prefabs/marker/out.i3d" adjustToGround="false"/>
+    </triggerMarkers>
+
+   
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+             <production id="cake" name="$l10n_fillType_cakestrawberry" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="FLOUR"        amount="500" />
+                    <input fillType="SUGAR"        amount="60" />
+                    <input fillType="MILK_BOTTLED" amount="250" />
+                    <input fillType="EGG"          amount="70" />
+                    <input fillType="BUTTER"       amount="45" />
+                    <input fillType="STRAWBERRY"   amount="500" />
+                    <input fillType="CARTON"       amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="STRAWBERRYCAKE" amount="700" />
+					 <output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production> 
+			<production id="chocolatecake" name="$l10n_fillType_chocolatecake" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="FLOUR"        amount="500" />
+                    <input fillType="SUGAR"        amount="60" />
+                    <input fillType="MILK_BOTTLED" amount="250" />
+                    <input fillType="EGG"          amount="70" />
+                    <input fillType="BUTTER"       amount="45" />
+                    <input fillType="CHOCOLATE"    amount="250" />
+					<input fillType="CARTON"       amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="CHOCOLATECAKE" amount="650" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+		   <production id="applepie" name="$l10n_fillType_applepie" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="FLOUR"        amount="500" />
+                    <input fillType="SUGAR"        amount="60" />
+                    <input fillType="MILK_BOTTLED" amount="250" />
+                    <input fillType="EGG"          amount="70" />
+                    <input fillType="BUTTER"       amount="45" />
+                    <input fillType="APPLE"        amount="500" />
+					<input fillType="CARTON"       amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="APPLEPIE" amount="700" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production> 
+			<production id="BERLINER" name="Berliner" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="FLOUR"          amount="400" />
+                    <input fillType="SUGAR"          amount="60" />
+                    <input fillType="MILK_BOTTLED"   amount="250" />
+                    <input fillType="EGG"            amount="70" />
+                    <input fillType="BUTTER"         amount="45" />
+                    <input fillType="STRAWBERRY_JAM" amount="250" />
+					<input fillType="CARTON"         amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="BERLINER" amount="820" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+			<production id="POPPYBUNS" name="$l10n_fillType_poppybuns" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="FLOUR"        amount="500" />
+                    <input fillType="SUGAR"        amount="60" />
+                    <input fillType="MILK_BOTTLED" amount="250" />
+                    <input fillType="EGG"          amount="70" />
+                    <input fillType="BUTTER"       amount="45" />
+                    <input fillType="POPPY"        amount="250" />
+					<input fillType="CARTON"       amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="POPPYBUNS" amount="650" />
+					<output fillType="GARBAGE" amount="80" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="FLOUR"             capacity="180000" />
+            <capacity fillType="SUGAR"             capacity="25000" />
+            <capacity fillType="MILK_BOTTLED"      capacity="90000" />
+            <capacity fillType="EGG"               capacity="30000" />
+            <capacity fillType="BUTTER"            capacity="20000" />
+            <capacity fillType="CHOCOLATE"         capacity="20000" />
+            <capacity fillType="POPPY"             capacity="20000" />
+            <capacity fillType="CARTON"            capacity="10000" />
+            <capacity fillType="APPLE"             capacity="110000" />
+            <capacity fillType="STRAWBERRY_JAM"    capacity="20000" />
+            <capacity fillType="STRAWBERRY"        capacity="36000" />
+			
+			
+            <capacity fillType="STRAWBERRYCAKE"     capacity="55000" />
+            <capacity fillType="CHOCOLATECAKE"      capacity="50000" />
+            <capacity fillType="APPLEPIE"           capacity="55000" />
+            <capacity fillType="BERLINER"           capacity="60000" />
+            <capacity fillType="POPPYBUNS"          capacity="50000" />
+            <capacity fillType="GARBAGE"            capacity="20000" />
+            
+        </storage>
+
+        <sellingStation node="sellingStation" appearsOnStats="true" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="POPPY" />
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="BUTTER EGG MILK_BOTTLED SUGAR FLOUR CHOCOLATE APPLE CARTON STRAWBERRY_JAM STRAWBERRY" />
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="bakeryIdle" linkNode="0>" outerRadius="50"/>
+            <active template="bakeryWork" linkNode="0>" outerRadius="50"/>
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="bakeryUS" node="0>" />
+        <i3dMapping id="infoTrigger" node="0>7" />
+        <i3dMapping id="sellingStation" node="0>8" />
+        <i3dMapping id="exactFillRootNode" node="0>8|0" />
+        <i3dMapping id="palletTrigger" node="0>8|1" />
+        <i3dMapping id="unloadTriggerMarker" node="0>8|2" />
+        <i3dMapping id="unloadTriggerMarker1" node="0>8|5" />
+        <i3dMapping id="unloadTriggerAINode" node="0>8|3" />
+        <i3dMapping id="playerTrigger" node="0>9|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>9|1" />
+        <i3dMapping id="palletSpawner" node="0>10" />
+        <i3dMapping id="palletAreaStart01" node="0>10|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>10|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>10|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>10|1|0" />
+    </i3dMappings>
+</placeable>

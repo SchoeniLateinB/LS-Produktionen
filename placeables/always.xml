@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_hygieneartikel</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/always/store_factory.png</image>
+        <price>338000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/always/always.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <!-- <canBeDeleted>false</canBeDeleted> -->
+    </base>
+
+
+    <clearAreas/>
+    <leveling/>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+        <indoorArea startNode="indoorAreaStart02" widthNode="indoorAreaWidth02" heightNode="indoorAreaHeight02" />
+    </indoorAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="0" linkNode="smokeBigTower01" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="1" linkNode="smokeSmall01" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+    </dynamicallyLoadedParts>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="TOILETPAPER" name="$l10n_fillType_toiletPaper"   cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="COTTON" amount="500" />
+                    <input fillType="LAVENDER" amount="350" />
+                    <input fillType="WATER" amount="350" />
+                    <input fillType="DIESEL" amount="100" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="TOILETPAPER" amount="950" />
+                    <output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			
+			<production id="BIND" name="$l10n_fillType_bind"   cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="COTTON" amount="500" />
+                    <input fillType="HEMP" amount="350" />
+                    <input fillType="WATER" amount="350" />
+                    <input fillType="DIESEL" amount="100" />
+					<input fillType="EMPTYPALLET" amount="2" />
+                    <input fillType="CARTON" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="BIND" amount="800" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			
+			<production id="SOAP" name="$l10n_fillType_soap"   cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="COTTON" amount="450" />
+                    <input fillType="LAVENDER" amount="600" />
+                    <input fillType="WATER" amount="100" />
+                    <input fillType="DIESEL" amount="100" />
+					<input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="CARTON" amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="SOAP" amount="1100" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			
+			<production id="TOWELS" name="$l10n_fillType_towels"   cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="COTTON" amount="700" />
+					<input fillType="WOOL" amount="400" />
+                    <input fillType="HEMP" amount="450" />
+                    <input fillType="WATER" amount="100" />
+                    <input fillType="DIESEL" amount="100" />
+					<input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="CARTON" amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="TOWELS" amount="800" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			
+			<production id="BANDAGEPLASTER" name="$l10n_fillType_bandagePlaster"   cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="COTTON" amount="350" />
+                    <input fillType="LAVENDER" amount="200" />
+                    <input fillType="WATER" amount="100" />
+                    <input fillType="DIESEL" amount="100" />
+					<input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="CARTON" amount="10" />
+                </inputs>
+                <outputs>
+                    <output fillType="BANDAGEPLASTER" amount="1200" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+		
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50"> 
+        <!-- input     -->
+			<capacity fillType="COTTON"        	capacity="360000" />
+            <capacity fillType="LAVENDER"      	capacity="170000" />
+            <capacity fillType="WATER"       	capacity="145000" />
+            <capacity fillType="DIESEL"      	capacity="80000" />
+            <capacity fillType="EMPTYPALLET" 	capacity="10000" />
+            <capacity fillType="CARTON"      	capacity="10000" />
+			<capacity fillType="HEMP"      		capacity="120000" />
+			<capacity fillType="WOOL"      		capacity="60000" />
+		<!-- output	 -->
+			<capacity fillType="TOILETPAPER"    capacity="140000" />
+			<capacity fillType="BIND"      		capacity="120000" />
+			<capacity fillType="SOAP"      		capacity="160000" />
+			<capacity fillType="TOWELS"      	capacity="120000" />
+			<capacity fillType="BANDAGEPLASTER" capacity="180000" />
+			<capacity fillType="GARBAGE"        capacity="60000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false" appearsOnStats="true">
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="WOOL EMPTYPALLET CARTON" />
+            <baleTrigger triggerNode="baleTrigger" deleteLitersPerSecond="4000" aiNode="unloadTriggerAINode" fillTypes="COTTON HEMP LAVENDER"/>
+			<unloadTrigger exactFillRootNode="exactFillRootNodeDiesel"  fillTypes="DIESEL"/>
+            <unloadTrigger exactFillRootNode="exactFillRootNodeWater"  fillTypes="WATER"/>
+            <unloadTrigger exactFillRootNode="exactFillRootNodeHemp"  fillTypes="HEMP"/>
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="spinneryIdle" linkNode="0>" />
+            <active template="spinneryWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker"  adjustToGround="frue" filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+        <triggerMarker node="unloadTriggerMarker1" adjustToGround="true" filename="maps/prefabs/marker/bale.i3d"/>
+        <triggerMarker node="unloadTriggerMarker2" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+		<triggerMarker node="unloadTriggerMarkerWater" filename="maps/prefabs/marker/markerIconWater.i3d" adjustToGround="true" />
+		<triggerMarker node="unloadTriggerMarkerDiesel" filename="maps/prefabs/marker/fuel.i3d" adjustToGround="true" />
+		<triggerMarker node="unloadTriggerMarkerout" filename="maps/prefabs/marker/out.i3d" adjustToGround="true" />
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker1" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <i3dMappings>
+        <i3dMapping id="spinnery" node="0>" />
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="testAreaStart01" node="0>1|0" />
+        <i3dMapping id="testAreaEnd01" node="0>1|0|0" />
+        <i3dMapping id="indoorAreaStart01" node="0>2|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>2|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>2|0|1" />
+        <i3dMapping id="indoorAreaStart02" node="0>2|1" />
+        <i3dMapping id="indoorAreaWidth02" node="0>2|1|0" />
+        <i3dMapping id="indoorAreaHeight02" node="0>2|1|1" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>3|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>3|0|0" />
+        <i3dMapping id="smokeBigTower01" node="0>4|0" />
+        <i3dMapping id="smokeSmall01" node="0>4|1" />
+        <i3dMapping id="infoTrigger" node="0>5" />
+        <i3dMapping id="sellingStation" node="0>6" />
+        <i3dMapping id="palletTrigger" node="0>6|0" />
+        <i3dMapping id="warningStripes_unloading" node="0>6|1" />
+        <i3dMapping id="baleTrigger" node="0>6|2" />
+        <i3dMapping id="baleTriggerAINode" node="0>6|2|0" />
+        <i3dMapping id="unloadTriggerMarker1" node="0>6|3" />
+        <i3dMapping id="unloadTriggerMarker2" node="0>6|4" />
+        <i3dMapping id="unloadTriggerAINode" node="0>6|5" />
+        <i3dMapping id="productionPoint" node="0>7" />
+        <i3dMapping id="playerTrigger" node="0>7|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>7|0|0" />
+        <i3dMapping id="palletSpawner" node="0>8" />
+        <i3dMapping id="palletAreaStart01" node="0>8|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>8|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>8|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>8|1|0" />
+        <i3dMapping id="unloadTriggerMarkerWater" node="0>6|9" />
+        <i3dMapping id="exactFillRootNodeWater" node="0>6|8" />
+        <i3dMapping id="exactFillRootNodeHemp" node="0>6|10" />
+        <i3dMapping id="exactFillRootNodeDiesel" node="0>6|6" />
+        <i3dMapping id="unloadTriggerMarkerDiesel" node="0>6|7" />
+        <i3dMapping id="unloadTriggerMarkerout" node="0>6|11" />
+    </i3dMappings>
+</placeable>

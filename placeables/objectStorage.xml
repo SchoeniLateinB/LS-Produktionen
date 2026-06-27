@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="objectStorage" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_objectStorage</name>
+        <functions>
+            <function>$l10n_function_objectStorage</function>
+        </functions>
+        <image>maps/placeables/objectStorage/store_objectStorage.png</image>
+        <price>79000</price>
+        <dailyUpkeep>30</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>Olli</brand>
+        <species>PLACEABLE</species>
+        <category>storages</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>silos</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1834240</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>261120</indexBufferMemoryUsage>
+        <textureMemoryUsage>1114112</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/objectStorage/objectStorage.i3d</filename>
+    </base>
+
+    <deletedNodes>
+        <deletedNode node="collisions"/>
+    </deletedNodes>
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart node="0" linkNode="stopCrossing01" filename="$data/placeables/mapUS/objectStorage/stopCrossing.i3d"/>
+        <dynamicallyLoadedPart node="0" linkNode="stopCrossing02" filename="$data/placeables/mapUS/objectStorage/stopCrossing.i3d"/>
+        <dynamicallyLoadedPart node="0" linkNode="stopCrossing03" filename="$data/placeables/mapUS/objectStorage/stopCrossing.i3d"/>
+		<dynamicallyLoadedPart node="0" linkNode="powerSwitch01" filename="$data/shared/assets/lights/rudolfHormann/powerSwitch.i3d" />
+        <dynamicallyLoadedPart node="0" linkNode="powerSwitch02" filename="$data/shared/assets/lights/rudolfHormann/powerSwitch.i3d" />
+        <dynamicallyLoadedPart node="0" linkNode="powerSwitch03" filename="$data/shared/assets/lights/rudolfHormann/powerSwitch.i3d" />
+        <dynamicallyLoadedPart node="0" linkNode="powerSwitch04" filename="$data/shared/assets/lights/rudolfHormann/powerSwitch.i3d" />
+    </dynamicallyLoadedParts>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+
+        <sounds>
+            <place template="medImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelAreaStart01" widthNode="levelAreaWidth01" heightNode="levelAreaHeight01" groundType="asphalt"/>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+    </indoorAreas>
+
+    <triggerMarkers>
+        <triggerMarker node="stopCrossing01" />
+        <triggerMarker node="stopCrossing02" />
+        <triggerMarker node="stopCrossing03" />
+        <triggerMarker node="warningStripes" />
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconLoad.i3d"   adjustToGround="true" />
+        <triggerMarker node="objectTriggerMarker" filename="maps/prefabs/marker/markerIconUnload.i3d" adjustToGround="true" />
+    </triggerMarkers>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="LOADING" linkNode="objectTrigger" teleportNode="playerTriggerMarker"/>
+    </hotspots>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <objectStorage supportsBales="true" supportsPallets="true" maxLength="8.5" maxWidth="6" maxHeight="3.5">
+        <playerTrigger node="playerTrigger" />
+        <objectTrigger node="objectTrigger" />
+        <spawnAreas>
+            <spawnArea startNode="spawnAreaStart01" endNode="spawnAreaEnd01"/>
+        </spawnAreas>
+        <storageAreas>
+            <storageArea maxHeight="5.5" startNode="storageAreaStart01" endNode="storageAreaEnd01"/>
+        </storageAreas>
+    </objectStorage>
+	
+	 <lights>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode01" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 -15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode02" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode03" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 -15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode04" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode05" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 -15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode06" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode07" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 -15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode08" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode09" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 -15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode10" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode11" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 -15" />
+        </sharedLight>
+        <sharedLight filename="$data/shared/assets/lights/rudolfHormann/light150.xml" linkNode="lightNode12" groupIndex="1">
+            <rotationNode name="rotationNode01" rotation="0 0 15" />
+        </sharedLight>
+
+        <realLights>
+            <low>
+                <light node="realLightsLow" groupIndex="1"/>
+            </low>
+            <high>
+                <light node="realLightsHigh" groupIndex="1"/>
+            </high>
+        </realLights>
+
+        <group name="$l10n_action_placeableLightShed" triggerNode="lightTrigger">
+            <sounds>
+                <toggle template="lizardFloodLight" innerRadius="50" outerRadius="100" volumeScale="0.2"/>
+            </sounds>
+        </group>
+    </lights>
+
+    <animatedObjects>
+        <animatedObject saveId="slidingDoor1" >
+            <animation duration="3.5">
+                <part node="slidingDoor1">
+                    <keyFrame time="0.0" translation="0 0 0"/>
+                    <keyFrame time="1.0" translation="0 0 -7"/>
+                </part>
+            </animation>
+            <controls triggerNode="slidingDoor1Trigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+            <sounds>
+                <moving linkNode="slidingDoor1Sound" template="slidingGateWoodLoop" />
+                <posEnd linkNode="slidingDoor1Sound" template="woodDoorOpen" />
+                <negEnd linkNode="slidingDoor1Sound" template="woodDoorClose" />
+            </sounds>
+        </animatedObject>
+        <animatedObject saveId="slidingDoor2">
+            <animation duration="3.5">
+                <part node="slidingDoor2">
+                    <keyFrame time="0.0" translation="0 0 0"/>
+                    <keyFrame time="1.0" translation="0 0 -7"/>
+                </part>
+            </animation>
+            <controls triggerNode="slidingDoor2Trigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate" />
+            <sounds>
+                <moving linkNode="slidingDoor2Sound" template="slidingGateWoodLoop" />
+                <posEnd linkNode="slidingDoor2Sound" template="woodDoorOpen" />
+                <negEnd linkNode="slidingDoor2Sound" template="woodDoorClose" />
+            </sounds>
+        </animatedObject>
+        <animatedObject saveId="door1">
+            <animation duration="1.0">
+                <part node="door1">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 -120 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="door1Trigger" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor" />
+            <sounds >
+                <moving linkNode="door1Sound" template="metalDoorsLoop" />
+                <posEnd linkNode="door1Sound" template="metalDoorsOpen" />
+                <negEnd linkNode="door1Sound" template="metalDoorCloseRandom" />
+            </sounds>
+        </animatedObject>
+        <animatedObject saveId="door2">
+            <animation duration="1.0">
+                <part node="door2">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 120 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="door2Trigger" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor" />
+            <sounds >
+                <moving linkNode="door2Sound" template="metalDoorsLoop" />
+                <posEnd linkNode="door2Sound" template="metalDoorsOpen" />
+                <negEnd linkNode="door2Sound" template="metalDoorCloseRandom" />
+            </sounds>
+        </animatedObject>
+    </animatedObjects>
+
+    <solarPanels>
+        <solarPanelsConfigurations>
+            <solarPanelsConfiguration name="$l10n_ui_no" isActive="false">
+                <objectChange node="solarPanels" visibilityActive="false"/>
+            </solarPanelsConfiguration>
+
+            <solarPanelsConfiguration name="$l10n_ui_yes" isActive="true" price="110000" incomePerHour="383" />
+        </solarPanelsConfigurations>
+    </solarPanels>
+
+    <i3dMappings>
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="levelAreaStart01" node="0>1|0" />
+        <i3dMapping id="levelAreaWidth01" node="0>1|0|0" />
+        <i3dMapping id="levelAreaHeight01" node="0>1|0|1" />
+        <i3dMapping id="indoorAreaStart01" node="0>2|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>2|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>2|0|1" />
+        <i3dMapping id="testAreaStart01" node="0>3|0" />
+        <i3dMapping id="testAreaEnd01" node="0>3|0|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>4|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>4|0|0" />
+        <i3dMapping id="objectStorage" node="0>5" />
+        <i3dMapping id="spawnAreaStart01" node="0>5|0|0" />
+        <i3dMapping id="spawnAreaEnd01" node="0>5|0|0|0" />
+        <i3dMapping id="storageAreaStart01" node="0>5|0|1" />
+        <i3dMapping id="storageAreaEnd01" node="0>5|0|1|0" />
+        <i3dMapping id="objectTrigger" node="0>5|1" />
+        <i3dMapping id="playerTrigger" node="0>5|2" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|2|0" />
+        <i3dMapping id="infoTrigger" node="0>5|3" />
+        <i3dMapping id="stopCrossing01" node="0>5|4|0" />
+        <i3dMapping id="stopCrossing02" node="0>5|4|1" />
+        <i3dMapping id="stopCrossing03" node="0>5|4|2" />
+        <i3dMapping id="objectTriggerMarker" node="0>5|5" />
+        <i3dMapping id="warningStripes" node="0>5|6" />
+        <i3dMapping id="collisionsObjectStorage" node="0>7" />
+        <i3dMapping id="collisions" node="0>8" />
+		
+	    <i3dMapping id="slidingDoor1" node="0>9|0|0" />
+        <i3dMapping id="slidingDoor1Trigger" node="0>9|0|1" />
+        <i3dMapping id="slidingDoor1Sound" node="0>9|0|2" />
+        <i3dMapping id="slidingDoor2" node="0>9|1|0" />
+        <i3dMapping id="slidingDoor2Trigger" node="0>9|1|1" />
+        <i3dMapping id="slidingDoor2Sound" node="0>9|1|2" />
+        <i3dMapping id="door1" node="0>9|2|0" />
+        <i3dMapping id="door1Trigger" node="0>9|2|1" />
+        <i3dMapping id="door1Sound" node="0>9|2|2" />
+        <i3dMapping id="door2" node="0>9|3|0" />
+        <i3dMapping id="door2Trigger" node="0>9|3|1" />
+        <i3dMapping id="door2Sound" node="0>9|3|2" />
+        <i3dMapping id="lightTrigger" node="0>10|0" />
+        <i3dMapping id="lightNode01" node="0>10|1" />
+        <i3dMapping id="lightNode02" node="0>10|2" />
+        <i3dMapping id="lightNode03" node="0>10|3" />
+        <i3dMapping id="lightNode04" node="0>10|4" />
+        <i3dMapping id="lightNode05" node="0>10|5" />
+        <i3dMapping id="lightNode06" node="0>10|6" />
+        <i3dMapping id="lightNode07" node="0>10|7" />
+        <i3dMapping id="lightNode08" node="0>10|8" />
+        <i3dMapping id="lightNode09" node="0>10|9" />
+        <i3dMapping id="lightNode10" node="0>10|10" />
+        <i3dMapping id="lightNode11" node="0>10|11" />
+        <i3dMapping id="lightNode12" node="0>10|12" />
+        <i3dMapping id="realLightsLow" node="0>10|13|0" />
+        <i3dMapping id="realLightsHigh" node="0>10|13|1" />
+        <i3dMapping id="powerSwitch01" node="0>10|14" />
+        <i3dMapping id="powerSwitch02" node="0>10|15" />
+        <i3dMapping id="powerSwitch03" node="0>10|16" />
+        <i3dMapping id="powerSwitch04" node="0>10|17" />
+        <i3dMapping id="solarPanels" node="0>6|1" />
+    </i3dMappings>
+</placeable>

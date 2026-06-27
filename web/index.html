@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LS Produktionsdatenbank</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="title">
+            🚜 LS Produktionsdatenbank
+        </div>
+
+        <input
+            id="search"
+            type="text"
+            placeholder="Produkt oder Produktion suchen..."
+        >
+
+    </header>
+
+    <main>
+
+        <aside id="sidebar">
+
+            <h2>Produkte</h2>
+
+            <div id="productList"></div>
+
+        </aside>
+
+        <section id="graph">
+
+            <div id="graphContainer">
+
+
+            </div>
+
+        </section>
+
+        <aside id="details">
+
+            <h2>Details</h2>
+
+            <div id="detailsContent">
+
+                Bitte ein Produkt auswählen.
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <footer>
+
+        <span id="status">
+            Bereit
+        </span>
+
+    </footer>
+
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+<script src="js/graphBuilder.js"></script>
+<script src="js/treeRenderer.js"></script>
+    <script src="js/details.js"></script>
+<script src="js/search.js"></script>
+<script src="js/graph.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

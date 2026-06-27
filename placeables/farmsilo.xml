@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>Farma 400 + Obi 1000</name>
+        <functions>
+            <function>$l10n_function_farmSilo</function>
+        </functions>
+        <image>$data/placeables/unia/farma/farma400/store_farma400.png</image>
+        <price>117000</price>
+        <dailyUpkeep>120</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>UNIA</brand>
+		<showInStore>false</showInStore>
+		<canBeSold>false</canBeSold>
+        <species>PLACEABLE</species>
+        <category>silos</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>silos</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1011200</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>176896</indexBufferMemoryUsage>
+        <textureMemoryUsage>917504</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/hofBasti/farmsilo/farmsilo.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="siloImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="1" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas/>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+        <splines>
+        </splines>
+    </ai>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <silo>
+        <loadingStation node="loadingTrigger" supportsExtension="true" storageRadius="50">
+            <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="2000" dischargeNode="dischargeNode" fillTypeCategories="farmSilo" aiNode="aiLoadingNode">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+                <sounds>
+                    <loading template="silosActive" />
+                </sounds>
+            </loadTrigger>
+        </loadingStation>
+
+        <unloadingStation supportsExtension="true" storageRadius="50">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" fillTypeCategories="farmSilo" aiNode="aiUnloadingNode"/>
+        </unloadingStation>
+
+        <storages>
+            <storage node="storage" fillTypeCategories="farmSilo" capacity="4500000" isExtension="true"/>
+        </storages>
+    </silo>
+	
+	 
+	 
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="mapPosition" teleportNode="teleportNode"/>
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="markerLoading"   filename="maps/prefabs/marker/markerIconLoad.i3d" />
+        <triggerMarker node="markerUnloading" filename="maps/prefabs/marker/markerIconUnload.i3d" />
+    </triggerMarkers>
+
+    <i3dMappings>
+        <i3dMapping id="loadingTrigger" node="0>4|0|0|0" />
+        <i3dMapping id="dischargeNode" node="0>4|0|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>4|0|0|2" />
+        <i3dMapping id="pipeEffect" node="0>4|0|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>4|0|0|2|1" />
+        <i3dMapping id="aiLoadingNode" node="0>4|0|0|3" />
+        <i3dMapping id="markerLoading" node="0>4|0|1" />
+        <i3dMapping id="exactFillRootNode" node="0>4|1|0" />
+        <i3dMapping id="grainGutterLinkNode" node="0>4|1|1" />
+        <i3dMapping id="aiUnloadingNode" node="0>4|1|2" />
+        <i3dMapping id="markerUnloading" node="0>4|1|3" />
+        <i3dMapping id="mapPosition" node="0>4|2" />
+        <i3dMapping id="storage" node="0>4|3" />
+        <i3dMapping id="infoTrigger" node="0>4|4" />
+        <i3dMapping id="teleportNode" node="0>6" />
+    </i3dMappings>
+</placeable>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_liquidFertilizerTank</name>
+        <functions>
+            <function>$l10n_function_fillableLiquidFertilizerTank</function>
+        </functions>
+        <image>$data/placeables/meridian/liquidFlatBottomTank1630/store_liquidFlatBottomTank1630.png</image>
+        <price>46500</price>
+		<showInStore>false</showInStore>
+        <canBeSold>fase</canBeSold>
+        <dailyUpkeep>100</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>MERIDIAN</brand>
+        <species>PLACEABLE</species>
+        <category>fillableTanks</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>containers</tab>
+        </brush>
+        <vertexBufferMemoryUsage>85504</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>23296</indexBufferMemoryUsage>
+        <textureMemoryUsage>524288</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/objectStorage/liquidsilo.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true"  >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="siloImp" pitchScale="1.2"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas/>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <silo playerActionTrigger="refillPlayerTrigger">
+        <loadingStation node="loadingTrigger" supportsExtension="false" >
+            <loadTrigger triggerNode="loadingTrigger" aiNode="loadingTriggerAINode" fillLitersPerSecond="200" fillTypes="LIQUIDFERTILIZER HERBICIDE"/>
+        </loadingStation>
+
+        <unloadingStation supportsExtension="false" >
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadingStationAINode" fillTypes="LIQUIDFERTILIZER HERBICIDE"/>
+			<palletTrigger triggerNode="palletTrigger"  fillTypes="LIQUIDFERTILIZER HERBICIDE" />
+        </unloadingStation>
+
+        <storages>
+            <storage node="storage" fillTypes="LIQUIDFERTILIZER HERBICIDE" capacity="40000" isExtension="false">
+            </storage>
+        </storages>
+    </silo>
+
+    <hotspots>
+        <hotspot type="LOADING" linkNode="mapPosition" teleportNode="refillMarker"/>
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="markerLoading" filename="maps/prefabs/marker/markerIconLoad.i3d" />
+        <triggerMarker node="refillMarker"  filename="maps/prefabs/marker/markerIconWrench.i3d" />
+    </triggerMarkers>
+
+    <i3dMappings>
+        
+        <i3dMapping id="exactFillRootNode" node="0>4|0|0" />
+        <i3dMapping id="unloadingStationAINode" node="0>4|0|1" />
+        <i3dMapping id="loadingTrigger" node="0>4|1|0" />
+        <i3dMapping id="loadingTriggerAINode" node="0>4|1|1" />
+        <i3dMapping id="refillPlayerTrigger" node="0>4|2" />
+        <i3dMapping id="refillMarker" node="0>4|3" />
+        <i3dMapping id="storage" node="0>4|4" />
+        <i3dMapping id="mapPosition" node="0>4|5" />
+        <i3dMapping id="markerLoading" node="0>4|6" />
+        <i3dMapping id="infoTrigger" node="0>4|7" />
+		<i3dMapping id="palletTrigger" node="0>4|0|2" />
+    </i3dMappings>
+</placeable>

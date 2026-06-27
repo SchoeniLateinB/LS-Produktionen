@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_name_Diesel</name>
+        <functions>
+          <function>$l10n_function_Diesel</function>
+        </functions>
+         <showInStore>false</showInStore>
+		 <canBeSold>true</canBeSold>
+	    <image>maps/placeables/diesel/store_factory.png</image>
+        <price>590000</price>
+        <dailyUpkeep>800</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>Lizard</brand>
+	   <species>placeable</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+		</brush>
+        <vertexBufferMemoryUsage>1549056</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>176640</indexBufferMemoryUsage>
+        <textureMemoryUsage>2162688</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/diesel/diesel.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+    </placement>
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="1" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas/>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+        <splines>
+        </splines>
+    </ai>
+
+
+	<productionPoint>
+        <productions sharedThroughputCapacity="false">
+             
+	    <production id="Diesel_Raps" name="$l10n_production_Diesel" cyclesPerHour="1" costsPerActiveHour="8">
+                <inputs>
+                    <input fillType="CANOLA" amount="2000" /> 
+                </inputs>
+                <outputs>
+                    <output fillType="DIESEL" amount="1900" />
+                    <output fillType="pigFood" amount="250" />
+                    <output fillType="DIESEL1" amount="1200" />
+                </outputs>
+            </production>
+
+			<production id="Diesel_Sonnenblumen" name="$l10n_production_Diesel" cyclesPerHour="1" costsPerActiveHour="8">
+                <inputs>
+                    <input fillType="SUNFLOWER" amount="2000" />
+                </inputs>
+                <outputs>
+                     <output fillType="DIESEL" amount="1800" />
+                    <output fillType="pigFood" amount="250" />
+					<output fillType="DIESEL1" amount="1200" />
+                </outputs>
+            </production>	
+
+			<production id="Diesel_SOYBEAN" name="$l10n_production_Diesel" cyclesPerHour="1" costsPerActiveHour="8">
+                <inputs>
+                    <input fillType="SOYBEAN" amount="2000" />
+                </inputs>
+                <outputs>
+                    <output fillType="DIESEL" amount="1800" />
+                    <output fillType="pigFood" amount="250" />
+					<output fillType="DIESEL1" amount="1200" />
+                </outputs>
+            </production>
+			
+			<production id="Diesel_POPPY" name="$l10n_production_Diesel" cyclesPerHour="1" costsPerActiveHour="8">
+                <inputs>
+                    <input fillType="POPPY" amount="2200" />
+                </inputs>
+                <outputs>
+                    <output fillType="DIESEL" amount="2300" />
+                    <output fillType="pigFood" amount="250" />
+					<output fillType="DIESEL1" amount="1200" />
+					
+                </outputs>
+            </production>
+
+        </productions>
+
+
+        <sellingStation node="sellingStation" appearsOnStats="false" supportsExtension="true">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" fillTypes="CANOLA SUNFLOWER SOYBEAN POPPY" aiNode="aiUnloadingNode"/>	
+        </sellingStation>
+
+
+        <loadingStation>
+	    <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="500" dischargeNode="dischargeNode" fillTypes="CANOLA SUNFLOWER pigFood" aiNode="aiLoadingNode">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+	
+        <loadTrigger triggerNode="loadingTrigger2" fillLitersPerSecond="800" dischargeNode="dischargeNode2" fillTypes="DIESEL DIESEL1" aiNode="aiLoadingNode2">
+            </loadTrigger>
+        </loadingStation>
+
+        <storage isExtension="false" fillLevelSyncThreshold="100">            
+			<capacity fillType="CANOLA"    			capacity="150000" />
+			<capacity fillType="SUNFLOWER"          capacity="150000" />
+			<capacity fillType="POPPY"    			capacity="150000" />
+			<capacity fillType="SOYBEAN"            capacity="150000" />
+			<capacity fillType="DIESEL"           	capacity="570000" />
+			<capacity fillType="DIESEL1"           	capacity="350000" />
+			<capacity fillType="pigFood"           	capacity="75000" />
+        </storage>	
+		
+        <playerTrigger node="playerTrigger" />
+	
+    </productionPoint>
+
+   <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="mapPosition" teleportNode="mapPosition" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="markerLoading"         adjustToGround="true" filename="maps/prefabs/marker/markerIconLoad.i3d" />
+        <triggerMarker node="markerUnloading"       adjustToGround="true" filename="maps/prefabs/marker/markerIconUnload.i3d"  />
+	    <triggerMarker node="playerTriggerMarker"   adjustToGround="true" filename="maps/prefabs/marker/markerIconWrench.i3d" />
+        <triggerMarker node="markerLoading2"        adjustToGround="true" filename="maps/prefabs/marker/markerIconLoad.i3d" />
+    </triggerMarkers>
+
+     <lights>
+    </lights>
+
+    <i3dMappings>
+        <i3dMapping id="mapPosition" node="0>1|0" />
+        <i3dMapping id="loadingTrigger" node="0>1|2|0|0" />
+        <i3dMapping id="dischargeNode" node="0>1|2|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>1|2|0|2" />
+        <i3dMapping id="pipeEffect" node="0>1|2|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>1|2|0|2|1" />
+        <i3dMapping id="aiLoadingNode" node="0>1|2|0|3" />
+        <i3dMapping id="loadingTrigger2" node="0>1|5|0" />
+        <i3dMapping id="dischargeNode2" node="0>1|5|1" />
+        <i3dMapping id="aiLoadingNode2" node="0>1|5|2" />
+        <i3dMapping id="exactFillRootNode" node="0>1|3|0" />
+        <i3dMapping id="aiUnloadingNode" node="0>1|3|1" />
+        <i3dMapping id="infoTrigger" node="0>1|4" />
+        <i3dMapping id="markerLoading2" node="0>0|2" />
+        <i3dMapping id="markerLoading" node="0>0|0" />
+        <i3dMapping id="markerUnloading" node="0>0|1" />
+        <i3dMapping id="playerTrigger" node="0>0|3" />
+        <i3dMapping id="playerTriggerMarker" node="0>0|3|0" />
+    </i3dMappings>
+</placeable>

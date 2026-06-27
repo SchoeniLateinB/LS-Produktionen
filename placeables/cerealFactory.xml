@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_cerealFactory</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/cerealFactory/store_factory.png</image>
+        <price>440000</price>
+		 <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>746496</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>161536</indexBufferMemoryUsage>
+        <textureMemoryUsage>3145728</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/cerealFactory/cerealFactory.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="largeImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorArea1Height" />
+        <indoorArea startNode="indoorArea2Start" widthNode="indoorAreaWidth02" heightNode="indoorAreaHeight02" />
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="unloadTriggerMarker" />
+    </hotspots>
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d"  node="0" linkNode="effectChimney1" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d"  node="0" linkNode="effectChimney2" shaderParameterName="colorAlpha" shaderParameter="0.5 0.5 0.5 0.5"/>
+    </dynamicallyLoadedParts>
+
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarker" filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true" />
+		<triggerMarker node="outTriggerMarker" filename="maps/prefabs/marker/out.i3d" adjustToGround="true" />
+    </triggerMarkers>
+
+    <lights>
+        <group weatherRequiredFlags="NIGHT" />
+
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialWallLight.xml" linkNode="linkedLight1" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialWallLight.xml" linkNode="linkedLight2" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialWallLight.xml" linkNode="linkedLight3" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialWallLight.xml" linkNode="linkedLight4" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialWallLight.xml" linkNode="linkedLight5" groupIndex="1"/>
+        <sharedLight filename="$data/shared/assets/lights/lizard/buildings/industrialWallLight.xml" linkNode="linkedLight6" groupIndex="1"/>
+
+    </lights>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="cereal_raisins" name="%s (%s)" params="$l10n_fillType_cereal|$l10n_fillType_raisins" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="HONEY"   amount="100" />
+                    <input fillType="RAISINS" amount="250" />
+                    <input fillType="OAT"     amount="1000" />
+                    <input fillType="MAIZE"   amount="1000" />
+                    <input fillType="CARTON"   amount="30" />
+                    <input fillType="EMPTYPALLET"   amount="5" />
+                    <input fillType="SCHMIERMITTEL"   amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="CEREAL" amount="700" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+            <production id="cereal_chocolate" name="%s (%s)" params="$l10n_fillType_cereal|$l10n_fillType_chocolate" cyclesPerHour="1" costsPerActiveHour="5">
+                <inputs>
+                    <input fillType="HONEY"     amount="100" />
+                    <input fillType="CHOCOLATE" amount="250" />
+                    <input fillType="OAT"       amount="1000" />
+                    <input fillType="MAIZE"     amount="1000" />
+					<input fillType="CARTON"   amount="30" />
+                    <input fillType="EMPTYPALLET"   amount="5" />
+					<input fillType="SCHMIERMITTEL"   amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="CEREAL" amount="750" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+            <production id="cereal_riceLongGrain" name="%s (%s)" params="$l10n_fillType_cereal|$l10n_fillType_riceLongGrain" cyclesPerHour="1" costsPerActiveHour="10">
+                <inputs>
+                    <input fillType="HONEY"         amount="120" />
+                    <input fillType="RICELONGGRAIN" amount="1700" />
+					<input fillType="CARTON"   amount="30" />
+                    <input fillType="EMPTYPALLET"   amount="5" />
+					<input fillType="SCHMIERMITTEL"   amount="15" />
+
+                </inputs>
+                <outputs>
+                    <output fillType="CEREAL" amount="650" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+            <production id="cereal_rice" name="%s (%s)" params="$l10n_fillType_cereal|$l10n_fillType_rice" cyclesPerHour="1" costsPerActiveHour="10">
+                <inputs>
+                    <input fillType="HONEY" amount="120" />
+                    <input fillType="RICE"  amount="1500" />
+					<input fillType="CARTON"   amount="30" />
+                    <input fillType="EMPTYPALLET"   amount="5" />
+					<input fillType="SCHMIERMITTEL"   amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="CEREAL" amount="900" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="HONEY"         capacity="35000" />
+            <capacity fillType="RAISINS"       capacity="20000" />
+            <capacity fillType="CHOCOLATE"     capacity="20000" />
+            <capacity fillType="OAT"           capacity="150000" />
+            <capacity fillType="MAIZE"         capacity="150000" />
+            <capacity fillType="RICELONGGRAIN" capacity="125000" />
+            <capacity fillType="RICE"          capacity="110000" />
+            <capacity fillType="CARTON"        capacity="10000" />
+            <capacity fillType="EMPTYPALLET"   capacity="10000" />
+            <capacity fillType="CEREAL"        capacity="150000" />
+            <capacity fillType="GARBAGE"       capacity="20000" />
+            <capacity fillType="SCHMIERMITTEL" capacity="10000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="OAT MAIZE RICELONGGRAIN RICE"/>
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="HONEY RAISINS CHOCOLATE EMPTYPALLET CARTON SCHMIERMITTEL"/>
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+
+        <sounds>
+            <idle template="cerealFactoryIdle" linkNode="0>" />
+            <active template="cerealFactoryWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+       
+        <i3dMapping id="indoorAreaStart01" node="0>3|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>3|0|0" />
+        <i3dMapping id="indoorArea1Height" node="0>3|0|1" />
+        <i3dMapping id="indoorArea2Start" node="0>3|1" />
+        <i3dMapping id="indoorAreaWidth02" node="0>3|1|0" />
+        <i3dMapping id="indoorAreaHeight02" node="0>3|1|1" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>5|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>5|0|0" />
+        <i3dMapping id="infoTrigger" node="0>6" />
+        <i3dMapping id="realLightsLow" node="0>7|0|0" />
+        <i3dMapping id="realLightsHigh" node="0>7|0|1" />
+        <i3dMapping id="linkedLight1" node="0>7|1|0" />
+        <i3dMapping id="linkedLight2" node="0>7|1|1" />
+        <i3dMapping id="linkedLight3" node="0>7|1|2" />
+        <i3dMapping id="linkedLight4" node="0>7|1|3" />
+        <i3dMapping id="linkedLight5" node="0>7|1|4" />
+        <i3dMapping id="linkedLight6" node="0>7|1|5" />
+        <i3dMapping id="effectChimney1" node="0>8|0" />
+        <i3dMapping id="effectChimney2" node="0>8|1" />
+        <i3dMapping id="sellingStation" node="0>9" />
+        <i3dMapping id="exactFillRootNode" node="0>9|0" />
+        <i3dMapping id="unloadTriggerAINode" node="0>9|1" />
+        <i3dMapping id="palletTrigger" node="0>9|2" />
+        <i3dMapping id="unloadTriggerMarker" node="0>9|3" />
+        <i3dMapping id="playerTrigger" node="0>10|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>10|0|0" />
+        <i3dMapping id="palletSpawner" node="0>11" />
+        <i3dMapping id="palletAreaStart01" node="0>11|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>11|0|0" />
+        <i3dMapping id="propsLinkNode" node="0>13|1" />
+        <i3dMapping id="outTriggerMarker" node="0>9|4" />
+    </i3dMappings>
+</placeable>

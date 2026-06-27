@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="extendedProductionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>
+		    <en>Schlachter</en>
+		</name>
+        <image>maps/placeables/butcher/store_factory.png</image>
+        <price>360000</price>
+        <dailyUpkeep>10</dailyUpkeep>
+		<showInStore>false</showInStore>
+		<canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>placeable</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>    		
+		<functions>
+			<function>Butcher</function>
+        </functions>      
+    </storeData>
+	
+	<base>
+        <filename>maps/placeables/butcher/butcher.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+       
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+    </placement>
+	
+	<clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+    </leveling>
+	
+	<indoorAreas>
+    </indoorAreas>
+	
+	<tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>       
+    </ai>
+	
+	<infoTrigger triggerNode="infoTrigger" />
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="teleportNode" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes" />
+        <triggerMarker node="playerTriggerMarker"       adjustToGround="true"   filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+        <triggerMarker node="unloadTriggerMarker"       adjustToGround="true"   filename="maps/prefabs/marker/markerIconUnload.i3d"/>    
+        <triggerMarker node="unloadTriggerMarkerout"    adjustToGround="true"   filename="maps/prefabs/marker/out.i3d"/>    
+    </triggerMarkers>
+	
+    <extendedProductionPoint>
+		
+        <productions sharedThroughputCapacity="false">
+			<production id="PIG" name="$l10n_fillType_pigprocessing" cyclesPerHour="3" costsPerActiveHour="3" unitShort="$l10n_unit_kg">
+                <inputs>
+                    <input fillType="PIGMEAT" amount="155" />											
+                </inputs>
+                <outputs>
+                    <output fillType="HAM" amount="500" />			
+                    <output fillType="LEATHER" amount="180" />			
+                </outputs>
+            </production>
+
+            <production id="COW" name="$l10n_fillType_cowprocessing" cyclesPerHour="3" costsPerActiveHour="3">
+                <inputs>                 						
+					<input fillType="COWMEAT" amount="250" />
+                </inputs>
+                <outputs>
+					<output fillType="STEAK" amount="600" />
+					<output fillType="LEATHER" amount="240" />
+                </outputs>
+            </production>
+
+			<production id="SHEEP" name="$l10n_fillType_sheepprocessing" cyclesPerHour="3" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="SHEEPMEAT" amount="95" />						
+                </inputs>
+                <outputs>
+                    <output fillType="MUTTON" amount="150" />										
+                    <output fillType="LEATHER" amount="170" />										
+                </outputs>
+            </production>
+
+			<production id="CHICKEN" name="$l10n_fillType_chickenprocessing" cyclesPerHour="4" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="POULTRY" amount="6" />						
+                </inputs>
+                <outputs>
+                    <output fillType="CHICKENFILLET" amount="35" />										
+                </outputs>
+            </production>	
+			
+			<production id="RABBIT" name="$l10n_fillType_rabbitprocessing" cyclesPerHour="4" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="RABBITS" amount="8" />						
+                </inputs>
+                <outputs>
+                    <output fillType="RABBITMEAT" amount="35" />										
+                    <output fillType="LEATHER" amount="80" />										
+                </outputs>
+            </production>	
+			<production id="GOOSES" name="$l10n_fillType_gooseprocessing" cyclesPerHour="4" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="GOOSES" amount="6" />						
+                </inputs>
+                <outputs>
+                    <output fillType="GOASMEAT" amount="35" />										
+                    <output fillType="LEATHER" amount="90" />										
+                </outputs>
+            </production>	
+        </productions>
+		
+		<storage isExtension="false" fillLevelSyncThreshold="50">
+			<capacity fillType="PIGMEAT" capacity="77500" />
+			<capacity fillType="COWMEAT" capacity="75000" />
+			<capacity fillType="POULTRY" capacity="1200" />
+			<capacity fillType="GOOSES" capacity="1200" />
+			<capacity fillType="SHEEPMEAT" capacity="19000" />
+			<capacity fillType="RABBITS" capacity="1600" />
+			<capacity fillType="CHICKENFILLET"     	capacity="50000" />
+			<capacity fillType="MUTTON"     	    capacity="50000" />
+			<capacity fillType="STEAK"     	        capacity="50000" />
+			<capacity fillType="HAM"     	        capacity="50000" />
+			<capacity fillType="RABBITMEAT"     	capacity="50000" />
+			<capacity fillType="GOASMEAT"        	capacity="50000" />
+			<capacity fillType="LEATHER"           	capacity="55000" />
+			
+        </storage>
+		
+        <animalInput triggerNode="animalTrigger" unloadConfirmationText="message_unloadAnimalConfirmation" unloadSuccessText="message_unloadAnimalSuccess" moveButtonText="button_moveAnimal" animalMinimumAgeText="message_animalTooYoung" >
+            <animal type="PIG"     fillType="PIGMEAT"   minimumAge="12"  />
+            <animal type="COW"     fillType="COWMEAT"   minimumAge="24" />
+            <animal type="SHEEP"   fillType="SHEEPMEAT" minimumAge="16" />
+            <animal type="CHICKEN" fillType="POULTRY"   minimumAge="12" />
+            <animal type="RABBIT"  fillType="RABBITS"   minimumAge="12" />
+            <animal type="GOOSE"   fillType="GOOSES"    minimumAge="12" />
+        </animalInput> 
+
+		
+		<sellingStation node="sellingStation" stationName="Schlachter" appearsOnStats="false" allowMissions="false" supportsExtension="true" hideFromPricesMenu="true">
+            <unloadTrigger exactFillRootNode="unloadTrigger" fillTypes="PIGMEAT COWMEAT SHEEPMEAT POULTRY RABBITS GOOSES">
+			</unloadTrigger>
+        </sellingStation>
+		
+
+		
+		<palletSpawner node="palletSpawner">
+            <spawnPlaces>
+                <spawnPlace startNode="spawnSpace1start" endNode="0>12|0|0" />
+            </spawnPlaces>
+        </palletSpawner>
+		
+		<playerTrigger node="playerTrigger" />
+
+        <sounds>
+            <idle template="carpenterIdle" linkNode="0>" />
+            <active template="carpenterWork" linkNode="0>" />
+        </sounds>
+		
+		</extendedProductionPoint>
+
+    <i3dMappings>       
+             
+        <i3dMapping id="infoTrigger" node="0>9" />		
+        <i3dMapping id="sellingStation" node="0>10" />
+        <i3dMapping id="unloadTrigger" node="0>10|0" />      
+        <i3dMapping id="unloadTriggerMarker" node="0>10|1" />
+		<i3dMapping id="unloadTriggerAINode" node="0>10|3" />
+        <i3dMapping id="teleportNode" node="0>10|2" />
+        <i3dMapping id="playerTrigger" node="0>11" />
+        <i3dMapping id="playerTriggerMarker" node="0>11|0" />
+        <i3dMapping id="palletSpawner" node="0>12" />
+        <i3dMapping id="spawnSpace1start" node="0>12|0" />
+        <i3dMapping id="warningStripes" node="0>7" />
+		<i3dMapping id="animalTrigger" node="0>10|4" />		
+		<i3dMapping id="unloadTriggerMarkerout" node="0>10|5" />		
+    </i3dMappings>
+	
+</placeable>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_bahnhof</name>
+        <image>$data/store/store_empty.png</image>
+        <price>20000</price>
+        <canBeSold>false</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>placeable</species>
+        <category>placeableMisc</category>
+        <vertexBufferMemoryUsage>53144</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>9516</indexBufferMemoryUsage>
+        <textureMemoryUsage>873944</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/selling/railroadStorageSilo01.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas></indoorAreas>
+
+    <ai>
+        <updateAreas />
+    </ai>
+
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarkerTrain"  filename="$data/shared/assets/marker/markerIconUnload.i3d" id="UNLOAD" adjustToGround="true" />
+        <triggerMarker node="unloadTriggerMarkerTrain1" filename="$data/shared/assets/marker/markerIconUnload.i3d" id="UNLOAD" adjustToGround="true" />
+
+	    <triggerMarker node="loadTriggerMarkerTrain"    filename="$data/shared/assets/marker/markerIconLoad.i3d"   id="LOAD"   adjustToGround="true" />
+        <triggerMarker node="loadTriggerMarkerTrain1"   filename="$data/shared/assets/marker/markerIconLoad.i3d"   id="LOAD"   adjustToGround="true" />
+
+		<triggerMarker node="unloadTriggerMarkerRoad"   filename="$data/shared/assets/marker/markerIconUnload.i3d" id="UNLOAD" adjustToGround="true" />
+        <triggerMarker node="loadTriggerMarkerRoad"     filename="$data/shared/assets/marker/markerIconLoad.i3d"   id="LOAD"   adjustToGround="true" />
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="unloadTriggerMarkerRoad" teleportNode="teleportNodeTrain" />
+    </hotspots>
+
+    <silo>
+        <loadingStation supportsExtension="false"  >
+            <loadTrigger triggerNode="loadingTriggerTrain" fillLitersPerSecond="4000" dischargeNode="dischargeNodeTrain" fillTypeCategories="TRAINWAGON1" >
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectTrain"      materialType="pipe"           fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="7.25 0 0 0"/>
+                <effectNode                          effectNode="pipeEffectSmokeTrain" materialType="unloadingSmoke" fadeTime="0.5" />
+            </loadTrigger>
+			<loadTrigger triggerNode="loadingTriggerTrain1" fillLitersPerSecond="4000" dischargeNode="dischargeNodeTrain1" fillTypeCategories="TRAINWAGON1" >
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectTrain1"      materialType="pipe"           fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="7.25 0 0 0"/>
+                <effectNode                          effectNode="pipeEffectSmokeTrain1" materialType="unloadingSmoke" fadeTime="0.5" />
+            </loadTrigger>
+            <loadTrigger triggerNode="loadingTriggerRoad" fillLitersPerSecond="1500" dischargeNode="dischargeNodeRoad" fillTypeCategories="TRAINWAGON1" aiNode="loadingTriggerRoadAINode"  >
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectRoad"      materialType="pipe"           fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="6.25 0 0 0"/>
+                <effectNode                          effectNode="pipeEffectSmokeRoad" materialType="unloadingSmoke" fadeTime="0.5" />
+            </loadTrigger>
+        </loadingStation>
+
+        <unloadingStation supportsExtension="false" >
+            <unloadTrigger exactFillRootNode="unloadTriggerTrain" fillTypeCategories="TRAINWAGON1"  />
+            <unloadTrigger exactFillRootNode="unloadTriggerTrain1" fillTypeCategories="TRAINWAGON1" />
+			<palletTrigger triggerNode="palletTrigger"  fillTypeCategories="TRAINWAGON1" />
+			<palletTrigger triggerNode="palletTrigger1" fillTypeCategories="TRAINWAGON1" />
+
+			<unloadTrigger exactFillRootNode="unloadTriggerRoad" fillTypeCategories="TRAINWAGON1" aiNode="unloadStationRoadAINode" />
+        </unloadingStation>
+
+        <storages perFarm="true">
+            <storage fillTypeCategories="TRAINWAGON1" capacity="5000000" costsPerFillLevelAndDay="0.005" isExtension="false"/>
+        </storages>
+    </silo>
+
+    <i3dMappings>
+        <i3dMapping id="loadingStationTrain" node="0>0|0" />
+		<i3dMapping id="loadingStationTrain1" node="0>0|4" />
+        <i3dMapping id="loadingTriggersTrain" node="0>0|0|0" />
+		<i3dMapping id="loadingTriggersTrain1" node="0>0|4|0" />
+        <i3dMapping id="loadingTriggerTrain" node="0>0|0|0|0" />
+		<i3dMapping id="loadingTriggerTrain1" node="0>0|4|0|0" />
+        <i3dMapping id="dischargeNodeTrain" node="0>0|0|0|1" />
+		<i3dMapping id="dischargeNodeTrain1" node="0>0|4|0|1" />
+        <i3dMapping id="dischargeEffectTrain" node="0>0|0|0|2" />
+		<i3dMapping id="dischargeEffectTrain1" node="0>0|4|0|2" />
+        <i3dMapping id="pipeEffectTrain" node="0>0|0|0|2|0" />
+		<i3dMapping id="pipeEffectTrain1" node="0>0|4|0|2|0" />
+        <i3dMapping id="pipeEffectSmokeTrain" node="0>0|0|0|2|1" />
+		<i3dMapping id="pipeEffectSmokeTrain1" node="0>0|4|0|2|1" />
+        <i3dMapping id="loadTriggerMarkerTrain" node="0>0|0|1" />
+		<i3dMapping id="loadTriggerMarkerTrain1" node="0>0|4|1" />
+        <i3dMapping id="unloadStationTrain" node="0>0|1" />
+		<i3dMapping id="unloadStationTrain1" node="0>0|5" />
+        <i3dMapping id="unloadTriggerTrain" node="0>0|1|0" />
+		<i3dMapping id="unloadTriggerTrain1" node="0>0|5|0" />
+        <i3dMapping id="unloadTriggerMarkerTrain" node="0>0|1|1" />
+		<i3dMapping id="unloadTriggerMarkerTrain1" node="0>0|5|1" />
+        <i3dMapping id="teleportNodeTrain" node="0>0|2" />
+        <i3dMapping id="loadingTriggers" node="0>1|0|0" />
+        <i3dMapping id="loadingTriggerRoad" node="0>1|0|0|0" />
+        <i3dMapping id="dischargeNodeRoad" node="0>1|0|0|1" />
+        <i3dMapping id="dischargeEffectRoad" node="0>1|0|0|2" />
+        <i3dMapping id="pipeEffectRoad" node="0>1|0|0|2|0" />
+        <i3dMapping id="pipeEffectSmokeRoad" node="0>1|0|0|2|1" />
+        <i3dMapping id="loadingTriggerRoadAINode" node="0>1|0|0|3" />
+        <i3dMapping id="loadTriggerMarkerRoad" node="0>1|0|0|4" />
+        <i3dMapping id="unloadStationRoad" node="0>1|1" />
+        <i3dMapping id="unloadTriggerRoad" node="0>1|1|0" />
+        <i3dMapping id="unloadTriggerMarkerRoad" node="0>1|1|1" />
+        <i3dMapping id="grainGateLinkNodeRoad" node="0>1|1|2" />
+        <i3dMapping id="unloadStationRoadAINode" node="0>1|1|3" />
+        <i3dMapping id="teleportNodeRoad" node="0>1|2" />
+        <i3dMapping id="palletTrigger" node="0>0|6" />
+        <i3dMapping id="palletTrigger1" node="0>1|3" />
+    </i3dMappings>
+</placeable>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="sellingStation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_holtz</name>
+        <image>maps/placeables/mapIcon_wood.png</image>
+        <price>300000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/selling/sellinStationWood.i3d</filename>
+    </base>
+
+    <clearAreas/>
+    <leveling/>
+    <indoorAreas/>
+   
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <triggerMarkers>
+	    <triggerMarker node="unloadTriggerMarker" adjustToGround="true" 			filename="maps/prefabs/marker/wood.i3d"/>
+        <triggerMarker node="woodSellActivationTriggerMarker"                       filename="maps/prefabs/marker/markerIconExclamationMark.i3d"/>
+    </triggerMarkers>
+
+         <sellingStation node="sellingStationWood" supportsExtension="false">
+            <woodTrigger fillTypes="WOOD" aiNode="unloadTriggerAINode" triggerNode="unloadTriggerWood" activationTriggerNode="woodSellActivationTrigger"/>
+			<palletTrigger fillTypes="WOOD" triggerNode="unloadTriggerContainer"/>
+			<unloadTrigger fillTypes="WOOD" exactFillRootNode="woodTriggerMarc"/>			
+        </sellingStation>
+       
+	  <hotspots>
+        <hotspot type="UNLOADING" linkNode="sellingStationWood" teleportNode="sellingStationWood" />
+     </hotspots>
+    <i3dMappings>
+        
+       <i3dMapping id="sellingStationWood" node="0>0" />
+       <i3dMapping id="woodSellActivationTrigger" node="0>0|0" />
+       <i3dMapping id="unloadTriggerWood" node="0>0|1" />
+       <i3dMapping id="unloadTriggerMarker" node="0>0|2" />
+       <i3dMapping id="unloadTriggerAINode" node="0>0|3" />
+       <i3dMapping id="woodSellActivationTriggerMarker" node="0>0|4" />
+       <i3dMapping id="unloadTriggerContainer" node="0>0|5" />
+	   <i3dMapping id="woodTriggerMarc" node="0>0|6" />
+    </i3dMappings>
+</placeable>

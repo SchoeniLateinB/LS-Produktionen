@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="buyingStationManure" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_futterhandel</name>
+        <image>$data/store/store_empty.png</image>
+        <price>0</price>
+        <showInStore>false</showInStore>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <vertexBufferMemoryUsage>317184</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>84992</indexBufferMemoryUsage>
+        <textureMemoryUsage>1835008</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>$data/placeables/shared/buyingStations/buyingStationLiquidManure/buyingStationLiquidManure.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas></indoorAreas>
+
+    <ai>
+        <updateAreas/>
+    </ai>
+
+    <hotspots>
+        <hotspot type="LOADING" linkNode="markerLoadingLiquidManure" teleportNode="markerLoadingLiquidManure"/>
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="markerLoadingLiquidManure" filename="maps/prefabs/marker/markerIconLoad.i3d" />
+    </triggerMarkers>
+
+    <buyingStation node="liquidManureTankNode" supportsExtension="false">
+        <loadTrigger triggerNode="loadingTriggerLiquidManure" dischargeNode="dischargeNodeLiquidManure" fillTypes="LIQUIDMANURE" fillLitersPerSecond="2000" infiniteCapacity="true" aiNode="aiLoadingNodeLiquidManure"/>
+        <fillType name="LIQUIDMANURE" priceScale="1.1" />
+    </buyingStation>
+
+    <sellingStation supportsExtension="false" litersForFullPriceDrop="200000" fullPriceRecoverHours="48">
+        <unloadTrigger exactFillRootNode="exactFillRootNodeLiquidManure" fillTypes="LIQUIDMANURE" priceScale="1" aiNode="aiUnLoadingNodeLiquidManure"/>
+    </sellingStation>
+
+    <i3dMappings>
+        <i3dMapping id="liquidManureTankNode" node="0>0" />
+        <i3dMapping id="storage" node="0>0|0|0" />
+        <i3dMapping id="slurryPit_fillPlane" node="0>0|0|0|0" />
+        <i3dMapping id="loadingStationLiquidManure" node="0>0|0|1" />
+        <i3dMapping id="loadingTriggersLiquidManure" node="0>0|0|1|0" />
+        <i3dMapping id="loadingTriggerLiquidManure" node="0>0|0|1|0|0" />
+        <i3dMapping id="dischargeNodeLiquidManure" node="0>0|0|1|0|1" />
+        <i3dMapping id="aiLoadingNodeLiquidManure" node="0>0|0|1|1" />
+        <i3dMapping id="unloadingStationLiquidManure" node="0>0|0|2" />
+        <i3dMapping id="exactFillRootNodeLiquidManure" node="0>0|0|2|0" />
+        <i3dMapping id="aiUnLoadingNodeLiquidManure" node="0>0|0|2|1" />
+        <i3dMapping id="markerLoadingLiquidManure" node="0>0|0|3" />
+        <i3dMapping id="visualFillTower" node="0>0|1|5" />
+        <i3dMapping id="decals" node="0>0|1|5|0" />
+        <i3dMapping id="visualGuardRail" node="0>0|1|6" />
+        <i3dMapping id="collisionFillTower" node="0>0|2|2" />
+    </i3dMappings>
+</placeable>

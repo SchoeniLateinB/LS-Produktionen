@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="mapProductionPointHeap" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_productionPoint_bergwerck</name>
+		<image>maps/placeables/erde/store_factory.png</image>
+        <price>150000</price>
+		<canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>Olli</brand>
+        <species>placeable</species>
+        <category>misc</category>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/erde/erde.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+		<canBeDeleted>false</canBeDeleted>
+		<buysFarmland>true</buysFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+
+        <sounds>
+            <place template="smallImp" />
+        </sounds>
+    </placement>
+
+    <infoTrigger triggerNode="infoTrigger" />
+	
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker"  filename="maps/prefabs/marker/markerIconWrench.i3d"  adjustToGround="true" /> 
+        <triggerMarker node="markerUnloading"      filename="maps/prefabs/marker/fuel.i3d" adjustToGround="true"  />		
+        <triggerMarker node="dischargeNode"        filename="maps/prefabs/marker/markerIconLoad.i3d" adjustToGround="true"  />		
+        <triggerMarker node="markerUnloading1"      filename="maps/prefabs/marker/markerIconWater.i3d" adjustToGround="true"  />		
+	</triggerMarkers>
+	<hotspots>
+		<hotspot linkNode="iconNode" teleportNode="teleportNode" >
+			<customType name="SAWMILL" filename="hud/mapHotspots.dds" imageUVs="339 124 100 100" imageResolution="1024 1024" category="PRODUCTION_POINT"/>
+        </hotspot>
+    </hotspots>
+
+   
+   <productionPoint>
+        <productions>
+            <production id="bergwerck" name="$l10n_productionPoint_bergwerck" cyclesPerHour="3" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="DIESEL" amount="900" />
+                    <input fillType="WATER" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="DIRT" amount="4001" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="DIESEL"     capacity="90000" />
+            <capacity fillType="WATER"     capacity="25000" />
+            <capacity fillType="DIRT"      capacity="870000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="loadTrigger"  fillTypes="DIESEL"/>
+            <unloadTrigger exactFillRootNode="loadTrigger1" fillTypes="WATER"/>
+        </sellingStation>
+		
+		<loadingStation>
+		 <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="1500" dischargeNode="dischargeNode" fillTypes="DIRT" >
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+        </loadingStation>
+
+       
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="oilPlantIdle" linkNode="0>" pitchScale="1.0"/>
+            <active template="oilPlantWork" linkNode="0>" pitchScale="1.0"/>
+        </sounds>
+    </productionPoint>
+	
+	 <heapSpawner>
+        <spawnArea fillType="STONE" litersPerHour="20000" >
+            <area startNode="spawnAreaStart01" widthNode="spawnAreaWidth01" heightNode="spawnAreaHeight01" />
+            <effectNodes>
+                <effectNode effectNode="effectSmoke" materialType="unloadingSmoke" fadeTime="0.2" useFruitColor="true"/>
+                <effectNode effectNode="effectEmitter1" effectClass="ParticleEffect" particleType="UNLOADING" emitCountScale="2" materialType="unloadingParticle" defaultFillType="STONE"/>
+            </effectNodes>
+        </spawnArea>
+    </heapSpawner>
+
+    <i3dMappings>
+        <i3dMapping id="sellingStation" node="0>0" />
+		<i3dMapping id="loadingStation" node="0>0|0" />
+		<i3dMapping id="loadTrigger" node="0>0|0|0" />
+		<i3dMapping id="markerUnloading" node="0>0|0|1" />
+		<i3dMapping id="loadingStation1" node="0>0|1" />
+		<i3dMapping id="loadTrigger1" node="0>0|1|0" />
+		<i3dMapping id="markerUnloading1" node="0>0|1|1" />
+		<i3dMapping id="productionPoint" node="0>1" />
+		<i3dMapping id="playerTrigger" node="0>1|0" />
+		<i3dMapping id="playerTriggerMarker" node="0>1|0|0" />
+		<i3dMapping id="heapSpawner" node="0>1|2" />
+		<!-- <i3dMapping id="belt" node="0>1|2|0|0" /> -->
+		<i3dMapping id="effectSmoke" node="0>1|2|0|1" />
+		<i3dMapping id="effectEmitter1" node="0>1|2|0|0" />
+		<i3dMapping id="spawnArea" node="0>1|2|1" />
+		<i3dMapping id="spawnAreaStart01" node="0>1|2|1|0" />
+		<i3dMapping id="spawnAreaWidth01" node="0>1|2|1|0|0" />
+		<i3dMapping id="spawnAreaHeight01" node="0>1|2|1|0|1" />
+		<i3dMapping id="infoTrigger" node="0>1|3" />
+		<i3dMapping id="iconNode" node="0>1|4" />
+		<i3dMapping id="teleportNode" node="0>1|5" />
+		<i3dMapping id="loadingTrigger" node="0>2|0|0" />
+        <i3dMapping id="dischargeNode" node="0>2|0|1" />
+        <i3dMapping id="dischargeEffect" node="0>2|0|2" />
+        <i3dMapping id="pipeEffect" node="0>2|0|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>2|0|2|1" />
+    </i3dMappings>
+</placeable>

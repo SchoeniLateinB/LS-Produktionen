@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_production_pellets</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/pellets/store_factory.png</image>
+        <price>360000</price>
+        <lifetime>1000</lifetime>
+		<showInStore>false</showInStore>
+		<canBeSold>true</canBeSold>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>336896</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>95232</indexBufferMemoryUsage>
+        <textureMemoryUsage>2949120</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/pellets/pellets.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="smallImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="true"/>
+        <triggerMarker node="unloadTriggerMarker" filename="maps/prefabs/marker/fuel.i3d" adjustToGround="true"/>
+        <triggerMarker node="baleTriggerMarker" filename="maps/prefabs/marker/bale.i3d" adjustToGround="false"/>
+        <triggerMarker node="baleTriggerMarker1" filename="maps/prefabs/marker/bale.i3d" adjustToGround="false"/>
+		<triggerMarker node="markerLoading" filename="maps/prefabs/marker/markerIconLoad.i3d" />
+		<triggerMarker node="markerLoading1" filename="maps/prefabs/marker/markerIconLoad.i3d" />
+		<triggerMarker node="unloadTriggerMarkerin"         filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true" />
+		
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTrigger" />
+    </hotspots>
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d"                        node="1" linkNode="smokeBig" shaderParameterName="colorAlpha" shaderParameter="1 1 1 1"/>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d"                        node="1" linkNode="smokeBig1" shaderParameterName="colorAlpha" shaderParameter="1 1 1 1"/>
+    </dynamicallyLoadedParts>
+
+    <productionPoint>
+        <productions>
+             <production id="STRAW_PELLETS" name="$l10n_fillType_StrohPellets" cyclesPerHour="2" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="STRAW"         amount="2000" />
+					<input fillType="DIESEL"        amount="50"  />
+					<input fillType="SCHMIERMITTEL" amount="50"  />
+                </inputs>
+                <outputs>
+                    <output fillType="STRAW_PELLETS" amount="4200" />				
+                </outputs>
+            </production>
+           <production id="HAYPELLETS" name="$l10n_fillType_HeuPellets" cyclesPerHour="2" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="DRYGRASS_WINDROW" amount="2000" /> 
+					<input fillType="DIESEL"           amount="50"/>
+					<input fillType="SCHMIERMITTEL"    amount="50"/>
+                </inputs>
+                <outputs>
+                    <output fillType="HAY_PELLETS" amount="4200" />				
+                </outputs>
+            </production>
+			<production id="PELLETS" name="$l10n_fillType_Pellets" cyclesPerHour="2" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="WOODCHIPS"     amount="2000" /> 
+					<input fillType="DIESEL"        amount="50" />
+					<input fillType="SCHMIERMITTEL" amount="50" />
+                </inputs>
+                <outputs>
+                    <output fillType="PELLETS" amount="4200" />				
+                </outputs>
+            </production>
+			 <production id="COMPOST" name="$l10n_fillType_Compost" cyclesPerHour="2" costsPerActiveHour="3">
+                <inputs>
+                    <input fillType="STRAW"         amount="15000" />
+					<input fillType="MANURE"        amount="1500" />                 
+					<input fillType="LIQUIDMANURE"  amount="1500" />
+					<input fillType="DIESEL"        amount="540" />
+					<input fillType="SCHMIERMITTEL" amount="70" />
+                </inputs>
+                <outputs>
+                    <output fillType="COMPOST" amount="4500" />     				
+                </outputs> 
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="DIESEL"           capacity="100000" />
+            <capacity fillType="STRAW"            capacity="2450000" />
+            <capacity fillType="MANURE"           capacity="220000" />
+            <capacity fillType="LIQUIDMANURE"     capacity="220000" />
+            <capacity fillType="DRYGRASS_WINDROW" capacity="290000" />
+            <capacity fillType="WOODCHIPS"        capacity="290000" />
+            <capacity fillType="STRAW_PELLETS"    capacity="605000" />
+            <capacity fillType="HAY_PELLETS"      capacity="605000" />
+            <capacity fillType="PELLETS"          capacity="605000" />
+            <capacity fillType="COMPOST"          capacity="650000" />
+            <capacity fillType="SCHMIERMITTEL"    capacity="25000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false" appearsOnStats="true">
+           <unloadTrigger exactFillRootNode="unloadTrigger"  fillTypes="DIESEL"/>
+           <unloadTrigger exactFillRootNode="exactFillRootNode1"  fillTypes="STRAW DRYGRASS_WINDROW WOODCHIPS"/>
+           <unloadTrigger exactFillRootNode="exactFillRootNode2"  fillTypes="STRAW LIQUIDMANURE MANURE"/>
+           <baleTrigger aiNode="unloadTriggerAINode" fillTypes="STRAW DRYGRASS_WINDROW WOODCHIPS" triggerNode="baleTrigger" deleteLitersPerSecond="6000" />
+           <baleTrigger fillTypes="STRAW" triggerNode="baleTrigger1" deleteLitersPerSecond="6000" />
+		   <palletTrigger triggerNode="palletTrigger"  fillTypes="SCHMIERMITTEL"/>
+        </sellingStation>
+		
+		<loadingStation node="loadingStation" supportsExtension="false">
+
+			
+              <loadTrigger triggerNode="loadTrigger4" fillLitersPerSecond="500" dischargeNode="dischargeNode4" fillTypes="PELLETS HAY_PELLETS STRAW_PELLETS" >
+                <effectNode effectNode="grainEffectBack4" materialType="unloading" materialTypeId="1" fadeTime="0.3" />
+				<effectNode effectClass="MorphPositionEffect" effectNode="belt1" materialType="belt" delay="0" fadeTime="0.1" speed="0.8" scrollLength="10" scrollSpeed="0.5" />
+				<effectNode effectClass="MorphPositionEffect" effectNode="belt2" materialType="belt" delay="0" fadeTime="0.1" speed="0.8" scrollLength="10" scrollSpeed="0.5" />
+            </loadTrigger>	 	
+
+
+			<loadTrigger triggerNode="loadTrigger3" fillLitersPerSecond="500" dischargeNode="dischargeNode3" fillTypes="COMPOST" >
+                <effectNode effectNode="grainEffectBack3" materialType="unloading" materialTypeId="1" fadeTime="0.3" />
+				<effectNode effectClass="MorphPositionEffect" effectNode="belt3" materialType="belt" delay="0" fadeTime="0.1" speed="0.8" scrollLength="10" scrollSpeed="0.5" />
+				<effectNode effectClass="MorphPositionEffect" effectNode="belt4" materialType="belt" delay="0" fadeTime="0.1" speed="0.8" scrollLength="10" scrollSpeed="0.5" />
+            </loadTrigger>
+
+
+					
+			
+        </loadingStation>		
+
+       
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="spinneryIdle" linkNode="0>" pitchScale="1.0"/>
+            <active template="spinneryWork" linkNode="0>" pitchScale="1.0"/>
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="pellets" node="0>" />
+       
+        <i3dMapping id="infoTrigger" node="0>6" />
+        <i3dMapping id="sellingStation" node="0>7" />
+        <i3dMapping id="unloadTrigger" node="0>7|0" />
+        <i3dMapping id="unloadTrigger1" node="0>7|8" />
+        <i3dMapping id="baleTrigger" node="0>7|1" />
+        <i3dMapping id="baleTrigger1" node="0>7|10" />
+        <i3dMapping id="unloadTriggerMarker" node="0>7|2" />
+        <i3dMapping id="markerLoading" node="0>7|5" />
+        <i3dMapping id="markerLoading1" node="0>7|6" />
+        <i3dMapping id="exactFillRootNode1" node="0>7|7" />
+        <i3dMapping id="exactFillRootNode2" node="0>7|8" />
+        <i3dMapping id="baleTriggerMarker" node="0>7|4" />
+        <i3dMapping id="baleTriggerMarker1" node="0>7|9" />
+        <i3dMapping id="unloadTriggerAINode" node="0>7|3" />
+        <i3dMapping id="warningStripes01" node="0>8|0" />
+        <i3dMapping id="playerTrigger" node="0>9|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>9|1" />
+        <i3dMapping id="smokeBig" node="0>11|1" />
+        <i3dMapping id="smokeBig1" node="0>11|2" />
+		
+		<i3dMapping id="loadingStation3" node="0>13|1" />
+		<i3dMapping id="loadTrigger3" node="0>13|1|0" />
+        <i3dMapping id="dischargeNode3" node="0>13|1|1" />
+        <i3dMapping id="grainEffectBack3" node="0>13|1|2|0" /> 
+        <i3dMapping id="belt3" node="0>13|1|2|1" /> 
+        <i3dMapping id="belt4" node="0>13|1|2|1|0" />	
+        <i3dMapping id="loadTriggerMarker3" node="0>13|1|3" />
+        <i3dMapping id="loadingStationAINod3" node="0>13|1|4" />	
+
+		<i3dMapping id="loadingStation4" node="0>13|0" />
+        <i3dMapping id="loadTrigger4" node="0>13|0|0" />
+        <i3dMapping id="dischargeNode4" node="0>13|0|1" />
+        <i3dMapping id="grainEffectBack4" node="0>13|0|2|0" />
+        <i3dMapping id="belt1" node="0>13|0|2|1" />
+        <i3dMapping id="belt2" node="0>13|0|2|1|0" />		
+        <i3dMapping id="loadTriggerMarker4" node="0>13|0|3" />
+        <i3dMapping id="loadingStationAINod4" node="0>13|0|4" />
+        <i3dMapping id="unloadTriggerMarkerin" node="0>7|12" />
+        <i3dMapping id="palletTrigger" node="0>7|11" />
+    </i3dMappings>
+</placeable>

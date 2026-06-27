@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="foliage" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_olive_vine</name>
+        <functions>
+            <function>$l10n_function_oliveOrchard</function>
+        </functions>
+        <image>$data/placeables/orchards/olive/store_olive.png</image>
+        <price>35</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>fences</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <vertexBufferMemoryUsage>188160</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>28160</indexBufferMemoryUsage>
+        <textureMemoryUsage>262144</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+
+        <brush>
+            <type>fence</type>
+            <category>production</category>
+            <tab>cultivation</tab>
+            <parameters>
+                <parameter isFilename="true">$data/placeables/orchards/olive/oliveSingleton.xml</parameter>
+                <parameter>false</parameter> <!-- is gate -->
+            </parameters>
+        </brush>
+
+        <storeIconRendering>
+            <settings cameraXRot="-15" cameraYRot="20" advancedBoundingBox="true" lightIntensity="2.5"/>
+        </storeIconRendering>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>$data/placeables/orchards/olive/source/olive.i3d</filename>
+    </base>
+
+</placeable>

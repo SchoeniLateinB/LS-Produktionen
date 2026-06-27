@@ -1,0 +1,20 @@
+{
+  "name": "ls-produktionen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "parser.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cytoscape": "^3.34.0",
+    "cytoscape-dagre": "^4.0.0",
+    "fast-xml-parser": "^5.9.3",
+    "fs-extra": "^11.3.5",
+    "glob": "^13.0.6"
+  }
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="sellingStation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_mull</name>
+        <image>maps/placeables/mapIcon_pallet.png</image>
+        <price>0</price>
+        <canBeSold>false</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/selling/sellinStationPallet.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas></indoorAreas>
+
+     <ai>
+        <updateAreas />
+        <splines>
+            <spline node="aiSpline" />
+        </splines>
+    </ai>
+
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="unloadTriggerMarker" teleportNode="unloadTriggerMarker" />
+    </hotspots>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+
+    <sellingStation appearsOnStats="true" litersForFullPriceDrop="200000" fullPriceRecoverHours="48" supportsExtension="false">
+        <palletTrigger triggerNode="palletTrigger" aiNode="aiNodePallets" fillTypes="GARBAGE" />
+
+        <sounds>
+            <idle template="farmersMarket"/>
+        </sounds>
+    </sellingStation>
+
+    <triggerMarkers>
+	    <triggerMarker node="unloadTriggerMarker" adjustToGround="fals" filename="maps/prefabs/marker/fillin.i3d"/>
+        <triggerMarker node="warningStripes01"/>
+    </triggerMarkers>
+
+    <i3dMappings>
+        <i3dMapping id="palletTrigger" node="0>0" />
+        <i3dMapping id="exactFillRootNodePallet" node="0>1" />
+        <i3dMapping id="unloadTriggerMarker" node="0>2" />
+        <i3dMapping id="unloadTriggerAINode" node="0>3" />
+        <i3dMapping id="aiSpline" node="0>3|0" />
+        <i3dMapping id="aiNodePallets" node="0>4" />
+        <i3dMapping id="warningStripes01" node="0>5" />
+        <i3dMapping id="sellingStationLinkNode" node="0>6" />
+    </i3dMappings>
+</placeable>

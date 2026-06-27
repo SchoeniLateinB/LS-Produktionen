@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="farmhouse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_object_weinfarmhouse</name>
+        <functions>
+            <function>$l10n_function_farmHouse</function>
+        </functions>
+        <image>$data/placeables/orchards/grape/store_grape.dds</image>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <price>135000</price>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>50</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>farmhouses</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>farmhouses</tab>
+        </brush>
+        <vertexBufferMemoryUsage>633088</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>162816</indexBufferMemoryUsage>
+        <textureMemoryUsage>2228224</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+
+        <storeIconRendering>
+            <settings cameraXRot="-4" cameraYRot="116" advancedBoundingBox="true"/>
+        </storeIconRendering>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/weinberg/weinberg.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="medImp" pitchScale="1.2"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="FARM" linkNode="0>" teleportNode="spawnPoint" />
+    </hotspots>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <triggerMarkers>
+        <triggerMarker node="sleepTriggerMarker"    filename="maps/prefabs/marker/markerIconSleep.i3d"/>
+        <triggerMarker node="wardrobeTriggerMarker" filename="maps/prefabs/marker/markerIconWardrobe.i3d"/>
+    </triggerMarkers>
+
+    <lights>
+    </lights>
+
+    <farmhouse spawnNode="spawnPoint">
+        <sleeping triggerNode="sleepingTrigger" cameraNode="sleepCamera"/>
+    </farmhouse>
+
+    <wardrobe triggerNode="wardrobeTrigger"/>
+
+    <i3dMappings>
+        <i3dMapping id="sleepTriggerMarker" node="0>7|0" />
+        <i3dMapping id="spawnPoint" node="0>7|1" />
+        <i3dMapping id="sleepCamera" node="0>7|2" />
+        <i3dMapping id="sleepingTrigger" node="0>7|3" />
+        <i3dMapping id="wardrobeTriggerMarker" node="0>8|0" />
+        <i3dMapping id="wardrobeTrigger" node="0>8|1" />
+    </i3dMappings>
+</placeable>

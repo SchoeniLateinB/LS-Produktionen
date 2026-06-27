@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_europaletten</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/europaletten/store_factory.png</image>
+        <price>444000</price>
+		<showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>759040</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>203776</indexBufferMemoryUsage>
+        <textureMemoryUsage>2686976</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/europaletten/europaletten.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="medImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="barrelPlanks" name="%s (%s)" params="$l10n_fillType_barrel|$l10n_fillType_planks" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="PLANKS"        amount="170" />
+                    <input fillType="SCHMIERMITTEL"  amount="15" />
+					<input fillType="NAIL"          amount="150" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="BARREL"    amount="500" />
+                    <output fillType="WOODCHIPS" amount="90" />
+                </outputs>
+            </production>
+            <production id="bucketPlanks" name="%s (%s)" params="$l10n_fillType_bucket|$l10n_fillType_planks" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="PLANKS"        amount="50" />
+                    <input fillType="SCHMIERMITTEL"  amount="15" />
+					<input fillType="NAIL"          amount="150" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="BUCKET"    amount="450" />
+                    <output fillType="WOODCHIPS" amount="90" />
+					
+                </outputs>
+            </production>
+            <production id="bathtubPlanks" name="%s (%s)" params="$l10n_fillType_bathtub|$l10n_fillType_planks" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="PLANKS"        amount="75" />
+                    <input fillType="SCHMIERMITTEL"  amount="15" />
+					<input fillType="NAIL"          amount="150" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="BATHTUB"   amount="470" />
+                    <output fillType="WOODCHIPS" amount="90" />
+                </outputs>
+            </production>
+            <production id="barrelBoards" name="%s (%s)" params="$l10n_fillType_barrel|$l10n_fillType_boards" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="BOARDS"        amount="250" />
+                    <input fillType="SCHMIERMITTEL"  amount="15" />
+					<input fillType="NAIL"          amount="150" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="BARREL"    amount="450" />
+                    <output fillType="WOODCHIPS" amount="60" />
+                </outputs>
+            </production>
+            <production id="bucketBoards" name="%s (%s)" params="$l10n_fillType_bucket|$l10n_fillType_boards" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="BOARDS"        amount="100" />
+                    <input fillType="SCHMIERMITTEL"  amount="15" />
+					<input fillType="NAIL"          amount="150" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="BUCKET"    amount="450" />
+                    <output fillType="WOODCHIPS" amount="60" />
+                </outputs>
+            </production>
+            <production id="bathtubBoards" name="%s (%s)" params="$l10n_fillType_bathtub|$l10n_fillType_boards" cyclesPerHour="5" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="BOARDS"        amount="60" />
+                    <input fillType="SCHMIERMITTEL"  amount="15" />
+					<input fillType="NAIL"          amount="50" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="BATHTUB"   amount="250" />
+                    <output fillType="WOODCHIPS" amount="60" />
+                </outputs>
+            </production>
+			
+			<production id="palletBoards" name="$l10n_fillType_boards1" cyclesPerHour="2" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="WOODBEAM"      amount="600" />
+					<input fillType="NAIL"          amount="50" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="EMPTYPALLET"    amount="850" />
+                    <output fillType="WOODCHIPS"      amount="60" />
+                </outputs>
+            </production>
+			<production id="palletsPlanks" name="$l10n_fillType_planks1" cyclesPerHour="1" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="PLANKS"        amount="150" />
+					<input fillType="NAIL"          amount="50" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="EMPTYPALLET"    amount="800" />
+                    <output fillType="WOODCHIPS"      amount="60" />
+                </outputs>
+            </production>
+			
+			<production id="woodenBoxBoards" name="$l10n_fillType_woodenBox1" cyclesPerHour="2" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="BOARDS"        amount="170" />
+					<input fillType="NAIL"          amount="50" />
+					<input fillType="SCHMIERMITTEL" amount="15" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="woodenBox"    amount="350" />
+                    <output fillType="WOODCHIPS"    amount="60" />
+                </outputs>
+            </production>
+			<production id="woodenBoxPlanks" name="$l10n_fillType_woodenBox2" cyclesPerHour="2" costsPerActiveHour="2">
+                <inputs>
+                    <input fillType="PLANKS"        amount="250" />
+                    <input fillType="NAIL"          amount="50" />
+                    <input fillType="SCHMIERMITTEL" amount="15" />
+					<input fillType="DIESEL"        amount="20" />
+                </inputs>
+                <outputs>
+                    <output fillType="woodenBox"    amount="350" />
+                    <output fillType="WOODCHIPS"    amount="60" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="PLANKS"        capacity="270000" />
+			<capacity fillType="NAIL"          capacity="435000" />
+            <capacity fillType="BOARDS"        capacity="290000" />
+            <capacity fillType="WOODBEAM"      capacity="260000" />
+            <capacity fillType="BARREL"        capacity="415000" />
+            <capacity fillType="BUCKET"        capacity="800000" />
+            <capacity fillType="EMPTYPALLET"   capacity="715000" />
+            <capacity fillType="woodenBox"     capacity="305000" />
+            <capacity fillType="BATHTUB"       capacity="312000" />
+            <capacity fillType="WOODCHIPS"     capacity="300000" />
+            <capacity fillType="SCHMIERMITTEL" capacity="80000" />
+            <capacity fillType="DIESEL"        capacity="90000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="PLANKS BOARDS NAIL WOODBEAM SCHMIERMITTEL" />
+			<unloadTrigger exactFillRootNode="unloadTriggerDiesel"    fillTypes="DIESEL"/>
+        </sellingStation>
+
+        <loadingStation node="loadingStation" supportsExtension="false">
+            <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="1000" dischargeNode="dischargeNode" fillTypes="WOODCHIPS">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="7.25 0 0 0"/>
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+            </loadTrigger>
+        </loadingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="sugarMillIdle" linkNode="0>" pitchScale="1.0"/>
+            <active template="sugarMillWork" linkNode="0>" pitchScale="1.0"/>
+        </sounds>
+    </productionPoint>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+        <triggerMarker node="unloadTriggerMarker1" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+		<triggerMarker node="unloadTriggerMarkerDiesel"     adjustToGround="true" filename="maps/prefabs/marker/fuel.i3d"/>
+    </triggerMarkers>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0>7" />
+        <i3dMapping id="sellingStation" node="0>8" />
+        <i3dMapping id="palletTrigger" node="0>8|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>8|1" />
+        <i3dMapping id="unloadTriggerMarker1" node="0>8|3" />
+        <i3dMapping id="unloadTriggerAINode" node="0>8|2" />
+        <i3dMapping id="playerTrigger" node="0>9|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>9|1" />
+        <i3dMapping id="loadingTrigger" node="0>10|0" />
+        <i3dMapping id="dischargeNode" node="0>10|1" />
+        <i3dMapping id="pipeEffect" node="0>10|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>10|2|1" />
+        <i3dMapping id="palletSpawner" node="0>12" />
+        <i3dMapping id="palletAreaStart01" node="0>12|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>12|0|0" />
+        <i3dMapping id="unloadTriggerMarkerDiesel" node="0>8|5" />
+        <i3dMapping id="unloadTriggerDiesel" node="0>8|4" />
+    </i3dMappings>
+</placeable>

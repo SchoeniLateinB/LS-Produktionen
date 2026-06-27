@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="horseHusbandry" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_animalBarnHorseMedium</name>
+        <image>$data/placeables/brandless/animalHusbandries/horseBarn/store_horseBarn.png</image>
+        <price>110000</price>
+        <functions>
+            <function>$l10n_function_animalPenHorse</function>
+        </functions>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>25</dailyUpkeep>
+	    <showInStore>false</showInStore>
+        <canBeSold>false</canBeSold>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>animalpens</category>
+        <brush>
+            <type>husbandry</type>
+            <category>animals</category>
+            <tab>horses</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1275136</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>282112</indexBufferMemoryUsage>
+        <textureMemoryUsage>2031616</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+
+        <storeIconRendering>
+            <settings cameraXRot="-8" cameraYRot="-66" advancedBoundingBox="true"/>
+        </storeIconRendering>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/berghof/horseBarn/horseBarn.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="smallImp" />
+            <placeLayered template="horseLayer" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+
+        <paintAreas />
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <triggerMarkers>
+        <triggerMarker node="markerFood"    adjustToGround="true" filename="maps/prefabs/marker/markerIconFood.i3d" />
+        <triggerMarker node="markerAnimals" adjustToGround="true" filename="maps/prefabs/marker/markerIconAnimals.i3d" />
+    </triggerMarkers>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="HORSE" teleportNode="teleportNode" />
+    </hotspots>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <lights>
+        <sharedLight filename="$data/shared/assets/lights/terraLed/fluorescentTube50W.xml" linkNode="lightNodeHorse01" groupIndex="1" color="1 0 0" />
+        <sharedLight filename="$data/shared/assets/lights/terraLed/fluorescentTube50W.xml" linkNode="lightNodeHorse02" groupIndex="1" color="1 0 0" />
+        <sharedLight filename="$data/shared/assets/lights/terraLed/fluorescentTube50W.xml" linkNode="lightNodeHorse03" groupIndex="1" color="1 0 0" />
+        <realLights>
+            <low>
+                <light node="realLightsLowGroup01" groupIndex="1"/>
+            </low>
+            <high>
+                <light node="realLightsHighGroup01" groupIndex="1"/>
+            </high>
+        </realLights>
+
+        <group name="$l10n_action_placeableLightShed" activateTime="18:30" deactivateTime="7:00"/>
+    </lights>
+
+    <husbandry saveId="Animals_HORSE" hasStatistics="false">
+        <storage node="storage" fillTypes="STRAW MANURE" isExtension="false">
+            <capacity fillType="STRAW"  capacity="15600" />
+            <capacity fillType="MANURE" capacity="0" />
+        </storage>
+
+        <unloadingStation supportsExtension="true" hideFromPricesMenu="true" storageRadius="65">
+            <unloadTrigger exactFillRootNode="exactFillRootNodeStraw" fillTypes="STRAW" />
+            <baleTrigger triggerNode="baleTriggerStraw" fillTypes="STRAW"/>
+            <unloadTrigger fillTypes="MANURE" />
+        </unloadingStation>
+
+        <loadingStation supportsExtension="true" storageRadius="50" fillTypes="straw" />
+
+        <animals type="HORSE" baseMaxNumAnimals="16" >
+             <navigation rootNode="navigationRootNode" filename="maps/placeables/berghof/horseBarn/navMesh.i3d" />
+            <loadingTrigger node="loadingTrigger" />
+
+            <deliveryAreas>
+                <deliveryArea startNode="deliveryAreaStart01" widthNode="deliveryAreaWidth01" heightNode="deliveryAreaHeight01"/>
+            </deliveryAreas>
+        </animals>
+
+        <food capacity="20000" >
+            <foodPlane node="foodPlane" minY="0.909" maxY="1.157" changeVisibility="true" defaultFillType="OAT" />
+            <unloadTrigger exactFillRootNode="exactFillRootNodeFood" />
+            <baleTrigger triggerNode="baleTriggerFood"/>
+            <palletTrigger triggerNode="palletTrigger"/>
+        </food>
+
+        <water automaticWaterSupply="true" />
+
+        <straw>
+            <manure factor="2.5" />
+            <strawPlane node="strawPlane" changeVisibility="true" minY="-0.128" maxY="-0.024"/>
+        </straw>
+      
+    </husbandry>
+
+    <i3dMappings>
+        <i3dMapping id="navigationRootNode" node="0>5|0" />
+        <i3dMapping id="loadingTrigger" node="0>5|1" />
+        <i3dMapping id="markerAnimals" node="0>5|2" />
+        <i3dMapping id="deliveryAreaStart01" node="0>5|3" />
+        <i3dMapping id="deliveryAreaWidth01" node="0>5|3|0" />
+        <i3dMapping id="deliveryAreaHeight01" node="0>5|3|1" />
+        <i3dMapping id="fillVolume" node="0>6|0" />
+        <i3dMapping id="foodPlane" node="0>6|0|0" />
+        <i3dMapping id="exactFillRootNodeFood" node="0>6|1" />
+        <i3dMapping id="markerFood" node="0>6|2" />
+        <i3dMapping id="baleTriggerFood" node="0>6|3" />
+        <i3dMapping id="strawPlane" node="0>7|0" />
+        <i3dMapping id="exactFillRootNodeStraw" node="0>7|1" />
+        <i3dMapping id="baleTriggerStraw" node="0>7|2" />
+        <i3dMapping id="palletTrigger" node="0>7|3" />
+        <i3dMapping id="storage" node="0>9" />
+        <i3dMapping id="teleportNode" node="0>9|0" />
+		<i3dMapping id="realLightsLowGroup01" node="0>10|0|0|0" />
+		<i3dMapping id="realLightsHighGroup01" node="0>10|0|1|0" />
+        <i3dMapping id="lightNodeHorse01" node="0>10|1|0" />
+        <i3dMapping id="lightNodeHorse02" node="0>10|1|1" />
+        <i3dMapping id="lightNodeHorse03" node="0>10|1|2" />
+        <i3dMapping id="infoTrigger" node="0>12" />
+        <i3dMapping id="waterPlane" node="0>13|3" />
+    </i3dMappings>
+</placeable>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_lime</name>
+        <image>maps/placeables/lime/store_factory.png</image>
+        <price>288000</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/lime/lime.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+        <splines>
+            <spline node="unloadTriggerAISpline"/>
+        </splines>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarkerProduction" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+  
+
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarkerProduction" adjustToGround="false" filename="maps/prefabs/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="unloadTriggerMarkerWater"      adjustToGround="true" filename="maps/prefabs/marker/markerIconWater.i3d"/>
+        <triggerMarker node="unloadTriggerMarkerDiesel"     adjustToGround="true" filename="maps/prefabs/marker/fuel.i3d"/>
+        <triggerMarker node="markerLoading2"                adjustToGround="true" filename="maps/prefabs/marker/markerIconLoad.i3d"/>
+        <triggerMarker node="playerTriggerMarker"           filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+		<triggerMarker node="unloadTriggerMarkerin"         filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true" />
+    </triggerMarkers>
+
+   
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="lime"  name="$l10n_fillType_lime" cyclesPerHour="6" costsPerActiveHour="1"> 
+                <inputs>
+                    <input fillType="DIESEL"        amount="10" />
+                    <input fillType="WATER"         amount="20" />
+                    <input fillType="STONE"         amount="1000" />
+                    <input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="LIME" amount="1000" />
+                </outputs>
+            </production>
+			<production id="stoneflour"  name="$l10n_fillType_stoneflour" cyclesPerHour="1" costsPerActiveHour="4">
+                <inputs>
+                    <input fillType="DIESEL"        amount="10" />
+                    <input fillType="WATER"         amount="50" />
+                    <input fillType="STONE"         amount="2000" />
+                    <input fillType="SCHMIERMITTEL" amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="STONEFLOUR" amount="1000" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="DIESEL"        capacity="10000" />
+            <capacity fillType="WATER"         capacity="15000" />
+            <capacity fillType="STONE"         capacity="580000" />
+            <capacity fillType="SCHMIERMITTEL" capacity="10000" />
+            <capacity fillType="LIME"          capacity="440000" />
+            <capacity fillType="STONEFLOUR"    capacity="80000" />
+           
+        </storage>
+
+        <sellingStation node="sellingStationProduction" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTriggerProduction" aiNode="unloadTriggerAINodeProduction" fillTypes="STONE"/>
+            <unloadTrigger exactFillRootNode="unloadTriggerWater"      aiNode="unloadTriggerAINodeProduction" fillTypes="WATER"/>
+            <unloadTrigger exactFillRootNode="unloadTriggerDiesel"    fillTypes="DIESEL"/>
+			<palletTrigger triggerNode="palletTrigger"  fillTypes="SCHMIERMITTEL"/>
+        </sellingStation>
+		
+		<loadingStation>
+	    <loadTrigger triggerNode="loadingTrigger" fillLitersPerSecond="1500" dischargeNode="dischargeNode" fillTypes="LIME STONEFLOUR" >
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffect"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmoke" materialType="unloadingSmoke" fadeTime="0.5" />
+           </loadTrigger>
+        </loadingStation>
+
+
+       
+
+        <playerTrigger node="playerTrigger" />
+    </productionPoint>
+
+    <i3dMappings>
+     
+       
+        <i3dMapping id="productionPoint" node="0>3" />
+        <i3dMapping id="infoTrigger" node="0>3|0" />
+        <i3dMapping id="sellingStationProduction" node="0>3|1" />
+        <i3dMapping id="unloadTriggerProductionLinkNode" node="0>3|1|0" />
+        <i3dMapping id="unloadTriggerMarkerProduction" node="0>3|1|1" />
+        <i3dMapping id="unloadTriggerMarkerWater" node="0>3|1|6" />
+		<i3dMapping id="unloadTriggerMarkerDiesel" node="0>3|1|8" />
+        <i3dMapping id="unloadTriggerAINodeProduction" node="0>3|1|2" />
+        <i3dMapping id="unloadTriggerProduction" node="0>3|1|3" />
+        <i3dMapping id="unloadTriggerWater" node="0>3|1|5" />
+        <i3dMapping id="unloadTriggerDiesel" node="0>3|1|7" />
+        <i3dMapping id="unloadTriggerAISpline" node="0>3|1|4" />
+        <i3dMapping id="playerTriggerMarker" node="0>3|4" />
+        <i3dMapping id="playerTrigger" node="0>3|5" />
+        <i3dMapping id="visuals" node="0>5" />
+        <i3dMapping id="collisions" node="0>6" />
+		<i3dMapping id="loadingTrigger" node="0>7|0" />
+        <i3dMapping id="dischargeNode" node="0>7|1" />
+        <i3dMapping id="dischargeEffect" node="0>7|2" />
+		<i3dMapping id="pipeEffect" node="0>7|2|0" />
+        <i3dMapping id="pipeEffectSmoke" node="0>7|2|1" />
+        <i3dMapping id="markerLoading2" node="0>7|3" />
+        <i3dMapping id="unloadTriggerMarkerin" node="0>3|7" />
+        <i3dMapping id="palletTrigger" node="0>3|6" />
+    </i3dMappings>
+</placeable>

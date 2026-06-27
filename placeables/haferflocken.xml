@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_fillType_haferflocken</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/haferflocken/store_factory.png</image>
+        <price>555555</price>
+        <showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/haferflocken/haferflocken.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarker" filename="maps/prefabs/marker/markerIconUnload.i3d" adjustToGround="true"/>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d"/>
+		<triggerMarker node="unloadTriggerMarker2" adjustToGround="true" filename="maps/prefabs/marker/fillin.i3d"/>
+		<triggerMarker node="unloadTriggerMarker3" adjustToGround="true" filename="maps/prefabs/marker/out.i3d"/>
+		<triggerMarker node="unloadTriggerMarker6" adjustToGround="true" filename="maps/prefabs/marker/fuel.i3d"/>
+    </triggerMarkers>
+
+   
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="haferflocken" name="$l10n_fillType_haferflocken" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="OAT"             amount="3000" />
+                    <input fillType="CARTON"          amount="20" />
+                    <input fillType="EMPTYPALLET"     amount="5" />
+                    <input fillType="DIESEL"          amount="15" />
+                    <input fillType="SCHMIERMITTEL"   amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="OATMEAL"    amount="1000" />
+					<output fillType="GARBAGE" amount="120" />
+                </outputs>
+            </production>
+			<production id="haferflocken1" name="$l10n_fillType_haferflockenerdbeeren" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="OAT"             amount="3000" />
+                    <input fillType="CARTON"          amount="20" />
+                    <input fillType="EMPTYPALLET"     amount="5" />
+                    <input fillType="DIESEL"          amount="15" />
+                    <input fillType="STRAWBERRY"      amount="300" />
+					<input fillType="SCHMIERMITTEL"   amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="OATMEALSTRAWBERRY"    amount="1000" />
+					<output fillType="GARBAGE" amount="120" />
+                </outputs>
+            </production>
+			<production id="haferflocken3" name="$l10n_fillType_haferflockenchocolate" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="OAT"             amount="3000" />
+                    <input fillType="CARTON"          amount="20" />
+                    <input fillType="EMPTYPALLET"     amount="5" />
+                    <input fillType="DIESEL"          amount="15" />
+                    <input fillType="CHOCOLATE"       amount="300" />
+					<input fillType="SCHMIERMITTEL"   amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="OATMEALCHOCOLATE"    amount="1000" />
+					<output fillType="GARBAGE" amount="120" />
+                </outputs>
+            </production>
+			<production id="haferflocken4" name="$l10n_fillType_haferflockenhoney" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="OAT"              amount="3000" />
+                    <input fillType="CARTON"           amount="20" />
+                    <input fillType="EMPTYPALLET"      amount="5" />
+                    <input fillType="DIESEL"           amount="15" />
+                    <input fillType="HONEY"            amount="300" />
+					<input fillType="SCHMIERMITTEL"    amount="15" />
+                </inputs>
+                <outputs>
+                    <output fillType="OATMEALHONEY"    amount="1000" />
+					<output fillType="GARBAGE" amount="120" />
+                </outputs>
+            </production>
+           
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="OAT"             capacity="865000" />
+            <capacity fillType="CARTON"          capacity="10000" />
+            <capacity fillType="EMPTYPALLET"     capacity="10000" />
+            <capacity fillType="DIESEL"          capacity="10000" />
+            <capacity fillType="STRAWBERRY"      capacity="30000" />
+            <capacity fillType="CHOCOLATE"       capacity="30000" />
+            <capacity fillType="HONEY"           capacity="30000" />
+            <capacity fillType="SCHMIERMITTEL"   capacity="10000" />
+			
+		
+            <capacity fillType="OATMEAL"            capacity="72000" />
+            <capacity fillType="OATMEALSTRAWBERRY"  capacity="72000" />
+            <capacity fillType="OATMEALCHOCOLATE"   capacity="72000" />
+            <capacity fillType="OATMEALHONEY"       capacity="72000" />          
+            <capacity fillType="GARBAGE"            capacity="40000" />          
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="unloadTriggerAINode" fillTypes="OAT"/>
+            <unloadTrigger exactFillRootNode="unloadTrigger6"  fillTypes="DIESEL"/>
+			<palletTrigger triggerNode="palletTrigger" fillTypes="CARTON EMPTYPALLET STRAWBERRY CHOCOLATE HONEY SCHMIERMITTEL"/>
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01" palletRotationOffset="90"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0>3" />
+        <i3dMapping id="sellingStation" node="0>4" />
+        <i3dMapping id="unloadTrigger" node="0>4|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|1" /> 
+		<i3dMapping id="unloadTrigger6" node="0>4|5" />
+        <i3dMapping id="unloadTriggerMarker6" node="0>4|6" />
+        <i3dMapping id="unloadTriggerAINode" node="0>4|2" />
+        <i3dMapping id="unloadTriggerLinkNode" node="0>4|3" />
+        <i3dMapping id="playerTrigger" node="0>5|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>5|1" />
+        <i3dMapping id="palletSpawner" node="0>6" />
+        <i3dMapping id="palletAreaStart01" node="0>6|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>6|0|0" />
+		<i3dMapping id="unloadTriggerMarker2" node="0>4|4|0" />
+		<i3dMapping id="unloadTriggerMarker3" node="0>4|4|1" />
+        <i3dMapping id="palletTrigger" node="0>4|4" />
+    </i3dMappings>
+</placeable>

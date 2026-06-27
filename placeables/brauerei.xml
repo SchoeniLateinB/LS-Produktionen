@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_brauerei</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>maps/placeables/brauerei/store_factory.png</image>
+        <price>526000</price>
+		<showInStore>false</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>1244928</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>358144</indexBufferMemoryUsage>
+        <textureMemoryUsage>3407872</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/brauerei/brauerei.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+        </levelAreas>
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="inTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker" filename="maps/prefabs/marker/markerIconWrench.i3d" adjustToGround="true"/>
+        <triggerMarker node="inTriggerMarker" filename="maps/prefabs/marker/fillin.i3d" adjustToGround="true"/>
+        <triggerMarker node="outTriggerMarker" filename="maps/prefabs/marker/out.i3d" adjustToGround="true"/>
+        <triggerMarker node="waterTriggerMarker" filename="maps/prefabs/marker/markerIconWater.i3d" adjustToGround="true"/>
+    </triggerMarkers>
+
+    <dynamicallyLoadedParts>
+    </dynamicallyLoadedParts>
+
+    <lights>      
+    </lights>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="pilsbier" name="$l10n_fillType_pilsbier" cyclesPerHour="1" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="BARLEY"       amount="1400" />
+					<input fillType="HOPS"         amount="800" />	
+                    <input fillType="EMPTYPALLET"  amount="10" />
+                    <input fillType="BOTTEL"       amount="100" />
+                    <input fillType="WATER"        amount="50" />	
+                </inputs>
+                <outputs>
+                    <output fillType="GARBAGE" amount="150" />
+					<output fillType="PILSNERBIER" amount="1000" />
+                </outputs>
+            </production>
+			<production id="hellesbier" name="$l10n_fillType_hellesbier" cyclesPerHour="1" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="BARLEY"      amount="1500" />
+					<input fillType="HOPS"        amount="500" />	
+                    <input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="BOTTEL"      amount="80" />
+                    <input fillType="WATER"       amount="50" />	
+                </inputs>
+                <outputs>
+                    <output fillType="LIGHTBEER" amount="1000" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			<production id="weisbier" name="$l10n_fillType_weisbier" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="BARLEY"      amount="200" />
+                    <input fillType="WHEAT"       amount="800" />
+					<input fillType="HOPS"        amount="1000" />	
+                    <input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="BOTTEL"      amount="100" />
+                    <input fillType="WATER"       amount="50" />	
+                </inputs>
+                <outputs>
+                    <output fillType="WHEATBEER" amount="850" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			<production id="dunkelbier" name="$l10n_fillType_dunkelbier" cyclesPerHour="1" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="BARLEY"      amount="1000" />
+					<input fillType="HOPS"        amount="1000" />	
+                    <input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="BOTTEL"      amount="100" />
+                    <input fillType="WATER"       amount="50" />	
+                </inputs>
+                <outputs>
+                    <output fillType="DARKBEER" amount="1000" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+			<production id="fassbier" name="$l10n_fillType_fassbier" cyclesPerHour="2" costsPerActiveHour="1">
+                <inputs>
+                    <input fillType="BARLEY"      amount="1000" />
+                    <input fillType="WHEAT"       amount="1000" />
+					<input fillType="HOPS"        amount="1000" />	
+                    <input fillType="EMPTYPALLET" amount="10" />
+                    <input fillType="BEERBARRREL" amount="1000" />
+                    <input fillType="WATER"       amount="50" />	
+                </inputs>
+                <outputs>
+                    <output fillType="DRAFTBEER" amount="880" />
+					<output fillType="GARBAGE" amount="150" />
+                </outputs>
+            </production>
+           
+			
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="BARLEY"      	capacity="460000" />
+            <capacity fillType="WHEAT"      	capacity="260000" />
+            <capacity fillType="WATER"       	capacity="30000" />
+            <capacity fillType="EMPTYPALLET" 	capacity="10000" />
+			<capacity fillType="HOPS" 			capacity="460000" />
+			<capacity fillType="BOTTEL"       	capacity="35000" />			
+			<capacity fillType="BEERBARRREL"    capacity="150000" />
+			
+			<capacity fillType="PILSNERBIER"    capacity="72000" />
+			<capacity fillType="LIGHTBEER"      capacity="72000" />
+			<capacity fillType="WHEATBEER"      capacity="130000" />
+            <capacity fillType="DARKBEER"       capacity="72000" />
+            <capacity fillType="DRAFTBEER"      capacity="130000" />
+            <capacity fillType="GARBAGE"        capacity="60000" />
+        </storage>
+
+        <sellingStation node="sellingStation" appearsOnStats="true" supportsExtension="false">
+            <!-- <unloadTrigger exactFillRootNode="unloadTriggerDiesel"  fillTypes="DIESEL" /> -->
+            <unloadTrigger exactFillRootNode="unloadTriggerWater"  	fillTypes="WATER" />
+			<unloadTrigger exactFillRootNode="unloadTriggerProduktion" aiNode="unloadTriggerAINode" fillTypes="BARLEY HOPS WHEAT"/>
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="BOTTEL EMPTYPALLET BEERBARRREL" />
+        </sellingStation>
+		
+		
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
+                <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
+            </spawnPlaces>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+        <sounds>
+            <idle   template="bakeryIdle" linkNode="0>" />
+            <active template="bakeryWork" linkNode="0>" />
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0>7" />		
+		<i3dMapping id="sellingStation" node="0>8" />
+		<!-- <i3dMapping id="unloadTriggerDiesel" node="0>8|0" /> -->
+        <!-- <i3dMapping id="dieselTriggerMarker" node="0>8|0|0" /> -->
+        <i3dMapping id="unloadTriggerWater" node="0>8|1" />
+		<i3dMapping id="waterTriggerMarker" node="0>8|1|0" />
+		<i3dMapping id="unloadTriggerProduktion" node="0>8|2" />
+		<i3dMapping id="unloadTriggerMarker" node="0>8|2|0" />
+        <i3dMapping id="unloadTriggerAINode" node="0>8|2|1" />		
+        <i3dMapping id="unloadTriggerLinkNode" node="0>8|2|2" />
+        <i3dMapping id="unloadTriggerAISpline" node="0>8|2|3" />
+		<i3dMapping id="palletTrigger" node="0>8|3" />
+		<i3dMapping id="inTriggerMarker" node="0>8|3|0" />
+		<i3dMapping id="outTriggerMarker" node="0>8|4" />        
+		<i3dMapping id="playerTrigger" node="0>9|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>9|1" />
+		<i3dMapping id="palletSpawner" node="0>11" />
+        <i3dMapping id="palletAreaStart01" node="0>11|0" />
+        <i3dMapping id="palletAreaEnd01" node="0>11|0|0" />
+        <i3dMapping id="palletAreaStart02" node="0>11|1" />
+        <i3dMapping id="palletAreaEnd02" node="0>11|1|0" />
+       
+    </i3dMappings>
+</placeable>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="chickenHusbandryPasture" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_storeItem_animalBarnChickenSmall</name>
+        <image>$data/placeables/brandless/animalHusbandries/chickenCoop01/store_chickenCoop01.dds</image>
+        <price>45000</price>
+        <functions>
+            <function>$l10n_function_animalPenChicken</function>
+            <function>$l10n_function_adjustableMeadow</function>
+        </functions>
+        <lifetime>1000</lifetime>
+		<showInStore>false</showInStore>
+        <canBeSold>false</canBeSold>
+        <dailyUpkeep>10</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>OLLI</brand>
+        <species>PLACEABLE</species>
+        <category>animalpens</category>
+        <brush>
+            <type>husbandry</type>
+            <category>animals</category>
+            <tab>chickens</tab>
+        </brush>
+        <vertexBufferMemoryUsage>9984</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>3840</indexBufferMemoryUsage>
+        <textureMemoryUsage>262144</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+
+        <storeIconRendering>
+            <settings cameraXRot="-20" cameraYRot="50" advancedBoundingBox="true"/>
+        </storeIconRendering>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>maps/placeables/berghof/chickenBarnBig/chickenBarnBig.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+        </testAreas>
+
+        <sounds>
+            <place template="smallImp" />
+            <placeLayered template="chickenLayer" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+        </levelAreas>
+
+        <paintAreas>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+    </indoorAreas>
+
+    <foliageAreas>
+    </foliageAreas>
+
+    <triggerMarkers>
+        <triggerMarker node="markerFood"    filename="maps/prefabs/marker/markerIconFood.i3d" />
+        <triggerMarker node="markerAnimals" filename="maps/prefabs/marker/markerIconAnimals.i3d" />
+    </triggerMarkers>
+
+    <tipOcclusionUpdateAreas>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="CHICKEN" teleportNode="teleportNode" />
+    </hotspots>
+
+    
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <husbandry saveId="Animals_CHICKEN" hasStatistics="false">
+
+        <animals type="CHICKEN" baseMaxNumAnimals="1000" maxNumAnimals="1030" >
+		     <navigation rootNode="navigationRootNode" filename="maps/placeables/berghof/chickenBarnBig/navMesh.i3d" />
+            <loadingTrigger node="loadingTrigger" />
+        </animals>
+
+        <food capacity="25000" >
+            <foodPlane node="foodPlane" minY="0.023" maxY="0.161" changeVisibility="true" defaultFillType="WHEAT"/>
+            <unloadTrigger exactFillRootNode="exactFillRootNodeFood" />
+            <foodPlaces>
+                <foodPlace node="foodPlace1" />
+                <foodPlace node="foodPlace2" />
+            </foodPlaces>
+        </food>
+
+        <pallets>
+            <palletSpawner fillTypes="EGG" maxNumPallets="8">
+                <palletTrigger node="palletTrigger" />
+                <spawnPlaces>
+                    <spawnPlace startNode="palletArea1Start" endNode="palletArea1End" />
+                    <spawnPlace startNode="palletArea2Start" endNode="palletArea2End" />
+                </spawnPlaces>
+            </palletSpawner>
+        </pallets>
+    </husbandry>
+
+    <i3dMappings>
+        <i3dMapping id="palletTrigger" node="0>7|0" />
+        <i3dMapping id="palletArea1Start" node="0>7|1" />
+        <i3dMapping id="palletArea1End" node="0>7|1|0" />
+        <i3dMapping id="palletArea2Start" node="0>7|2" />
+        <i3dMapping id="palletArea2End" node="0>7|2|0" />
+        <i3dMapping id="navigationRootNode" node="0>8" />
+        <i3dMapping id="foodPlane" node="0>9|0" />
+        <i3dMapping id="exactFillRootNodeFood" node="0>9|1" />
+        <i3dMapping id="foodPlace1" node="0>9|2|0" />
+        <i3dMapping id="foodPlace2" node="0>9|2|1" />
+        <i3dMapping id="markerFood" node="0>14" />
+        <i3dMapping id="markerAnimals" node="0>16" />
+        <i3dMapping id="teleportNode" node="0>11" />
+        <i3dMapping id="infoTrigger" node="0>12" />
+        <i3dMapping id="loadingTrigger" node="0>13" />
+    </i3dMappings>
+</placeable>
